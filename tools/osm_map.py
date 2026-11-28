@@ -79,7 +79,7 @@ def fits(pins, z):
     return lay
 
 
-ZOOMS = (17, 16, 15, 14)
+ZOOMS = (18, 17, 16, 15, 14)
 
 
 def best(pins):
