@@ -1,0 +1,1 @@
+OK zoom=16 pins=2
