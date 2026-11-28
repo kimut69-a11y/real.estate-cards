@@ -1,0 +1,51 @@
+name: auction-map
+# 경매 카드 지도 작업 파일(posts/mapjobs/A*.json)이 push되면 OpenStreetMap 타일로 입지 지도를 만들어 넣는다.
+# (클라우드 작업 환경은 openstreetmap.org 접속이 막혀 있어 GitHub이 대신 만든다)
+on:
+  push:
+    branches: [main]
+    paths: ["posts/mapjobs/*.json"]
+  workflow_dispatch:
+    inputs:
+      file:
+        description: "posts/mapjobs/AYYYYMMDD.json"
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: auction-map
+  cancel-in-progress: false
+jobs:
+  map:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - name: Render map
+        run: |
+          if [ -n "${{ github.event.inputs.file }}" ]; then
+            files="${{ github.event.inputs.file }}"
+          else
+            files=$(git diff --name-only HEAD~1 HEAD -- 'posts/mapjobs/*.json' || true)
+          fi
+          for f in $files; do
+            [ -f "$f" ] && python3 tools/osm_map.py "$f"
+          done
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A cards/bg posts/mapjobs assets/maps
+          if git diff --cached --quiet; then echo "변경 없음"; exit 0; fi
+          git commit -m "경매 입지 지도 자동 생성 (OpenStreetMap)"
+          ok=0
+          for i in 1 2 3; do
+            if git pull --rebase --autostash origin main && git push origin main; then ok=1; break; fi
+            sleep 5
+          done
+          [ "$ok" = 1 ] || { echo "push 실패"; exit 1; }
