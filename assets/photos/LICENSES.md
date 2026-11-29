@@ -47,3 +47,15 @@
 | auto/S20261128-9.jpg | [QuinceCreative on Pixabay](https://pixabay.com/photos/gavel-hammer-justice-legal-judge-3577254/) | Pixabay License |
 | auto/S20261128-10.jpg | [Heartywizard on Pixabay](https://pixabay.com/photos/korea-han-river-seoul-relics-1016994/) | Pixabay License |
 | auto/S20261128-11.jpg | [makamuki0 on Pixabay](https://pixabay.com/photos/key-lock-rustic-door-red-976352/) | Pixabay License |
+| auto/S20261129-1.jpg | [cskkkk on Pixabay](https://pixabay.com/photos/city-seoul-evening-night-urban-7095495/) | Pixabay License |
+| auto/S20261129-2.jpg | [IqbalStock on Pixabay](https://pixabay.com/photos/paper-model-release-form-document-7520610/) | Pixabay License |
+| auto/S20261129-3.jpg | [okaybuild on Pixabay](https://pixabay.com/photos/don-money-korean-money-call-1881711/) | Pixabay License |
+| auto/S20261129-4.jpg | [congerdesign on Pixabay](https://pixabay.com/photos/key-keychain-key-to-happiness-door-3073800/) | Pixabay License |
+| auto/S20261129-5.jpg | [helloabt_com on Pixabay](https://pixabay.com/photos/don-saved-payment-money-tax-gold-2007219/) | Pixabay License |
+| auto/S20261129-6.jpg | [cskkkk on Pixabay](https://pixabay.com/photos/city-seoul-evening-night-urban-7095493/) | Pixabay License |
+| auto/S20261129-7.jpg | [succo on Pixabay](https://pixabay.com/photos/hammer-books-law-dish-lawyer-719066/) | Pixabay License |
+| auto/S20261129-8.jpg | [stevepb on Pixabay](https://pixabay.com/photos/real-estate-mortgage-bond-2164882/) | Pixabay License |
+| auto/S20261129-9.jpg | [QuinceCreative on Pixabay](https://pixabay.com/photos/gavel-auction-hammer-justice-legal-3577258/) | Pixabay License |
+| auto/S20261129-10.jpg | [stevepb on Pixabay](https://pixabay.com/photos/savings-real-estate-mortgage-bond-440782/) | Pixabay License |
+| auto/S20261129-11.jpg | [cascalheira on Pixabay](https://pixabay.com/photos/key-metal-rust-door-unlock-lock-298819/) | Pixabay License |
+| auto/S20261129-12.jpg | [helloabt_com on Pixabay](https://pixabay.com/photos/don-saved-payment-money-tax-gold-1264857/) | Pixabay License |

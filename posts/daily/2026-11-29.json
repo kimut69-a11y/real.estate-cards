@@ -73,7 +73,8 @@
         "아파트"
        ],
        "label": "서초구 아파트",
-       "emoji": "🏢"
+       "emoji": "🏢",
+       "photo": "auto/S20261129-1"
       },
       {
        "type": "money",
@@ -98,7 +99,8 @@
         "real estate contract"
        ],
        "label": "매매계약서",
-       "emoji": "📝"
+       "emoji": "📝",
+       "photo": "auto/S20261129-2"
       },
       {
        "type": "money",
@@ -123,7 +125,8 @@
         "korean money"
        ],
        "label": "계약금 1천만 원",
-       "emoji": "💸"
+       "emoji": "💸",
+       "photo": "auto/S20261129-3"
       },
       {
        "type": "emoji",
@@ -194,7 +197,8 @@
         "door key"
        ],
        "label": "계약 깨려는 집주인",
-       "emoji": "🔑"
+       "emoji": "🔑",
+       "photo": "auto/S20261129-4"
       }
      ],
      "hl": [
@@ -220,7 +224,8 @@
         "korean money"
        ],
        "label": "2천만 원 공탁",
-       "emoji": "💰"
+       "emoji": "💰",
+       "photo": "auto/S20261129-5"
       },
       {
        "type": "money",
@@ -281,7 +286,8 @@
         "아파트"
        ],
        "label": "놓쳐버린 아파트",
-       "emoji": "🏠"
+       "emoji": "🏠",
+       "photo": "auto/S20261129-6"
       }
      ],
      "hl": [
@@ -306,7 +312,8 @@
         "legal documents"
        ],
        "label": "손해배상 소송",
-       "emoji": "📄"
+       "emoji": "📄",
+       "photo": "auto/S20261129-7"
       },
       {
        "type": "vs",
@@ -362,7 +369,8 @@
         "real estate contract"
        ],
        "label": "약정 계약금",
-       "emoji": "📝"
+       "emoji": "📝",
+       "photo": "auto/S20261129-8"
       }
      ],
      "hl": [
@@ -387,7 +395,8 @@
         "law gavel"
        ],
        "label": "법원의 판단은?",
-       "emoji": "⚖️"
+       "emoji": "⚖️",
+       "photo": "auto/S20261129-9"
       }
      ],
      "hl": [
@@ -474,7 +483,8 @@
         "real estate contract"
        ],
        "label": "계약의 무게",
-       "emoji": "📝"
+       "emoji": "📝",
+       "photo": "auto/S20261129-10"
       },
       {
        "type": "emoji",
@@ -504,7 +514,8 @@
         "door key"
        ],
        "label": "계약 해제 아님",
-       "emoji": "🔑"
+       "emoji": "🔑",
+       "photo": "auto/S20261129-11"
       }
      ],
      "hl": [
@@ -522,7 +533,8 @@
         "korean money"
        ],
        "label": "집주인 지급액",
-       "emoji": "💰"
+       "emoji": "💰",
+       "photo": "auto/S20261129-12"
       },
       {
        "type": "money",
