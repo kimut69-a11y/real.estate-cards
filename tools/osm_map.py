@@ -79,7 +79,7 @@ def fits(pins, z):
     return lay
 
 
-ZOOMS = (18, 17, 16, 15, 14)
+ZOOMS = (17, 16, 15, 14, 18)  # 18은 핀이 너무 가까워 겹칠 때만
 
 
 def best(pins):
