@@ -363,14 +363,10 @@
        ]
       },
       {
-       "type": "photo",
-       "q": [
-        "contract signing document",
-        "real estate contract"
-       ],
-       "label": "약정 계약금",
-       "emoji": "📝",
-       "photo": "auto/S20261129-8"
+       "type": "emoji",
+       "emoji": "📝💯",
+       "label": "약속한 계약금",
+       "bg": "#FFF1C9"
       }
      ],
      "hl": [
@@ -378,7 +374,7 @@
      ]
     },
     {
-     "say": "과연 법원은, 누구 손을 들어줬을까?",
+     "say": "그럼 재판부는, 누구 손을 들어줬을까?",
      "sub": "법원은|누구 손을 들어줬을까?",
      "scene": [
       {
@@ -411,7 +407,7 @@
      ]
     },
     {
-     "say": "정답은, 매수인 승.",
+     "say": "정답은, 매수인의 승리.",
      "sub": "정답은|매수인 승",
      "scene": [
       {
@@ -477,14 +473,10 @@
      "sub": "일부만 두 배로 끝?|계약을 너무 쉽게 깬다",
      "scene": [
       {
-       "type": "photo",
-       "q": [
-        "contract signing document",
-        "real estate contract"
-       ],
+       "type": "emoji",
+       "emoji": "📝⚖️",
        "label": "계약의 무게",
-       "emoji": "📝",
-       "photo": "auto/S20261129-10"
+       "bg": "#E9E3FF"
       },
       {
        "type": "emoji",
