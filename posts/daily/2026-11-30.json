@@ -32,7 +32,8 @@
         "아파트"
        ],
        "label": "성북구 아파트",
-       "emoji": "🏢"
+       "emoji": "🏢",
+       "photo": "auto/S20261130-1"
       },
       {
        "type": "emoji",
@@ -61,7 +62,8 @@
         "seoul apartments night"
        ],
        "label": "층간소음 분쟁",
-       "emoji": "🌙"
+       "emoji": "🌙",
+       "photo": "auto/S20261130-2"
       }
      ],
      "hl": [
@@ -115,7 +117,8 @@
         "아파트"
        ],
        "label": "관리사무소 민원",
-       "emoji": "🏢"
+       "emoji": "🏢",
+       "photo": "auto/S20261130-3"
       },
       {
        "type": "big",
@@ -196,7 +199,8 @@
         "decibel meter"
        ],
        "label": "소음 측정",
-       "emoji": "📏"
+       "emoji": "📏",
+       "photo": "auto/S20261130-4"
       },
       {
        "type": "big",
@@ -226,7 +230,8 @@
         "seoul apartments night"
        ],
        "label": "새벽 신고",
-       "emoji": "🌙"
+       "emoji": "🌙",
+       "photo": "auto/S20261130-5"
       },
       {
        "type": "emoji",
@@ -258,7 +263,8 @@
         "legal documents"
        ],
        "label": "경범죄 즉결심판",
-       "emoji": "📄"
+       "emoji": "📄",
+       "photo": "auto/S20261130-6"
       },
       {
        "type": "big",
@@ -351,7 +357,8 @@
         "alarm clock"
        ],
        "label": "어기면 하루 50만 원",
-       "emoji": "⏰"
+       "emoji": "⏰",
+       "photo": "auto/S20261130-7"
       }
      ],
      "hl": [
@@ -376,7 +383,8 @@
         "law gavel"
        ],
        "label": "법원의 판단은?",
-       "emoji": "⚖️"
+       "emoji": "⚖️",
+       "photo": "auto/S20261130-8"
       }
      ],
      "hl": [
@@ -437,7 +445,8 @@
         "아파트"
        ],
        "label": "참기 어려운 소음",
-       "emoji": "🏢"
+       "emoji": "🏢",
+       "photo": "auto/S20261130-9"
       }
      ],
      "hl": [
@@ -485,7 +494,8 @@
         "law gavel"
        ],
        "label": "금지 청구 기각",
-       "emoji": "⚖️"
+       "emoji": "⚖️",
+       "photo": "auto/S20261130-10"
       },
       {
        "type": "emoji",

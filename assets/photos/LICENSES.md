@@ -59,3 +59,13 @@
 | auto/S20261129-10.jpg | [stevepb on Pixabay](https://pixabay.com/photos/savings-real-estate-mortgage-bond-440782/) | Pixabay License |
 | auto/S20261129-11.jpg | [cascalheira on Pixabay](https://pixabay.com/photos/key-metal-rust-door-unlock-lock-298819/) | Pixabay License |
 | auto/S20261129-12.jpg | [helloabt_com on Pixabay](https://pixabay.com/photos/don-saved-payment-money-tax-gold-1264857/) | Pixabay License |
+| auto/S20261130-1.jpg | [cskkkk on Pixabay](https://pixabay.com/photos/city-seoul-evening-night-urban-7095502/) | Pixabay License |
+| auto/S20261130-2.jpg | [cskkkk on Pixabay](https://pixabay.com/photos/city-seoul-evening-night-urban-7095492/) | Pixabay License |
+| auto/S20261130-3.jpg | [cskkkk on Pixabay](https://pixabay.com/photos/city-buildings-sunset-architecture-7762676/) | Pixabay License |
+| auto/S20261130-4.jpg | [PublicDomainPictures on Pixabay](https://pixabay.com/photos/vu-meter-analog-volume-level-sound-70433/) | Pixabay License |
+| auto/S20261130-5.jpg | [cskkkk on Pixabay](https://pixabay.com/photos/city-seoul-evening-night-urban-7095496/) | Pixabay License |
+| auto/S20261130-6.jpg | [succo on Pixabay](https://pixabay.com/photos/hammer-books-law-dish-lawyer-719061/) | Pixabay License |
+| auto/S20261130-7.jpg | [Niky_filipova on Pixabay](https://pixabay.com/photos/alarm-clock-clock-analog-alarm-565645/) | Pixabay License |
+| auto/S20261130-8.jpg | [Daniel_B_photos on Pixabay](https://pixabay.com/photos/judge-hammer-judgement-court-1587300/) | Pixabay License |
+| auto/S20261130-9.jpg | [cskkkk on Pixabay](https://pixabay.com/photos/city-building-architecture-seoul-7762677/) | Pixabay License |
+| auto/S20261130-10.jpg | [QuinceCreative on Pixabay](https://pixabay.com/photos/gavel-auction-hammer-justice-legal-3577255/) | Pixabay License |
