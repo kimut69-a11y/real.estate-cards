@@ -141,7 +141,8 @@
     "map_image": "cards/bg/A20261130-map.jpg",
     "shift": 0,
     "zoom": 16
-   }
+   },
+   "bg_image": "cards/bg/A20261130.jpg"
   }
  ]
 }
