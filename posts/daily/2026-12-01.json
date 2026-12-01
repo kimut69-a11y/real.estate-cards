@@ -72,7 +72,8 @@
         "pills"
        ],
        "label": "20년 넘은 약국",
-       "emoji": "💊"
+       "emoji": "💊",
+       "photo": "auto/S20261201-1"
       },
       {
        "type": "char",
@@ -96,7 +97,8 @@
         "korean money"
        ],
        "label": "보증금 1억",
-       "emoji": "💰"
+       "emoji": "💰",
+       "photo": "auto/S20261201-2"
       },
       {
        "type": "money",
@@ -127,7 +129,8 @@
         "door key"
        ],
        "label": "갱신 거절",
-       "emoji": "🔑"
+       "emoji": "🔑",
+       "photo": "auto/S20261201-3"
       }
      ],
      "hl": [
@@ -152,7 +155,8 @@
         "real estate contract"
        ],
        "label": "권리금 계약",
-       "emoji": "📝"
+       "emoji": "📝",
+       "photo": "auto/S20261201-4"
       },
       {
        "type": "money",
@@ -190,7 +194,8 @@
         "korean money"
        ],
        "label": "새 세입자에게 요구",
-       "emoji": "💸"
+       "emoji": "💸",
+       "photo": "auto/S20261201-5"
       },
       {
        "type": "money",
@@ -235,7 +240,8 @@
         "korean money"
        ],
        "label": "보증금 5억 요구",
-       "emoji": "💰"
+       "emoji": "💰",
+       "photo": "auto/S20261201-6"
       }
      ],
      "hl": [
@@ -281,7 +287,8 @@
         "real estate contract"
        ],
        "label": "계약 무산",
-       "emoji": "📝"
+       "emoji": "📝",
+       "photo": "auto/S20261201-7"
       },
       {
        "type": "big",
@@ -325,7 +332,8 @@
         "legal documents"
        ],
        "label": "손해배상 청구",
-       "emoji": "📄"
+       "emoji": "📄",
+       "photo": "auto/S20261201-8"
       }
      ],
      "hl": [
@@ -350,7 +358,8 @@
         "legal documents"
        ],
        "label": "상가임대차법",
-       "emoji": "📕"
+       "emoji": "📕",
+       "photo": "auto/S20261201-9"
       },
       {
        "type": "emoji",
@@ -365,7 +374,8 @@
         "door key"
        ],
        "label": "권리금 회수 보호",
-       "emoji": "🔑"
+       "emoji": "🔑",
+       "photo": "auto/S20261201-10"
       }
      ],
      "hl": [
@@ -388,7 +398,8 @@
         "pills"
        ],
        "label": "약국 수입이 크다?",
-       "emoji": "💊"
+       "emoji": "💊",
+       "photo": "auto/S20261201-11"
       }
      ],
      "hl": [
@@ -421,7 +432,8 @@
         "law gavel"
        ],
        "label": "대법원의 판단은?",
-       "emoji": "⚖️"
+       "emoji": "⚖️",
+       "photo": "auto/S20261201-12"
       }
      ],
      "hl": [
@@ -475,7 +487,8 @@
         "law gavel"
        ],
        "label": "현저히 고액일 여지",
-       "emoji": "⚖️"
+       "emoji": "⚖️",
+       "photo": "auto/S20261201-13"
       },
       {
        "type": "compare",
@@ -506,7 +519,8 @@
         "pills"
        ],
        "label": "사장님이 쌓은 영업",
-       "emoji": "💊"
+       "emoji": "💊",
+       "photo": "auto/S20261201-14"
       },
       {
        "type": "emoji",
@@ -536,7 +550,8 @@
         "legal documents"
        ],
        "label": "적정 월세 감정",
-       "emoji": "📊"
+       "emoji": "📊",
+       "photo": "auto/S20261201-15"
       },
       {
        "type": "big",
@@ -561,7 +576,8 @@
         "law gavel"
        ],
        "label": "부산지법에서 다시 재판",
-       "emoji": "⚖️"
+       "emoji": "⚖️",
+       "photo": "auto/S20261201-16"
       },
       {
        "type": "emoji",
