@@ -87,3 +87,4 @@
 | auto/S20261201-16.jpg | [sergeitokmakov on Pixabay](https://pixabay.com/photos/gavel-justice-judge-courtroom-7538565/) | Pixabay License |
 | auto/S20261201-cover.jpg | [stevepb on Pixabay](https://pixabay.com/photos/thermometer-medications-tablets-1539191/) | Pixabay License |
 | auto/S20261201-cover2.jpg | [ParentRap on Pixabay](https://pixabay.com/ko/photos/%EC%95%8C-%EB%B2%84%ED%8A%B8-%EC%95%84%EC%9D%B8%EC%8A%88%ED%83%80%EC%9D%B8-%EC%B4%88%EC%83%81%ED%99%94-1933340/) | Pixabay License |
+| auto/S20261201-cover3.jpg | [jcx516 on Pixabay](https://pixabay.com/photos/cyberpunk-street-city-platform-6061251/) | Pixabay License |
