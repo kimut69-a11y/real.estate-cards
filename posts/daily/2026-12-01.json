@@ -66,20 +66,16 @@
      "sub": "2001년부터|20년 넘게 한자리 약국",
      "scene": [
       {
-       "type": "photo",
-       "q": [
-        "medicine pills",
-        "pills"
-       ],
+       "type": "emoji",
+       "emoji": "💊🏪",
        "label": "20년 넘은 약국",
-       "emoji": "💊",
-       "photo": "auto/S20261201-1"
+       "bg": "#DCEBFF"
       },
       {
        "type": "char",
        "face": "happy",
        "label": "약사 사장님",
-       "bg": "#DCEBFF"
+       "bg": "#FFF1C9"
       }
      ],
      "hl": [
@@ -277,7 +273,7 @@
      ]
     },
     {
-     "say": "결국 새 계약은 무산됐고, 이십이억 권리금 계약도 깨졌어.",
+     "say": "결국 새 계약은 무산됐고, 권리금 이십이억도 날아갔어.",
      "sub": "새 계약 무산|권리금 22억도 날아감",
      "scene": [
       {
