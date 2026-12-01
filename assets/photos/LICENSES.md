@@ -85,3 +85,4 @@
 | auto/S20261201-14.jpg | [PublicDomainPictures on Pixabay](https://pixabay.com/photos/pills-hand-medication-addiction-14550/) | Pixabay License |
 | auto/S20261201-15.jpg | [Joergelman on Pixabay](https://pixabay.com/photos/bookcase-chancellery-attorney-335849/) | Pixabay License |
 | auto/S20261201-16.jpg | [sergeitokmakov on Pixabay](https://pixabay.com/photos/gavel-justice-judge-courtroom-7538565/) | Pixabay License |
+| auto/S20261201-cover.jpg | [stevepb on Pixabay](https://pixabay.com/photos/thermometer-medications-tablets-1539191/) | Pixabay License |
