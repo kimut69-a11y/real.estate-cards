@@ -88,3 +88,9 @@
 | auto/S20261201-cover.jpg | [stevepb on Pixabay](https://pixabay.com/photos/thermometer-medications-tablets-1539191/) | Pixabay License |
 | auto/S20261201-cover2.jpg | [ParentRap on Pixabay](https://pixabay.com/ko/photos/%EC%95%8C-%EB%B2%84%ED%8A%B8-%EC%95%84%EC%9D%B8%EC%8A%88%ED%83%80%EC%9D%B8-%EC%B4%88%EC%83%81%ED%99%94-1933340/) | Pixabay License |
 | auto/S20261201-cover3.jpg | [jcx516 on Pixabay](https://pixabay.com/photos/cyberpunk-street-city-platform-6061251/) | Pixabay License |
+| cand/S20261201-1.jpg | [TierraMallorca on Pixabay](https://pixabay.com/photos/build-a-house-house-for-sale-4503738/) | Pixabay License |
+| cand/S20261201-2.jpg | [Pexels on Pixabay](https://pixabay.com/photos/footwear-leather-shoes-oxfords-1838767/) | Pixabay License |
+| cand/S20261201-3.jpg | [borevina on Pixabay](https://pixabay.com/photos/writing-pencil-note-shop-pink-3934298/) | Pixabay License |
+| cand/S20261201-4.jpg | [paulbr75 on Pixabay](https://pixabay.com/photos/open-sign-sign-signage-neon-light-1617495/) | Pixabay License |
+| cand/S20261201-5.jpg | [zanna-76 on Pixabay](https://pixabay.com/photos/snow-trees-street-sign-snowfall-4831013/) | Pixabay License |
+| cand/S20261201-6.jpg | [652234 on Pixabay](https://pixabay.com/photos/automobile-suburban-vehicle-car-3394416/) | Pixabay License |
