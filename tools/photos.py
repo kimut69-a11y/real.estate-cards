@@ -98,6 +98,52 @@ def search_pixabay(q, used):
             "img": h["largeImageURL"], "site": "Pixabay"}
 
 
+def search_cover(q, used):
+    """썸네일 전용 사진: 가로·정사각 사진 우선, 관련도(태그) 먼저, 같으면 인기(좋아요·다운로드) 높은 사진."""
+    qs = q if isinstance(q, list) else [q]
+    best = None
+    for i, one in enumerate(qs):
+        if one.startswith("id:"):
+            return search_pixabay([one], used)
+        ko = any("\uac00" <= ch <= "\ud7a3" for ch in one)
+        words = _words(one)
+        u = "https://pixabay.com/api/?" + urllib.parse.urlencode(
+            {"key": os.environ["PIXABAY_API_KEY"], "q": one[:100], "image_type": "photo", "orientation": "horizontal",
+             "min_width": 1000, "safesearch": "true", "per_page": 80, "order": "popular", "lang": "ko" if ko else "en"})
+        for h in json.loads(get(u, auth=False)).get("hits", []):
+            if f"pixabay-{h['id']}" in used:
+                continue
+            tags = [t.strip() for t in h.get("tags", "").lower().split(",")]
+            tagstr = " ".join(tags)
+            if any(b in tags or (len(b) > 3 and b in tagstr) for b in BANNED_TAGS):
+                continue
+            rel = sum(1 for w in words if w in tagstr)
+            if words and rel < max(1, len(words) - 1):
+                continue
+            kor = sum(1 for t in KOREAN_TAGS if t in tagstr)
+            pop = min(h.get("likes", 0), 400) / 400 + min(h.get("downloads", 0), 40000) / 40000
+            sc = (len(qs) - i) * 3 + rel * 2 + min(kor, 2) + pop  # 앞에 적은 검색어일수록 우선
+            if best is None or sc > best[0]:
+                best = (sc, h)
+    if not best:
+        return None
+    h = best[1]
+    return {"id": f"pixabay-{h['id']}", "photographer": h.get("user", ""), "url": h.get("pageURL", ""),
+            "img": h["largeImageURL"], "site": "Pixabay"}
+
+
+def shrink(path, w=1080):
+    """썸네일용: 자르지 않고 가로 최대 1080px로만 줄임(원래 비율 유지)."""
+    try:
+        from PIL import Image
+        im = Image.open(path).convert("RGB")
+        if im.width > w:
+            im = im.resize((w, round(im.height * w / im.width)), Image.LANCZOS)
+        im.save(path, "JPEG", quality=90)
+    except ImportError:
+        pass
+
+
 def search_pexels(q, used):
     ph = search(q[0] if isinstance(q, list) else q, used)
     if not ph:
@@ -178,6 +224,28 @@ def main():
                 f.write(f"| auto/{name}.jpg | [{ph['photographer']} on {ph['site']}]({ph['url']}) | {ph['site']} License |\n")
             changed = True
             print(f"photo {name}.jpg ← '{q}' by {ph['photographer']} ({ph['site']})")
+        # 썸네일 전용 사진: "cover": {"photo_q": ["pharmacy storefront", ...]} → auto/S<id>-cover.jpg (원래 비율)
+        c = p.get("cover") or {}
+        has = c.get("photo") and os.path.exists(os.path.join(PH, c["photo"] + ".jpg"))
+        cname, m = f"S{n}-cover", 1  # 다시 받을 때(검수 후 photo를 지움)는 새 이름
+        while os.path.exists(os.path.join(AUTO, cname + ".jpg")):
+            m += 1; cname = f"S{n}-cover{m}"
+        if c.get("photo_q") and os.environ.get("PIXABAY_API_KEY") and not has:
+            try:
+                ph = search_cover(c["photo_q"], used)
+                if ph:
+                    out = os.path.join(AUTO, cname + ".jpg")
+                    open(out, "wb").write(get(ph["img"], auth=False)); shrink(out)
+                    c["photo"] = f"auto/{cname}"; p["cover"] = c
+                    used[ph["id"]] = cname
+                    with open(LIC, "a") as f:
+                        f.write(f"| auto/{cname}.jpg | [{ph['photographer']} on {ph['site']}]({ph['url']}) | {ph['site']} License |\n")
+                    changed = True
+                    print(f"cover {cname}.jpg ← {c['photo_q']} by {ph['photographer']}")
+                else:
+                    warn.append(f"PHOTO S{n} 썸네일: {c['photo_q']} 검색 결과 없음 → 영상 사진으로 대체")
+            except Exception as e:
+                warn.append(f"PHOTO S{n} 썸네일: 받기 실패 ({e}) → 영상 사진으로 대체")
         # 캡션 출처 줄
         if credits and p.get("caption"):
             names = ", ".join(dict.fromkeys(c for c in credits if c))

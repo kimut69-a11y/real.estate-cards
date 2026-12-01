@@ -257,13 +257,25 @@ def cover_html(p):
           f'font-size:110px;box-shadow:14px 14px 0 {INK};transform:rotate(-2deg);white-space:nowrap">{q}</div>') if q else ""
     photo = cover_photo(p)
     if photo:
-        dim = (p.get("cover") or {}).get("dim", 0.5)
+        c = p.get("cover") or {}
+        dim = c.get("dim", 0.45)
+        # 선명한 사진은 원래 비율로 가운데 띠(가로 꽉, 세로 최대 960px)에만 두고 위·아래 끝은 부드럽게 사라지게,
+        # 화면 위·아래는 같은 사진을 크게 흐리게 깔아 채움 → 늘어난 느낌 없이 꽉 찬 화면
+        try:
+            from PIL import Image
+            iw, ih = Image.open(photo).size
+            ph_h = max(640, min(960, round(W * ih / iw)))
+        except Exception:
+            ph_h = 900
+        top = 1000 - ph_h // 2
+        fade = "linear-gradient(180deg,transparent 0%,#000 16%,#000 84%,transparent 100%)"
         bg = (f'<div class="cv" style="background:#000">'
-              f'<div style="position:absolute;inset:0;background:url(\'file://{photo}\') center/cover no-repeat"></div>'
+              f'<div style="position:absolute;inset:-80px;background:url(\'file://{photo}\') center/cover no-repeat;filter:blur(38px) brightness(.42) saturate(1.1)"></div>'
+              f'<div style="position:absolute;left:0;right:0;top:{top}px;height:{ph_h}px;background:url(\'file://{photo}\') {c.get("pos", "center")}/cover no-repeat;'
+              f'-webkit-mask-image:{fade};mask-image:{fade}"></div>'
               f'<div style="position:absolute;inset:0;background:rgba(0,0,0,{dim})"></div>'
-              f'<div style="position:absolute;inset:0;background:radial-gradient(ellipse 75% 45% at 50% 52%,rgba(0,0,0,.35),transparent 75%),'
-              f'linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 78%,rgba(0,0,0,.55) 100%)"></div>')
-        emo_px = 230
+              f'<div style="position:absolute;inset:0;background:radial-gradient(ellipse 80% 40% at 50% 54%,rgba(0,0,0,.3),transparent 75%)"></div>')
+        emo_px = 200
     else:
         bg = (f'<div class="cv" style="background:{BLUE}">'
               f'<div style="position:absolute;inset:0;background:radial-gradient(circle at 50% 42%,rgba(255,255,255,.18),transparent 60%)"></div>')
