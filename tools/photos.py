@@ -98,16 +98,17 @@ def search_pixabay(q, used):
             "img": h["largeImageURL"], "site": "Pixabay"}
 
 
-COVER_BANNED = ("face", "elderly", "old man", "celebrity", "famous", "einstein", "scientist", "model", "selfie", "smile")
+COVER_BANNED = ("china", "chinese", "japan", "japanese", "tokyo", "hong kong", "taiwan", "cyberpunk", "face", "elderly", "old man", "celebrity", "famous", "einstein", "scientist", "model", "selfie", "smile")
 
 
-def search_cover(q, used):
-    """썸네일 전용 사진: 가로·정사각 사진 우선, 관련도(태그) 먼저, 같으면 인기(좋아요·다운로드) 높은 사진."""
+def search_cover(q, used, n=6):
+    """썸네일 후보 사진 n장(가로): 관련도(태그) 먼저, 앞 검색어·인기(좋아요·다운로드) 가점 순. 리스트로 돌려줌."""
     qs = q if isinstance(q, list) else [q]
-    best = None
+    ranked = []
     for i, one in enumerate(qs):
         if one.startswith("id:"):
-            return search_pixabay([one], used)
+            ph = search_pixabay([one], used)
+            return [ph] if ph else []
         if any("\uac00" <= ch <= "\ud7a3" for ch in one):
             continue  # 한글 검색은 엉뚱한 사진(인물 등)이 걸려 썸네일에는 쓰지 않음 — 영어만
         words = _words(one)
@@ -127,13 +128,17 @@ def search_cover(q, used):
             kor = sum(1 for t in KOREAN_TAGS if t in tagstr)
             pop = min(h.get("likes", 0), 400) / 400 + min(h.get("downloads", 0), 40000) / 40000
             sc = rel * 2 + (len(qs) - i) * 0.5 + min(kor, 2) * 0.5 + pop  # 관련도 우선, 앞 검색어·한국·인기 가점
-            if best is None or sc > best[0]:
-                best = (sc, h)
-    if not best:
-        return None
-    h = best[1]
-    return {"id": f"pixabay-{h['id']}", "photographer": h.get("user", ""), "url": h.get("pageURL", ""),
-            "img": h["largeImageURL"], "site": "Pixabay"}
+            ranked.append((sc, h))
+    out, seen = [], set()
+    for sc, h in sorted(ranked, key=lambda x: -x[0]):
+        if h["id"] in seen:
+            continue
+        seen.add(h["id"])
+        out.append({"id": f"pixabay-{h['id']}", "photographer": h.get("user", ""), "url": h.get("pageURL", ""),
+                    "img": h["largeImageURL"], "site": "Pixabay", "tags": h.get("tags", "")})
+        if len(out) >= n:
+            break
+    return out
 
 
 def shrink(path, w=1080):
@@ -228,24 +233,27 @@ def main():
                 f.write(f"| auto/{name}.jpg | [{ph['photographer']} on {ph['site']}]({ph['url']}) | {ph['site']} License |\n")
             changed = True
             print(f"photo {name}.jpg ← '{q}' by {ph['photographer']} ({ph['site']})")
-        # 썸네일 전용 사진: "cover": {"photo_q": ["pharmacy storefront", ...]} → auto/S<id>-cover.jpg (원래 비율)
+        # 썸네일 후보 사진: "cover": {"photo_q": ["shop for rent", ...]} → assets/photos/cand/S<id>-<k>.jpg (원래 비율, 최대 6장)
+        # cover.photo 는 1순위 후보로 채움. 제작 작업이 후보를 직접 보고 가장 맞는 것으로 바꿈(PLAYBOOK).
         c = p.get("cover") or {}
         has = c.get("photo") and os.path.exists(os.path.join(PH, c["photo"] + ".jpg"))
-        cname, m = f"S{n}-cover", 1  # 다시 받을 때(검수 후 photo를 지움)는 새 이름
-        while os.path.exists(os.path.join(AUTO, cname + ".jpg")):
-            m += 1; cname = f"S{n}-cover{m}"
         if c.get("photo_q") and os.environ.get("PIXABAY_API_KEY") and not has:
             try:
-                ph = search_cover(c["photo_q"], used)
-                if ph:
-                    out = os.path.join(AUTO, cname + ".jpg")
+                cd = os.path.join(PH, "cand"); os.makedirs(cd, exist_ok=True)
+                for old in os.listdir(cd):
+                    if old.startswith(f"S{n}-"):
+                        os.remove(os.path.join(cd, old))
+                cands = search_cover(c["photo_q"], used)
+                for k, ph in enumerate(cands, 1):
+                    out = os.path.join(cd, f"S{n}-{k}.jpg")
                     open(out, "wb").write(get(ph["img"], auth=False)); shrink(out)
-                    c["photo"] = f"auto/{cname}"; p["cover"] = c
-                    used[ph["id"]] = cname
                     with open(LIC, "a") as f:
-                        f.write(f"| auto/{cname}.jpg | [{ph['photographer']} on {ph['site']}]({ph['url']}) | {ph['site']} License |\n")
+                        f.write(f"| cand/S{n}-{k}.jpg | [{ph['photographer']} on {ph['site']}]({ph['url']}) | {ph['site']} License |\n")
+                    print(f"cover 후보 S{n}-{k}: {ph['tags']}")
+                if cands:
+                    c["photo"] = f"cand/S{n}-1"; c["candidates"] = len(cands); p["cover"] = c
+                    used[cands[0]["id"]] = f"cand/S{n}-1"
                     changed = True
-                    print(f"cover {cname}.jpg ← {c['photo_q']} by {ph['photographer']}")
                 else:
                     warn.append(f"PHOTO S{n} 썸네일: {c['photo_q']} 검색 결과 없음 → 영상 사진으로 대체")
             except Exception as e:
