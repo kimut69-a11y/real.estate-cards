@@ -23,7 +23,7 @@
 - 파일 이름 (날짜 = 게시일, YYYYMMDD):
   - 뉴스 카드: `posts/daily/YYYY-MM-DD.json` 의 type=info, id=YYYYMMDD, prefix="N" → `cards/NYYYYMMDD-1~6.jpg`
   - 쇼츠: 같은 파일의 type=short, id=YYYYMMDD → `reels/SYYYYMMDD.mp4` + 썸네일 `reels/SYYYYMMDD.jpg` (shorts.py가 함께 만듦. **둘 다 commit**, 받은 사진 `assets/photos/` 도 commit)
-  - 썸네일: 무슨 이야기인지 한눈에 알게 한글 제목을 크게. 기본은 title을 첫 쉼표에서 나눠 '윗줄 + 노란 띠 질문'(예: "소음 숨기고 판 아파트, 계약 무를 수 있을까?"). 그래서 title은 '상황, 질문?' 꼴로 짧게. 필요하면 "cover": {"text", "q", "emoji"}로 직접 지정. 렌더 후 jpg를 직접 열어 글자가 잘리거나 넘치지 않는지 확인. 썸네일만 다시: `python3 tools/shorts.py --cover posts/daily/<날짜>.json`
+  - 썸네일: 무슨 이야기인지 한눈에 알게 한글 제목을 크게. 기본은 title을 첫 쉼표에서 나눠 '윗줄 + 노란 띠 질문'(예: "소음 숨기고 판 아파트, 계약 무를 수 있을까?"). 그래서 title은 '상황, 질문?' 꼴로 짧게. 필요하면 "cover": {"text", "q", "emoji"}로 직접 지정. 배경은 영상 photo 장면의 실제 사진(어둡게 50% 처리)을 자동으로 씀: 앞 장면부터 흰 배경·단색·너무 어두운 사진은 건너뛰고 첫 번째 적합한 사진. 주제를 가장 잘 보여주는 사진을 직접 고르려면 "cover": {"photo": "auto/S<id>-<번호>"}(어둡기 "dim": 0~1, 사진 끄기 "photo": false). photo 장면이 없거나 사진 수집이 실패하면 기존 파란 배경. 렌더 후 jpg를 직접 열어 글자가 잘리거나 넘치지 않는지 확인. 썸네일만 다시: `python3 tools/shorts.py --cover posts/daily/<날짜>.json`
   - 실제 사진: 쇼츠마다 **장면의 절반 가까이**(장면 35개 기준 14~17개)를 photo 장면으로. 숫자·금액(money·title)·법원 판단(court·vs)·마지막(end) 장면은 그림으로 두고, 나머지 emoji·char·big 장면을 사진으로(집·아파트·계약서·법원·공사장 등 사람이 주인공이 아닌 장면). Pixabay(기본, 환경 변수 PIXABAY_API_KEY) 또는 Pexels에서 자동으로 받음(`tools/photos.py`, 3번 렌더링 참고). 뉴스·방송 캡처, 다른 계정 사진은 절대 쓰지 않음
   - 경매 카드: `posts/auction/YYYY-MM-DD.json` 의 type=auction, id=YYYYMMDD, prefix="A" → `cards/AYYYYMMDD-1~8.jpg` (입지 페이지가 없으면 1~7)
 - 도구: `tools/cards.py`(카드), `tools/shorts.py`(쇼츠), `tools/setup_tts.sh`(음성 도구 설치, 매 실행 처음에 1회)

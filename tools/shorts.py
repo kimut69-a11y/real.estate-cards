@@ -44,6 +44,8 @@
 썸네일(커버): 영상과 함께 reels/S{id}.jpg 를 만든다. 무슨 이야기인지 한눈에 알 수 있게 한글 제목을 크게 넣는다.
   기본: title 을 첫 쉼표에서 나눠 윗줄(흰 큰 글자) + 아랫줄(노란 띠 질문), 이모지는 첫 big/emoji 장면에서.
   직접 지정(선택): "cover": {"text": "소음 숨기고 판<br>아파트", "q": "계약 무를 수 있을까?", "emoji": "🏠"}
+  배경: 영상 photo 장면 사진(흰 배경·단색·너무 어두운 사진은 건너뜀)을 어둡게(dim 기본 0.5) 깔고 글자를 올림.
+        "cover": {"photo": "auto/S<id>-3", "dim": 0.55} 로 지정 가능, "photo": false 면 파란 배경. 사진이 없으면 파란 배경.
   제목 글자는 프로필 격자(3:4)에서 잘리지 않게 가운데(위·아래 240px 바깥은 비움)에만 둔다.
   썸네일만 다시 만들기: python3 tools/shorts.py --cover posts/daily/<날짜>.json [id]
 """
@@ -217,17 +219,61 @@ def cover_parts(p):
     return text, q, emo or "🏠"
 
 
+def cover_photo(p):
+    """썸네일 배경 사진: cover.photo(태그) → 영상의 photo 장면 중 사진이 있는 첫 장면. 없으면 None(파란 배경)."""
+    c = p.get("cover") or {}
+    if c.get("photo") is False:
+        return None
+    seed = int(p.get("id", 0))
+    if c.get("photo"):
+        f = find_photo(c["photo"], seed)
+        if f:
+            return f
+    cands = []
+    for ln in p.get("lines", []):
+        for sc in (ln["scene"] if isinstance(ln["scene"], list) else [ln["scene"]]):
+            if sc.get("type") == "photo" and sc.get("photo"):
+                f = find_photo(sc["photo"], seed)
+                if f and f not in cands:
+                    cands.append(f)
+    # 흰 배경 제품 사진·거의 단색·너무 어두운 사진은 어둡게 하면 회색 화면이 되므로 건너뜀(앞 장면 우선)
+    try:
+        from PIL import Image, ImageStat
+        for f in cands:
+            im = Image.open(f).convert("L").resize((108, 192))
+            st = ImageStat.Stat(im)
+            hist = im.histogram()
+            white = sum(hist[226:]) / (108 * 192)
+            if white <= 0.25 and st.stddev[0] >= 25 and st.mean[0] >= 25:
+                return f
+    except Exception:
+        pass
+    return cands[0] if cands else None
+
+
 def cover_html(p):
     text, q, emo = cover_parts(p)
     qd = (f'<div id="q" class="h" style="background:{YEL};color:{INK};border:8px solid {INK};border-radius:28px;padding:18px 40px;'
           f'font-size:110px;box-shadow:14px 14px 0 {INK};transform:rotate(-2deg);white-space:nowrap">{q}</div>') if q else ""
-    return f'''<div class="cv" style="background:{BLUE}">
-<div style="position:absolute;inset:0;background:radial-gradient(circle at 50% 42%,rgba(255,255,255,.18),transparent 60%)"></div>
+    photo = cover_photo(p)
+    if photo:
+        dim = (p.get("cover") or {}).get("dim", 0.5)
+        bg = (f'<div class="cv" style="background:#000">'
+              f'<div style="position:absolute;inset:0;background:url(\'file://{photo}\') center/cover no-repeat"></div>'
+              f'<div style="position:absolute;inset:0;background:rgba(0,0,0,{dim})"></div>'
+              f'<div style="position:absolute;inset:0;background:radial-gradient(ellipse 75% 45% at 50% 52%,rgba(0,0,0,.35),transparent 75%),'
+              f'linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 78%,rgba(0,0,0,.55) 100%)"></div>')
+        emo_px = 230
+    else:
+        bg = (f'<div class="cv" style="background:{BLUE}">'
+              f'<div style="position:absolute;inset:0;background:radial-gradient(circle at 50% 42%,rgba(255,255,255,.18),transparent 60%)"></div>')
+        emo_px = 300
+    return f'''{bg}
 <div style="position:absolute;left:0;right:0;top:250px;display:flex;justify-content:center;gap:24px">
  <div style="background:{LIME};color:{INK};font-weight:900;font-size:52px;padding:14px 36px;border-radius:999px;border:6px solid {INK}">부동산 썰방</div>
  <div style="background:#fff;color:{INK};font-weight:900;font-size:52px;padding:14px 36px;border-radius:999px;border:6px solid {INK}">1분 판례</div></div>
 <div id="box" style="position:absolute;left:60px;right:60px;top:400px;height:1240px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:56px;text-align:center">
- <div>{emoji_html(emo, 300)}</div>
+ <div>{emoji_html(emo, emo_px)}</div>
  <div id="t" class="h" style="font-size:190px;color:#fff;-webkit-text-stroke:16px {INK};paint-order:stroke fill;line-height:1.12">{text}</div>
  {qd}
 </div></div>'''
