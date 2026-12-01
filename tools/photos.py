@@ -98,6 +98,9 @@ def search_pixabay(q, used):
             "img": h["largeImageURL"], "site": "Pixabay"}
 
 
+COVER_BANNED = ("face", "elderly", "old man", "celebrity", "famous", "einstein", "scientist", "model", "selfie", "smile")
+
+
 def search_cover(q, used):
     """썸네일 전용 사진: 가로·정사각 사진 우선, 관련도(태그) 먼저, 같으면 인기(좋아요·다운로드) 높은 사진."""
     qs = q if isinstance(q, list) else [q]
@@ -105,24 +108,25 @@ def search_cover(q, used):
     for i, one in enumerate(qs):
         if one.startswith("id:"):
             return search_pixabay([one], used)
-        ko = any("\uac00" <= ch <= "\ud7a3" for ch in one)
+        if any("\uac00" <= ch <= "\ud7a3" for ch in one):
+            continue  # 한글 검색은 엉뚱한 사진(인물 등)이 걸려 썸네일에는 쓰지 않음 — 영어만
         words = _words(one)
         u = "https://pixabay.com/api/?" + urllib.parse.urlencode(
             {"key": os.environ["PIXABAY_API_KEY"], "q": one[:100], "image_type": "photo", "orientation": "horizontal",
-             "min_width": 1000, "safesearch": "true", "per_page": 80, "order": "popular", "lang": "ko" if ko else "en"})
+             "min_width": 1000, "safesearch": "true", "per_page": 80, "order": "popular", "lang": "en"})
         for h in json.loads(get(u, auth=False)).get("hits", []):
             if f"pixabay-{h['id']}" in used:
                 continue
             tags = [t.strip() for t in h.get("tags", "").lower().split(",")]
             tagstr = " ".join(tags)
-            if any(b in tags or (len(b) > 3 and b in tagstr) for b in BANNED_TAGS):
+            if any(b in tags or (len(b) > 3 and b in tagstr) for b in BANNED_TAGS + COVER_BANNED):
                 continue
             rel = sum(1 for w in words if w in tagstr)
-            if words and rel < max(1, len(words) - 1):
+            if words and rel < (len(words) if len(words) <= 2 else len(words) - 1):  # 검색어 단어가 태그에 (거의) 다 있어야 함
                 continue
             kor = sum(1 for t in KOREAN_TAGS if t in tagstr)
             pop = min(h.get("likes", 0), 400) / 400 + min(h.get("downloads", 0), 40000) / 40000
-            sc = (len(qs) - i) * 3 + rel * 2 + min(kor, 2) + pop  # 앞에 적은 검색어일수록 우선
+            sc = rel * 2 + (len(qs) - i) * 0.5 + min(kor, 2) * 0.5 + pop  # 관련도 우선, 앞 검색어·한국·인기 가점
             if best is None or sc > best[0]:
                 best = (sc, h)
     if not best:
