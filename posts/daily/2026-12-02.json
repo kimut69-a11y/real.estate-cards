@@ -52,7 +52,7 @@
        ],
        "label": "상가 건물 8층",
        "emoji": "🏢",
-       "photo": "auto/S20261202-20"
+       "photo": "auto/S20261202-9"
       }
      ],
      "hl": [
@@ -234,20 +234,16 @@
      "sub": "관리규약: 3개월 연체 시|단전·단수 가능",
      "scene": [
       {
-       "type": "photo",
-       "q": [
-        "legal documents",
-        "contract papers"
-       ],
-       "label": "관리규약",
+       "type": "emoji",
        "emoji": "📕",
-       "photo": "auto/S20261202-22"
+       "label": "관리규약",
+       "bg": "#DCEBFF"
       },
       {
-       "type": "emoji",
-       "emoji": "📅✂️",
-       "label": "3개월 연체 시",
-       "bg": "#DCEBFF"
+       "type": "big",
+       "emoji": "📅",
+       "text": "3개월 연체",
+       "bg": "#FFD23F"
       }
      ],
      "hl": [
@@ -259,15 +255,10 @@
      "sub": "결국 8층은|쓰지도 못함",
      "scene": [
       {
-       "type": "photo",
-       "q": [
-        "korea commercial building",
-        "seoul office building",
-        "상가 건물"
-       ],
+       "type": "emoji",
+       "emoji": "🏢🔒",
        "label": "쓰지 못한 8층",
-       "emoji": "🏢",
-       "photo": "auto/S20261202-9"
+       "bg": "#E3E7EE"
       },
       {
        "type": "big",
