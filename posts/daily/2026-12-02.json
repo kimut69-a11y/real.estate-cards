@@ -1,0 +1,581 @@
+{
+ "date": "2026-12-02",
+ "posts": [
+  {
+   "id": 20261202,
+   "type": "short",
+   "slot": "2026-12-02T21:00",
+   "title": "낙찰받자 단전·단수, 전 주인 관리비 낼까?",
+   "src": "대법원 2004다3598, 3604 (2006.6.29 선고, 파기환송 · 국가법령정보센터 판결문)",
+   "cover": {
+    "emoji": "⚡",
+    "photo_q": [
+     "power outage",
+     "electrical panel",
+     "water faucet",
+     "auction gavel"
+    ]
+   },
+   "caption": "낙찰받은 상가, 전기·물이 끊겨 있었다면? ⚡\n\n한 회사가 경매로 상가 건물 8층을 낙찰받았습니다.\n그런데 전 주인이 관리비를 체납한 상태였습니다. 🏢\n\n관리단은 밀린 관리비를 요구하며\n낙찰 후에도 단전·단수와 엘리베이터 운행 정지를 이어 갔습니다. 🚫\n\n결국 회사는 8층을 쓰지 못했고,\n분쟁은 대법원까지 이어졌습니다. ⚖️\n\n전 주인 관리비, 연체료, 못 쓴 기간 관리비는 누가 낼까요?\n결론은 영상 끝에서 공개합니다. 👉\n\n여러분의 예상은 댓글로 남겨 주시고,\n매일 1분 판례가 궁금하시면 팔로우 부탁드립니다. 💬\n\n⚠️ 실제 판결 기반 각색 · 법률 자문 아님 · 개별 사안은 전문가 상담\n\n#부동산썰방 #부동산판례 #1분판례 #경매 #관리비 #상가경매\n🎙️ AI 음성",
+   "lines": [
+    {
+     "say": "들어봐.",
+     "sub": "들어봐",
+     "scene": {
+      "type": "title",
+      "text": "들어봐"
+     }
+    },
+    {
+     "say": "한 회사가 경매로, 상가 건물 팔 층을 낙찰받았어.",
+     "sub": "한 회사가 경매로|상가 8층 낙찰",
+     "scene": [
+      {
+       "type": "photo",
+       "q": [
+        "judge gavel",
+        "의사봉",
+        "law gavel"
+       ],
+       "label": "경매 낙찰",
+       "emoji": "⚖️"
+      },
+      {
+       "type": "photo",
+       "q": [
+        "korea commercial building",
+        "seoul office building",
+        "상가 건물"
+       ],
+       "label": "상가 건물 8층",
+       "emoji": "🏢"
+      }
+     ],
+     "hl": [
+      "낙찰"
+     ],
+     "pop": [
+      {
+       "e": "🎉",
+       "at": 0.8,
+       "pos": "tr"
+      }
+     ]
+    },
+    {
+     "say": "근데 전 주인이, 관리비를 안 내고 있었어.",
+     "sub": "근데 전 주인이|관리비 체납",
+     "scene": [
+      {
+       "type": "char",
+       "face": "smug",
+       "label": "전 주인",
+       "bg": "#2B2D42"
+      },
+      {
+       "type": "emoji",
+       "emoji": "🧾❌",
+       "label": "밀린 관리비",
+       "bg": "#FFF1C9"
+      }
+     ],
+     "hl": [
+      "관리비"
+     ]
+    },
+    {
+     "say": "관리단은 낙찰자한테, 밀린 관리비를 내라고 했지.",
+     "sub": "관리단: 밀린 관리비|낙찰자가 내라!",
+     "scene": [
+      {
+       "type": "photo",
+       "q": [
+        "korean won",
+        "korean money"
+       ],
+       "label": "밀린 관리비",
+       "emoji": "💸"
+      },
+      {
+       "type": "char",
+       "face": "angry",
+       "label": "관리단",
+       "bg": "#FFD6D6"
+      }
+     ],
+     "hl": [
+      "내라고"
+     ],
+     "pop": [
+      {
+       "t": "헐",
+       "at": 0.8,
+       "pos": "tl"
+      }
+     ]
+    },
+    {
+     "say": "근데 반전, 팔 층은 이미 전기랑 물이 끊겨 있었어.",
+     "sub": "근데 반전|8층은 이미|전기·물 끊김",
+     "scene": [
+      {
+       "type": "big",
+       "emoji": "🤯",
+       "text": "반전",
+       "bg": "#FF8FAB"
+      },
+      {
+       "type": "photo",
+       "q": [
+        "electrical panel",
+        "fuse box",
+        "circuit breaker"
+       ],
+       "label": "단전",
+       "emoji": "⚡"
+      },
+      {
+       "type": "photo",
+       "q": [
+        "water faucet",
+        "tap water",
+        "faucet"
+       ],
+       "label": "단수",
+       "emoji": "🚰"
+      }
+     ],
+     "hl": [
+      "끊겨"
+     ],
+     "pop": [
+      {
+       "t": "실화냐?",
+       "at": 0.3,
+       "pos": "tl"
+      }
+     ]
+    },
+    {
+     "say": "엘리베이터 운행도 멈춘 상태였고.",
+     "sub": "엘리베이터도|운행 정지",
+     "scene": [
+      {
+       "type": "big",
+       "emoji": "🚫",
+       "text": "운행 정지",
+       "bg": "#FFD23F"
+      },
+      {
+       "type": "photo",
+       "q": [
+        "elevator buttons",
+        "elevator panel"
+       ],
+       "label": "엘리베이터 운행 정지",
+       "emoji": "🛗"
+      }
+     ],
+     "hl": [
+      "엘리베이터"
+     ],
+     "pop": [
+      {
+       "e": "😱",
+       "at": 0.6,
+       "pos": "tr"
+      }
+     ]
+    },
+    {
+     "say": "관리단은 낙찰받은 뒤에도, 이걸 계속했어.",
+     "sub": "낙찰받은 뒤에도|계속 단전·단수",
+     "scene": [
+      {
+       "type": "char",
+       "face": "shock",
+       "label": "낙찰받은 회사",
+       "bg": "#FFF1C9"
+      },
+      {
+       "type": "photo",
+       "q": [
+        "electrical panel",
+        "fuse box",
+        "circuit breaker"
+       ],
+       "label": "계속된 단전",
+       "emoji": "🔌"
+      }
+     ],
+     "hl": [
+      "계속"
+     ],
+     "pop": [
+      {
+       "t": "킹받네",
+       "at": 0.8,
+       "pos": "tl",
+       "color": "#FF3B3B"
+      }
+     ]
+    },
+    {
+     "say": "관리규약에, 석 달 넘게 밀리면 끊을 수 있다고 돼 있었거든.",
+     "sub": "관리규약: 3개월 연체 시|단전·단수 가능",
+     "scene": [
+      {
+       "type": "photo",
+       "q": [
+        "law books",
+        "legal documents"
+       ],
+       "label": "관리규약",
+       "emoji": "📕"
+      },
+      {
+       "type": "emoji",
+       "emoji": "📅✂️",
+       "label": "3개월 연체 시",
+       "bg": "#DCEBFF"
+      }
+     ],
+     "hl": [
+      "석 달"
+     ]
+    },
+    {
+     "say": "결국 회사는, 팔 층을 쓰지도 못했어.",
+     "sub": "결국 8층은|쓰지도 못함",
+     "scene": [
+      {
+       "type": "photo",
+       "q": [
+        "korea commercial building",
+        "seoul office building",
+        "상가 건물"
+       ],
+       "label": "쓰지 못한 8층",
+       "emoji": "🏢"
+      },
+      {
+       "type": "big",
+       "emoji": "😭",
+       "text": "사용 불가",
+       "bg": "#E3E7EE"
+      }
+     ],
+     "hl": [
+      "쓰지도"
+     ],
+     "pop": [
+      {
+       "e": "😭",
+       "at": 0.7,
+       "pos": "tr"
+      }
+     ]
+    },
+    {
+     "say": "결국 소송이 붙었고, 관리단은 관리비를 달라고 맞섰지.",
+     "sub": "결국 소송전|관리단은 관리비 청구",
+     "scene": [
+      {
+       "type": "vs",
+       "left": {
+        "face": "angry",
+        "label": "낙찰 회사"
+       },
+       "right": {
+        "face": "smug",
+        "label": "관리단"
+       },
+       "mid": "⚖️"
+      },
+      {
+       "type": "photo",
+       "q": [
+        "law books",
+        "legal documents"
+       ],
+       "label": "관리비 청구",
+       "emoji": "📄"
+      }
+     ],
+     "hl": [
+      "소송"
+     ],
+     "pop": [
+      {
+       "e": "😤",
+       "at": 0.4,
+       "pos": "tr"
+      }
+     ]
+    },
+    {
+     "say": "전 주인 관리비, 낙찰자가 내야 할까?",
+     "sub": "전 주인 관리비|낙찰자가 낼까?",
+     "scene": [
+      {
+       "type": "char",
+       "face": "think",
+       "label": "대법원의 판단은?",
+       "bg": "#E3E7EE"
+      },
+      {
+       "type": "photo",
+       "q": [
+        "judge gavel",
+        "의사봉",
+        "law gavel"
+       ],
+       "label": "전 주인 관리비는?",
+       "emoji": "⚖️"
+      }
+     ],
+     "hl": [
+      "낙찰자"
+     ],
+     "pop": [
+      {
+       "e": "🤔",
+       "at": 0.5,
+       "pos": "tr"
+      }
+     ]
+    },
+    {
+     "say": "대법원은, 공용부분 관리비는 낙찰자가 이어받는다고 했어.",
+     "sub": "대법원: 공용부분 관리비는|낙찰자가 승계",
+     "scene": [
+      {
+       "type": "court",
+       "text": "공용부분 승계",
+       "emoji": "⚖️"
+      },
+      {
+       "type": "photo",
+       "q": [
+        "korean won",
+        "korean money"
+       ],
+       "label": "공용부분 관리비",
+       "emoji": "💰"
+      }
+     ],
+     "hl": [
+      "이어받는다"
+     ]
+    },
+    {
+     "say": "청소비, 수선유지비처럼 건물 공용으로 쓰는 돈이야.",
+     "sub": "청소비·수선유지비 등|공용으로 쓰는 돈",
+     "scene": [
+      {
+       "type": "emoji",
+       "emoji": "🧹🔧",
+       "label": "청소비·수선유지비",
+       "bg": "#DCEBFF"
+      },
+      {
+       "type": "photo",
+       "q": [
+        "boiler room pipes"
+       ],
+       "label": "건물 공용 설비",
+       "emoji": "🔧"
+      }
+     ],
+     "hl": [
+      "공용"
+     ]
+    },
+    {
+     "say": "하지만 연체료는, 이어받지 않는다고 했어.",
+     "sub": "하지만 연체료는|승계 안 됨",
+     "scene": [
+      {
+       "type": "big",
+       "emoji": "🙅",
+       "text": "연체료 X",
+       "bg": "#00C2A8"
+      },
+      {
+       "type": "photo",
+       "q": [
+        "alarm clock"
+       ],
+       "label": "전 주인의 연체",
+       "emoji": "⏰"
+      }
+     ],
+     "hl": [
+      "연체료"
+     ],
+     "pop": [
+      {
+       "t": "대박",
+       "at": 0.4,
+       "pos": "tl",
+       "color": "#00A86B"
+      }
+     ]
+    },
+    {
+     "say": "그리고 전기랑 물을 끊은 건, 불법행위라고 봤어.",
+     "sub": "그리고 단전·단수는|불법행위",
+     "scene": [
+      {
+       "type": "court",
+       "text": "불법행위",
+       "emoji": "⚖️"
+      },
+      {
+       "type": "photo",
+       "q": [
+        "water faucet",
+        "tap water",
+        "faucet"
+       ],
+       "label": "단수는 불법행위",
+       "emoji": "🚰"
+      }
+     ],
+     "hl": [
+      "불법행위"
+     ],
+     "pop": [
+      {
+       "t": "빼박",
+       "at": 0.8,
+       "pos": "tl",
+       "color": "#7B2FF7"
+      }
+     ]
+    },
+    {
+     "say": "회사가 연체한 게 아니니까, 규약대로 했다는 건 안 통한다는 거야.",
+     "sub": "낙찰자가 연체한 게 아님|규약 핑계 안 통함",
+     "scene": [
+      {
+       "type": "photo",
+       "q": [
+        "law books",
+        "legal documents"
+       ],
+       "label": "규약 핑계 안 통함",
+       "emoji": "📕"
+      },
+      {
+       "type": "big",
+       "emoji": "🚫",
+       "text": "핑계 NO",
+       "bg": "#FF8FAB"
+      }
+     ],
+     "hl": [
+      "안 통한다"
+     ]
+    },
+    {
+     "say": "석 달이 지나도, 그 조치가 적법해지진 않는다고 했고.",
+     "sub": "3개월이 지나도|적법해지지 않음",
+     "scene": [
+      {
+       "type": "photo",
+       "q": [
+        "alarm clock"
+       ],
+       "label": "3개월이 지나도",
+       "emoji": "⏰"
+      },
+      {
+       "type": "emoji",
+       "emoji": "📅❌",
+       "label": "여전히 위법",
+       "bg": "#FFF1C9"
+      }
+     ],
+     "hl": [
+      "적법"
+     ]
+    },
+    {
+     "say": "못 쓴 기간의 관리비는, 안 내도 된다고 했지.",
+     "sub": "못 쓴 기간 관리비는|안 내도 된다",
+     "scene": [
+      {
+       "type": "big",
+       "emoji": "🙆",
+       "text": "안 내도 OK",
+       "bg": "#FFD23F"
+      },
+      {
+       "type": "photo",
+       "q": [
+        "house keys",
+        "door key"
+       ],
+       "label": "못 쓴 기간",
+       "emoji": "🔑"
+      }
+     ],
+     "hl": [
+      "안 내도"
+     ],
+     "pop": [
+      {
+       "e": "👀",
+       "at": 0.7,
+       "pos": "tr"
+      }
+     ]
+    },
+    {
+     "say": "배상 범위 같은 건, 고등법원에서 다시 따지라고 돌려보냈어.",
+     "sub": "배상 범위 등은|다시 재판(파기환송)",
+     "scene": [
+      {
+       "type": "court",
+       "text": "파기환송",
+       "emoji": "⚖️"
+      },
+      {
+       "type": "photo",
+       "q": [
+        "judge gavel",
+        "의사봉",
+        "law gavel"
+       ],
+       "label": "고등법원에서 다시 재판",
+       "emoji": "⚖️"
+      }
+     ],
+     "hl": [
+      "다시"
+     ]
+    },
+    {
+     "say": "입찰 전엔, 밀린 관리비부터 꼭 확인해.",
+     "sub": "입찰 전엔 밀린 관리비부터 확인",
+     "scene": {
+      "type": "end",
+      "text": "입찰 전엔<br><span style='color:#FFE14D'>밀린 관리비</span>부터",
+      "sub": "팔로우하면 매일 1분 판례"
+     },
+     "hl": [
+      "밀린 관리비"
+     ],
+     "pop": [
+      {
+       "e": "👍",
+       "at": 0.5,
+       "pos": "br"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
