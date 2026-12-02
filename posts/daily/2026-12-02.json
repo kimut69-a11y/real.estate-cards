@@ -14,7 +14,9 @@
      "electrical panel",
      "water faucet",
      "auction gavel"
-    ]
+    ],
+    "photo": "cand/S20261202-1",
+    "candidates": 6
    },
    "caption": "낙찰받은 상가, 전기·물이 끊겨 있었다면? ⚡\n\n한 회사가 경매로 상가 건물 8층을 낙찰받았습니다.\n그런데 전 주인이 관리비를 체납한 상태였습니다. 🏢\n\n관리단은 밀린 관리비를 요구하며\n낙찰 후에도 단전·단수와 엘리베이터 운행 정지를 이어 갔습니다. 🚫\n\n결국 회사는 8층을 쓰지 못했고,\n분쟁은 대법원까지 이어졌습니다. ⚖️\n\n전 주인 관리비, 연체료, 못 쓴 기간 관리비는 누가 낼까요?\n결론은 영상 끝에서 공개합니다. 👉\n\n여러분의 예상은 댓글로 남겨 주시고,\n매일 1분 판례가 궁금하시면 팔로우 부탁드립니다. 💬\n\n⚠️ 실제 판결 기반 각색 · 법률 자문 아님 · 개별 사안은 전문가 상담\n\n#부동산썰방 #부동산판례 #1분판례 #경매 #관리비 #상가경매\n🎙️ AI 음성",
    "lines": [
@@ -38,7 +40,8 @@
         "law gavel"
        ],
        "label": "경매 낙찰",
-       "emoji": "⚖️"
+       "emoji": "⚖️",
+       "photo": "auto/S20261202-1"
       },
       {
        "type": "photo",
@@ -48,7 +51,8 @@
         "상가 건물"
        ],
        "label": "상가 건물 8층",
-       "emoji": "🏢"
+       "emoji": "🏢",
+       "photo": "auto/S20261202-2"
       }
      ],
      "hl": [
@@ -94,7 +98,8 @@
         "korean money"
        ],
        "label": "밀린 관리비",
-       "emoji": "💸"
+       "emoji": "💸",
+       "photo": "auto/S20261202-3"
       },
       {
        "type": "char",
@@ -132,7 +137,8 @@
         "circuit breaker"
        ],
        "label": "단전",
-       "emoji": "⚡"
+       "emoji": "⚡",
+       "photo": "auto/S20261202-4"
       },
       {
        "type": "photo",
@@ -142,7 +148,8 @@
         "faucet"
        ],
        "label": "단수",
-       "emoji": "🚰"
+       "emoji": "🚰",
+       "photo": "auto/S20261202-5"
       }
      ],
      "hl": [
@@ -173,7 +180,8 @@
         "elevator panel"
        ],
        "label": "엘리베이터 운행 정지",
-       "emoji": "🛗"
+       "emoji": "🛗",
+       "photo": "auto/S20261202-6"
       }
      ],
      "hl": [
@@ -205,7 +213,8 @@
         "circuit breaker"
        ],
        "label": "계속된 단전",
-       "emoji": "🔌"
+       "emoji": "🔌",
+       "photo": "auto/S20261202-7"
       }
      ],
      "hl": [
@@ -231,7 +240,8 @@
         "legal documents"
        ],
        "label": "관리규약",
-       "emoji": "📕"
+       "emoji": "📕",
+       "photo": "auto/S20261202-8"
       },
       {
        "type": "emoji",
@@ -256,7 +266,8 @@
         "상가 건물"
        ],
        "label": "쓰지 못한 8층",
-       "emoji": "🏢"
+       "emoji": "🏢",
+       "photo": "auto/S20261202-9"
       },
       {
        "type": "big",
@@ -299,7 +310,8 @@
         "legal documents"
        ],
        "label": "관리비 청구",
-       "emoji": "📄"
+       "emoji": "📄",
+       "photo": "auto/S20261202-10"
       }
      ],
      "hl": [
@@ -331,7 +343,8 @@
         "law gavel"
        ],
        "label": "전 주인 관리비는?",
-       "emoji": "⚖️"
+       "emoji": "⚖️",
+       "photo": "auto/S20261202-11"
       }
      ],
      "hl": [
@@ -361,7 +374,8 @@
         "korean money"
        ],
        "label": "공용부분 관리비",
-       "emoji": "💰"
+       "emoji": "💰",
+       "photo": "auto/S20261202-12"
       }
      ],
      "hl": [
@@ -384,7 +398,8 @@
         "boiler room pipes"
        ],
        "label": "건물 공용 설비",
-       "emoji": "🔧"
+       "emoji": "🔧",
+       "photo": "auto/S20261202-13"
       }
      ],
      "hl": [
@@ -407,7 +422,8 @@
         "alarm clock"
        ],
        "label": "전 주인의 연체",
-       "emoji": "⏰"
+       "emoji": "⏰",
+       "photo": "auto/S20261202-14"
       }
      ],
      "hl": [
@@ -439,7 +455,8 @@
         "faucet"
        ],
        "label": "단수는 불법행위",
-       "emoji": "🚰"
+       "emoji": "🚰",
+       "photo": "auto/S20261202-15"
       }
      ],
      "hl": [
@@ -465,7 +482,8 @@
         "legal documents"
        ],
        "label": "규약 핑계 안 통함",
-       "emoji": "📕"
+       "emoji": "📕",
+       "photo": "auto/S20261202-16"
       },
       {
        "type": "big",
@@ -488,7 +506,8 @@
         "alarm clock"
        ],
        "label": "3개월이 지나도",
-       "emoji": "⏰"
+       "emoji": "⏰",
+       "photo": "auto/S20261202-17"
       },
       {
        "type": "emoji",
@@ -518,7 +537,8 @@
         "door key"
        ],
        "label": "못 쓴 기간",
-       "emoji": "🔑"
+       "emoji": "🔑",
+       "photo": "auto/S20261202-18"
       }
      ],
      "hl": [
@@ -549,7 +569,8 @@
         "law gavel"
        ],
        "label": "고등법원에서 다시 재판",
-       "emoji": "⚖️"
+       "emoji": "⚖️",
+       "photo": "auto/S20261202-19"
       }
      ],
      "hl": [
