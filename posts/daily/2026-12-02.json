@@ -51,7 +51,8 @@
         "seoul street buildings"
        ],
        "label": "상가 건물 8층",
-       "emoji": "🏢"
+       "emoji": "🏢",
+       "photo": "auto/S20261202-20"
       }
      ],
      "hl": [
@@ -136,7 +137,8 @@
         "electrical switchboard"
        ],
        "label": "단전",
-       "emoji": "⚡"
+       "emoji": "⚡",
+       "photo": "auto/S20261202-21"
       },
       {
        "type": "photo",
@@ -238,7 +240,8 @@
         "contract papers"
        ],
        "label": "관리규약",
-       "emoji": "📕"
+       "emoji": "📕",
+       "photo": "auto/S20261202-22"
       },
       {
        "type": "emoji",

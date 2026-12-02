@@ -119,3 +119,6 @@
 | cand/S20261202-4.jpg | [slavoljubovski on Pixabay](https://pixabay.com/photos/hand-washing-soap-wash-hygiene-4818792/) | Pixabay License |
 | cand/S20261202-5.jpg | [ClickerHappy on Pixabay](https://pixabay.com/photos/water-tap-black-and-white-macro-2825771/) | Pixabay License |
 | cand/S20261202-6.jpg | [StockSnap on Pixabay](https://pixabay.com/photos/panel-solar-power-energy-2562239/) | Pixabay License |
+| auto/S20261202-20.jpg | [rmsep4 on Pixabay](https://pixabay.com/photos/south-korea-street-night-seoul-6918830/) | Pixabay License |
+| auto/S20261202-21.jpg | [StephanieAlbert on Pixabay](https://pixabay.com/photos/fuse-box-old-electricity-backup-3345191/) | Pixabay License |
+| auto/S20261202-22.jpg | [tookapic on Pixabay](https://pixabay.com/photos/passport-canada-document-933051/) | Pixabay License |
