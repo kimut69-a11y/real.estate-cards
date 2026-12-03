@@ -97,7 +97,7 @@
      ]
     },
     {
-     "say": "이 년이 끝나갈 즈음, 세입자가 계약갱신을 요구했지.",
+     "say": "전세 이 년이 끝날 무렵, 세입자가 계약 갱신을 요구했어.",
      "sub": "2년 끝날 즈음|계약갱신 요구",
      "scene": [
       {
@@ -119,7 +119,7 @@
       }
      ],
      "hl": [
-      "계약갱신"
+      "계약 갱신"
      ]
     },
     {
@@ -165,14 +165,10 @@
      "sub": "세입자는 결국|집을 비워 줌",
      "scene": [
       {
-       "type": "photo",
-       "q": [
-        "moving boxes",
-        "cardboard boxes"
-       ],
+       "type": "emoji",
+       "emoji": "📦🚚",
        "label": "이사",
-       "emoji": "📦",
-       "photo": "auto/S20261203-4"
+       "bg": "#FFF1C9"
       },
       {
        "type": "char",
@@ -235,7 +231,7 @@
        ],
        "label": "새 임대차 계약",
        "emoji": "📝",
-       "photo": "auto/S20261203-18"
+       "photo": "cand/S20261203-6"
       },
       {
        "type": "char",
@@ -522,15 +518,10 @@
      "sub": "정당한 사유 조건 ①|거절 때 예측 못 한 일",
      "scene": [
       {
-       "type": "photo",
-       "q": [
-        "legal documents",
-        "document stamp",
-        "law book"
-       ],
+       "type": "emoji",
+       "emoji": "📕⚖️",
        "label": "정당한 사유 조건 ①",
-       "emoji": "📕",
-       "photo": "auto/S20261203-21"
+       "bg": "#E3E7EE"
       },
       {
        "type": "emoji",
