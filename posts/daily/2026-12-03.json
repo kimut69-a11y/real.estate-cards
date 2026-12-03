@@ -56,7 +56,7 @@
      "apartment for rent",
      "landlord keys"
     ],
-    "photo": "cand/S20261203-1",
+    "photo": "cand/S20261203-2",
     "candidates": 6
    },
    "caption": "'내가 들어가 살게요' 하던 집주인, 새 세입자를 받았다면? 🏠\n\n서울 서대문구 아파트에 보증금 6억 6,000만 원으로\n전세를 살던 세입자가 계약갱신을 요구했습니다. 📝\n\n집주인은 직접 살겠다며 거절했고,\n세입자는 결국 집을 비워 줬습니다. 📦\n\n그런데 갱신 기간이 끝나기도 전에 집주인은\n보증금 8억 2,000만 원에 새 세입자와 계약했습니다. 📈\n\n세입자는 손해배상을 청구했고, 사건은 대법원까지 갔습니다.\n결론은 영상 끝에서 공개합니다. ⚖️\n\n여러분의 예상은 댓글로 남겨 주시고,\n매일 1분 판례가 궁금하시면 팔로우 부탁드립니다. 👉\n\n⚠️ 실제 판결 기반 각색 · 법률 자문 아님 · 개별 사안은 전문가 상담\n\n#부동산썰방 #부동산판례 #1분판례 #계약갱신청구권 #실거주 #전세\n🎙️ AI 음성",
@@ -109,12 +109,12 @@
       {
        "type": "photo",
        "q": [
-        "contract signing document",
-        "real estate contract"
+        "signing contract",
+        "pen signature",
+        "contract pen"
        ],
        "label": "갱신 요구",
-       "emoji": "📝",
-       "photo": "auto/S20261203-2"
+       "emoji": "📝"
       }
      ],
      "hl": [
@@ -228,12 +228,12 @@
       {
        "type": "photo",
        "q": [
-        "contract signing document",
-        "real estate contract"
+        "house keys handover",
+        "keys in hand",
+        "house model keys"
        ],
        "label": "새 임대차 계약",
-       "emoji": "📝",
-       "photo": "auto/S20261203-6"
+       "emoji": "📝"
       },
       {
        "type": "char",
@@ -308,12 +308,12 @@
       {
        "type": "photo",
        "q": [
-        "law books",
-        "legal documents"
+        "lawsuit documents",
+        "legal document pen",
+        "law gavel"
        ],
        "label": "손해배상 청구",
-       "emoji": "📄",
-       "photo": "auto/S20261203-7"
+       "emoji": "📄"
       }
      ],
      "hl": [
@@ -355,13 +355,12 @@
       {
        "type": "photo",
        "q": [
-        "seoul villa houses",
         "서울 빌라",
-        "korea residential buildings"
+        "서울 주택가",
+        "seoul residential street"
        ],
        "label": "다른 집 세입자 6명",
-       "emoji": "🏘️",
-       "photo": "auto/S20261203-8"
+       "emoji": "🏘️"
       },
       {
        "type": "photo",
@@ -521,12 +520,12 @@
       {
        "type": "photo",
        "q": [
-        "law books",
-        "legal documents"
+        "legal documents",
+        "document stamp",
+        "law book"
        ],
        "label": "정당한 사유 조건 ①",
-       "emoji": "📕",
-       "photo": "auto/S20261203-13"
+       "emoji": "📕"
       },
       {
        "type": "emoji",
