@@ -114,7 +114,8 @@
         "contract pen"
        ],
        "label": "갱신 요구",
-       "emoji": "📝"
+       "emoji": "📝",
+       "photo": "auto/S20261203-17"
       }
      ],
      "hl": [
@@ -233,7 +234,8 @@
         "house model keys"
        ],
        "label": "새 임대차 계약",
-       "emoji": "📝"
+       "emoji": "📝",
+       "photo": "auto/S20261203-18"
       },
       {
        "type": "char",
@@ -313,7 +315,8 @@
         "law gavel"
        ],
        "label": "손해배상 청구",
-       "emoji": "📄"
+       "emoji": "📄",
+       "photo": "auto/S20261203-19"
       }
      ],
      "hl": [
@@ -360,7 +363,8 @@
         "seoul residential street"
        ],
        "label": "다른 집 세입자 6명",
-       "emoji": "🏘️"
+       "emoji": "🏘️",
+       "photo": "auto/S20261203-20"
       },
       {
        "type": "photo",
@@ -525,7 +529,8 @@
         "law book"
        ],
        "label": "정당한 사유 조건 ①",
-       "emoji": "📕"
+       "emoji": "📕",
+       "photo": "auto/S20261203-21"
       },
       {
        "type": "emoji",

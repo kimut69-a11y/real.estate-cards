@@ -144,3 +144,8 @@
 | cand/S20261203-4.jpg | [stevepb on Pixabay](https://pixabay.com/photos/keys-open-locks-security-unlock-525732/) | Pixabay License |
 | cand/S20261203-5.jpg | [23555986 on Pixabay](https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/) | Pixabay License |
 | cand/S20261203-6.jpg | [geralt on Pixabay](https://pixabay.com/photos/hand-key-house-keys-keys-101003/) | Pixabay License |
+| auto/S20261203-17.jpg | [truthseeker08 on Pixabay](https://pixabay.com/photos/psd-writing-hand-write-writing-1901832/) | Pixabay License |
+| auto/S20261203-18.jpg | [antonin77 on Pixabay](https://pixabay.com/photos/apartment-to-sell-landlord-sold-743378/) | Pixabay License |
+| auto/S20261203-19.jpg | [stevepb on Pixabay](https://pixabay.com/photos/binding-contract-contract-secure-948442/) | Pixabay License |
+| auto/S20261203-20.jpg | [rmsep4 on Pixabay](https://pixabay.com/photos/south-korea-street-dusk-sunset-6918822/) | Pixabay License |
+| auto/S20261203-21.jpg | [Sandra-Gabriel on Pixabay](https://pixabay.com/photos/passport-stamps-visa-travel-5424543/) | Pixabay License |
