@@ -35,13 +35,11 @@
       {
        "type": "photo",
        "q": [
-        "seoul villa houses",
-        "서울 빌라",
-        "korea residential buildings"
+        "서울 주택가",
+        "seoul residential street"
        ],
        "label": "고양의 한 집",
-       "emoji": "🏘️",
-       "photo": "auto/S20261204-1"
+       "emoji": "🏘️"
       },
       {
        "type": "money",
@@ -86,12 +84,12 @@
       {
        "type": "photo",
        "q": [
-        "contract signing document",
-        "real estate contract"
+        "signing contract",
+        "pen signature",
+        "contract pen"
        ],
        "label": "새집 계약",
-       "emoji": "📝",
-       "photo": "auto/S20261204-3"
+       "emoji": "📝"
       },
       {
        "type": "money",
@@ -251,12 +249,11 @@
       {
        "type": "photo",
        "q": [
-        "contract signing document",
-        "real estate contract"
+        "crumpled paper",
+        "torn paper"
        ],
        "label": "새집 계약 무산",
-       "emoji": "📄",
-       "photo": "auto/S20261204-8"
+       "emoji": "📄"
       },
       {
        "type": "money",
@@ -455,13 +452,12 @@
       {
        "type": "photo",
        "q": [
-        "seoul villa houses",
-        "서울 빌라",
-        "korea residential buildings"
+        "seoul apartments",
+        "아파트 단지",
+        "아파트"
        ],
        "label": "법원의 이유 ②",
-       "emoji": "🏘️",
-       "photo": "auto/S20261204-13"
+       "emoji": "🏘️"
       }
      ],
      "hl": [
