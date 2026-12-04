@@ -170,3 +170,7 @@
 | cand/S20261204-4.jpg | [Pexels on Pixabay](https://pixabay.com/photos/house-garage-driveway-architecture-1867187/) | Pixabay License |
 | cand/S20261204-5.jpg | [image4you on Pixabay](https://pixabay.com/photos/house-structure-real-estate-concept-1353389/) | Pixabay License |
 | cand/S20261204-6.jpg | [PublicDomainPictures on Pixabay](https://pixabay.com/photos/architecture-buildings-city-22039/) | Pixabay License |
+| auto/S20261204-16.jpg | [Jedaiwon on Pixabay](https://pixabay.com/photos/jongno-street-buildings-city-urban-7378481/) | Pixabay License |
+| auto/S20261204-17.jpg | [StoryTaler on Pixabay](https://pixabay.com/photos/christmas-pen-writing-letter-hand-8390140/) | Pixabay License |
+| auto/S20261204-18.jpg | [41330 on Pixabay](https://pixabay.com/photos/crumpled-paper-abstract-antique-1551431/) | Pixabay License |
+| auto/S20261204-19.jpg | [cskkkk on Pixabay](https://pixabay.com/photos/city-downtown-urban-buildings-7095485/) | Pixabay License |

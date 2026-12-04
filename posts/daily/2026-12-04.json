@@ -39,7 +39,8 @@
         "seoul residential street"
        ],
        "label": "고양의 한 집",
-       "emoji": "🏘️"
+       "emoji": "🏘️",
+       "photo": "auto/S20261204-16"
       },
       {
        "type": "money",
@@ -89,7 +90,8 @@
         "contract pen"
        ],
        "label": "새집 계약",
-       "emoji": "📝"
+       "emoji": "📝",
+       "photo": "auto/S20261204-17"
       },
       {
        "type": "money",
@@ -253,7 +255,8 @@
         "torn paper"
        ],
        "label": "새집 계약 무산",
-       "emoji": "📄"
+       "emoji": "📄",
+       "photo": "auto/S20261204-18"
       },
       {
        "type": "money",
@@ -457,7 +460,8 @@
         "아파트"
        ],
        "label": "법원의 이유 ②",
-       "emoji": "🏘️"
+       "emoji": "🏘️",
+       "photo": "auto/S20261204-19"
       }
      ],
      "hl": [
