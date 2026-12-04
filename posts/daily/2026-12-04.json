@@ -14,7 +14,9 @@
      "house keys",
      "real estate contract",
      "seoul villa"
-    ]
+    ],
+    "photo": "cand/S20261204-1",
+    "candidates": 6
    },
    "caption": "보증금을 못 받아 새집 계약금을 날렸다면, 집주인이 물어줘야 할까요? 🏠\n\n경기도 고양의 한 집에 보증금 1억 6,000만 원으로\n세를 살던 세입자가 계약 만료를 앞두고 이사를 알렸습니다. 📝\n\n세입자는 새집을 계약하며 계약금 2,200만 원을 냈고,\n보증금을 제때 돌려달라고 집주인에게 여러 번 요청했습니다. 💬\n\n하지만 집주인은 새 세입자를 구해야 돌려줄 수 있다고 했고,\n세입자는 잔금을 못 내 계약금 1,500만 원을 잃었습니다. 💸\n\n1심은 계약금 손해를 인정하지 않았습니다.\n2심의 결론은 영상 끝에서 공개합니다. ⚖️\n\n여러분의 예상은 댓글로 남겨 주시고,\n매일 1분 판례가 궁금하시면 팔로우 부탁드립니다. 👉\n\n⚠️ 실제 판결 기반 각색 · 법률 자문 아님 · 개별 사안은 전문가 상담\n\n#부동산썰방 #부동산판례 #1분판례 #전세보증금 #계약금 #세입자\n🎙️ AI 음성",
    "lines": [
@@ -38,7 +40,8 @@
         "korea residential buildings"
        ],
        "label": "고양의 한 집",
-       "emoji": "🏘️"
+       "emoji": "🏘️",
+       "photo": "auto/S20261204-1"
       },
       {
        "type": "money",
@@ -68,7 +71,8 @@
         "alarm clock"
        ],
        "label": "계약 만료 전 통보",
-       "emoji": "⏰"
+       "emoji": "⏰",
+       "photo": "auto/S20261204-2"
       }
      ],
      "hl": [
@@ -86,7 +90,8 @@
         "real estate contract"
        ],
        "label": "새집 계약",
-       "emoji": "📝"
+       "emoji": "📝",
+       "photo": "auto/S20261204-3"
       },
       {
        "type": "money",
@@ -124,7 +129,8 @@
         "korean money"
        ],
        "label": "보증금으로 잔금",
-       "emoji": "💰"
+       "emoji": "💰",
+       "photo": "auto/S20261204-4"
       },
       {
        "type": "big",
@@ -175,7 +181,8 @@
         "alarm clock"
        ],
        "label": "만기 전날",
-       "emoji": "⏰"
+       "emoji": "⏰",
+       "photo": "auto/S20261204-5"
       },
       {
        "type": "photo",
@@ -184,7 +191,8 @@
         "door key"
        ],
        "label": "새 세입자부터",
-       "emoji": "🔑"
+       "emoji": "🔑",
+       "photo": "auto/S20261204-6"
       },
       {
        "type": "big",
@@ -214,7 +222,8 @@
         "seoul apartments night"
        ],
        "label": "만기일",
-       "emoji": "🌙"
+       "emoji": "🌙",
+       "photo": "auto/S20261204-7"
       },
       {
        "type": "money",
@@ -246,7 +255,8 @@
         "real estate contract"
        ],
        "label": "새집 계약 무산",
-       "emoji": "📄"
+       "emoji": "📄",
+       "photo": "auto/S20261204-8"
       },
       {
        "type": "money",
@@ -291,7 +301,8 @@
         "legal documents"
        ],
        "label": "손해배상 청구",
-       "emoji": "📄"
+       "emoji": "📄",
+       "photo": "auto/S20261204-9"
       }
      ],
      "hl": [
@@ -351,7 +362,8 @@
         "law gavel"
        ],
        "label": "2심의 판단은?",
-       "emoji": "⚖️"
+       "emoji": "⚖️",
+       "photo": "auto/S20261204-10"
       }
      ],
      "hl": [
@@ -389,7 +401,8 @@
         "law gavel"
        ],
        "label": "2심 판결",
-       "emoji": "⚖️"
+       "emoji": "⚖️",
+       "photo": "auto/S20261204-11"
       }
      ],
      "hl": [
@@ -415,7 +428,8 @@
         "legal documents"
        ],
        "label": "법원의 이유 ①",
-       "emoji": "📕"
+       "emoji": "📕",
+       "photo": "auto/S20261204-12"
       },
       {
        "type": "big",
@@ -446,7 +460,8 @@
         "korea residential buildings"
        ],
        "label": "법원의 이유 ②",
-       "emoji": "🏘️"
+       "emoji": "🏘️",
+       "photo": "auto/S20261204-13"
       }
      ],
      "hl": [
@@ -470,7 +485,8 @@
         "door key"
        ],
        "label": "반환 거절",
-       "emoji": "🔑"
+       "emoji": "🔑",
+       "photo": "auto/S20261204-14"
       },
       {
        "type": "big",
@@ -494,7 +510,8 @@
         "korean money"
        ],
        "label": "알고 있었던 손해",
-       "emoji": "💰"
+       "emoji": "💰",
+       "photo": "auto/S20261204-15"
       },
       {
        "type": "emoji",
