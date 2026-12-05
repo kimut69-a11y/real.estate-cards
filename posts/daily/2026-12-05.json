@@ -54,7 +54,9 @@
      "water leak ceiling",
      "apartment bathroom",
      "seoul apartments"
-    ]
+    ],
+    "photo": "cand/S20261205-1",
+    "candidates": 6
    },
    "caption": "산 지 넉 달 만에 아랫집으로 물이 샜다면, 전 주인이 물어줘야 할까요? 💧\n\n2019년 6월 서울의 한 아파트를 계약한 부부는\n8월에 잔금을 내고 집을 넘겨받았습니다. 🏢\n\n그런데 10월부터 아랫집으로 누수가 생겼고,\n욕실을 다시 공사하느라 수리비가 1,000만 원 넘게 들었습니다. 🛁\n\n부부는 원래부터 하자가 있던 집이라며\n전 주인에게 수리비를 청구했습니다. ⚖️\n\n법원의 결론은 영상 끝에서 공개합니다.\n여러분의 예상은 댓글로 남겨 주세요! 💬\n\n매일 1분 판례가 궁금하시면 팔로우 부탁드립니다. 👉\n\n⚠️ 실제 판결 기반 각색 · 법률 자문 아님 · 개별 사안은 전문가 상담\n\n#부동산썰방 #부동산판례 #1분판례 #누수 #하자담보책임 #아파트매매\n🎙️ AI 음성",
    "lines": [
@@ -78,7 +80,8 @@
         "아파트"
        ],
        "label": "서울의 한 아파트",
-       "emoji": "🏢"
+       "emoji": "🏢",
+       "photo": "auto/S20261205-1"
       },
       {
        "type": "char",
@@ -102,7 +105,8 @@
         "real estate contract"
        ],
        "label": "2019년 6월 매매계약",
-       "emoji": "📝"
+       "emoji": "📝",
+       "photo": "auto/S20261205-2"
       },
       {
        "type": "photo",
@@ -111,7 +115,8 @@
         "door key"
        ],
        "label": "8월 집 넘겨받음",
-       "emoji": "🔑"
+       "emoji": "🔑",
+       "photo": "auto/S20261205-3"
       }
      ],
      "hl": [
@@ -165,7 +170,8 @@
        "calendar page"
       ],
       "label": "계약 4개월 만",
-      "emoji": "📅"
+      "emoji": "📅",
+      "photo": "auto/S20261205-4"
      },
      "hl": [
       "넉 달"
@@ -189,7 +195,8 @@
         "bathroom renovation"
        ],
        "label": "욕실 재공사",
-       "emoji": "🛁"
+       "emoji": "🛁",
+       "photo": "auto/S20261205-5"
       },
       {
        "type": "emoji",
@@ -241,7 +248,8 @@
         "korean money"
        ],
        "label": "수리비 청구",
-       "emoji": "💰"
+       "emoji": "💰",
+       "photo": "auto/S20261205-6"
       }
      ],
      "hl": [
@@ -265,7 +273,8 @@
         "boiler room pipes"
        ],
        "label": "원래 있던 하자?",
-       "emoji": "🔧"
+       "emoji": "🔧",
+       "photo": "auto/S20261205-7"
       },
       {
        "type": "char",
@@ -310,7 +319,8 @@
         "seoul apartments night"
        ],
        "label": "지은 지 14년",
-       "emoji": "🏢"
+       "emoji": "🏢",
+       "photo": "auto/S20261205-8"
       }
      ],
      "hl": [
@@ -335,7 +345,8 @@
         "seoul apartments"
        ],
        "label": "같은 단지",
-       "emoji": "🏘️"
+       "emoji": "🏘️",
+       "photo": "auto/S20261205-9"
       },
       {
        "type": "emoji",
@@ -385,7 +396,8 @@
         "law gavel"
        ],
        "label": "법원의 결론",
-       "emoji": "⚖️"
+       "emoji": "⚖️",
+       "photo": "auto/S20261205-10"
       },
       {
        "type": "vs",
@@ -423,7 +435,8 @@
         "legal documents"
        ],
        "label": "판단 기준",
-       "emoji": "📚"
+       "emoji": "📚",
+       "photo": "auto/S20261205-11"
       },
       {
        "type": "emoji",
@@ -453,7 +466,8 @@
         "water pipes"
        ],
        "label": "원인 생기면 바로 누수",
-       "emoji": "🚰"
+       "emoji": "🚰",
+       "photo": "auto/S20261205-12"
       }
      ],
      "hl": [
@@ -477,7 +491,8 @@
         "calendar page"
        ],
        "label": "계약은 6월·이전은 8월",
-       "emoji": "📅"
+       "emoji": "📅",
+       "photo": "auto/S20261205-13"
       },
       {
        "type": "char",
@@ -514,7 +529,8 @@
         "korean money"
        ],
        "label": "수리비는 부부 몫",
-       "emoji": "💸"
+       "emoji": "💸",
+       "photo": "auto/S20261205-14"
       }
      ],
      "hl": [
