@@ -1,0 +1,511 @@
+{
+ "date": "2026-12-06",
+ "posts": [
+  {
+   "id": 20261206,
+   "type": "short",
+   "slot": "2026-12-06T21:00",
+   "title": "분양 때 없던 7m 대문, 배상받을까?",
+   "src": "대법원 2024다267994 (2024.12.12 선고, 파기환송 · 원심 서울서부지법 2023나45016 · 국가법령정보센터 판결문, 법률신문·뉴시스 2025.1 보도)",
+   "cover": {
+    "emoji": "🏢",
+    "photo_q": [
+     "apartment entrance gate",
+     "apartment gate",
+     "apartment complex entrance"
+    ]
+   },
+   "caption": "분양 때 없던 7m 대문이 창밖에 들어섰다면, 배상받을 수 있을까요? 🏢\n\n서울 은평구의 한 재개발 아파트,\n분양 계약 약 2년 6개월 뒤 설계가 바뀌었습니다. 📐\n\n단지 입구에 길이 22.8m, 높이 7m의 문주가 새로 생겼고,\n경비실 위치도 옮겨졌습니다. 🏗️\n\n2~3층 집주인 8명은 창밖 풍경이 가려졌다며\n조합을 상대로 소송을 냈습니다. ⚖️\n\n1심과 2심의 판단, 그리고 대법원의 결론은\n영상 끝에서 공개합니다. 여러분의 예상은 댓글로 남겨 주세요! 💬\n\n매일 1분 판례가 궁금하시면 팔로우 부탁드립니다. 👉\n\n⚠️ 실제 판결 기반 각색 · 법률 자문 아님 · 개별 사안은 전문가 상담\n\n#부동산썰방 #부동산판례 #1분판례 #분양계약 #조망권 #재개발아파트\n🎙️ AI 음성",
+   "lines": [
+    {
+     "say": "들어봐.",
+     "sub": "들어봐",
+     "scene": {
+      "type": "title",
+      "text": "들어봐"
+     }
+    },
+    {
+     "say": "서울 은평구의 새 재개발 아파트를 분양받은 주민들이 있었어.",
+     "sub": "서울 은평구 재개발 아파트|분양받은 주민들",
+     "hl": [
+      "분양받은"
+     ],
+     "scene": [
+      {
+       "type": "photo",
+       "q": [
+        "seoul apartments",
+        "아파트 단지",
+        "아파트"
+       ],
+       "label": "서울 은평구 새 아파트",
+       "emoji": "🏢"
+      },
+      {
+       "type": "char",
+       "face": "happy",
+       "label": "분양받은 주민",
+       "bg": "#FFF1C9"
+      }
+     ]
+    },
+    {
+     "say": "근데 반전, 창밖에 처음 보는 거대한 구조물이 들어선 거야.",
+     "sub": "근데 반전|창밖에 거대한 구조물",
+     "hl": [
+      "반전",
+      "거대한 구조물"
+     ],
+     "scene": [
+      {
+       "type": "big",
+       "emoji": "🤯",
+       "text": "반전",
+       "bg": "#FF8FAB"
+      },
+      {
+       "type": "photo",
+       "q": [
+        "apartment entrance gate",
+        "apartment gate",
+        "seoul apartments"
+       ],
+       "label": "단지 입구에 생긴 구조물",
+       "emoji": "🏗️"
+      }
+     ],
+     "pop": [
+      {
+       "t": "헐",
+       "at": 0.3,
+       "pos": "tl"
+      }
+     ]
+    },
+    {
+     "say": "단지 입구 대문 같은 문주였는데, 길이 이십이 점 팔 미터에 높이가 칠 미터야.",
+     "sub": "단지 입구 대문 '문주'|길이 22.8m · 높이 7m",
+     "hl": [
+      "22.8m",
+      "7m"
+     ],
+     "scene": [
+      {
+       "type": "emoji",
+       "emoji": "🏯🚪",
+       "label": "단지 입구 문주",
+       "bg": "#FFE7A3"
+      },
+      {
+       "type": "title",
+       "text": "높이 7m",
+       "color": "#E3FF5C"
+      }
+     ],
+     "pop": [
+      {
+       "t": "실화냐?",
+       "at": 0.8,
+       "pos": "tl"
+      }
+     ]
+    },
+    {
+     "say": "분양할 때 보여준 조감도랑 모형에는 없던 거였어.",
+     "sub": "분양 때 조감도·모형엔|없던 구조물",
+     "hl": [
+      "없던"
+     ],
+     "scene": [
+      {
+       "type": "photo",
+       "q": [
+        "architectural model",
+        "building model"
+       ],
+       "label": "분양 때 본 모형",
+       "emoji": "🏘️"
+      },
+      {
+       "type": "big",
+       "emoji": "❌",
+       "text": "계획에 없음",
+       "bg": "#FFC6C6",
+       "size": 130
+      }
+     ],
+     "pop": [
+      {
+       "e": "😤",
+       "at": 0.8,
+       "pos": "tr"
+      }
+     ]
+    },
+    {
+     "say": "경비실도 원래 옆 동 앞이었는데, 이 동 앞으로 옮겨졌고.",
+     "sub": "경비실도|옆 동 앞에서 이쪽으로 이동",
+     "hl": [
+      "경비실"
+     ],
+     "scene": [
+      {
+       "type": "photo",
+       "q": [
+        "seoul residential street",
+        "서울 주택가"
+       ],
+       "label": "경비실 위치 변경",
+       "emoji": "🏠"
+      },
+      {
+       "type": "emoji",
+       "emoji": "🏠➡️🏢",
+       "label": "경비실 이동",
+       "bg": "#DCEBFF"
+      }
+     ]
+    },
+    {
+     "say": "분양 계약하고 이 년 반이 지나서 설계를 바꾼 거래.",
+     "sub": "분양 계약 2년 6개월 뒤|설계 변경",
+     "hl": [
+      "설계 변경"
+     ],
+     "scene": [
+      {
+       "type": "photo",
+       "q": [
+        "calendar",
+        "calendar page"
+       ],
+       "label": "계약 2년 6개월 뒤",
+       "emoji": "📅"
+      },
+      {
+       "type": "emoji",
+       "emoji": "📐✏️",
+       "label": "설계 변경",
+       "bg": "#E8F5E9"
+      }
+     ],
+     "pop": [
+      {
+       "e": "👀",
+       "at": 0.6,
+       "pos": "tr"
+      }
+     ]
+    },
+    {
+     "say": "이층과 삼층 집주인 여덟 명이 창밖 풍경을 가렸다며 소송을 냈어.",
+     "sub": "2~3층 집주인 8명|\"창밖이 막혔다\"|소송 제기",
+     "hl": [
+      "8명",
+      "소송"
+     ],
+     "scene": [
+      {
+       "type": "photo",
+       "q": [
+        "apartment window view",
+        "window view city"
+       ],
+       "label": "저층 세대 창밖",
+       "emoji": "🪟"
+      },
+      {
+       "type": "char",
+       "face": "angry",
+       "say": "창밖이 막혔어요!",
+       "label": "2~3층 주민 8명",
+       "bg": "#FFC6C6"
+      },
+      {
+       "type": "court",
+       "text": "소송 시작",
+       "emoji": "📄"
+      }
+     ],
+     "pop": [
+      {
+       "e": "😡",
+       "at": 0.4,
+       "pos": "tr"
+      }
+     ]
+    },
+    {
+     "say": "법원은 배상하라고 했을까?",
+     "sub": "법원은 배상하라고 했을까?",
+     "hl": [
+      "배상"
+     ],
+     "scene": {
+      "type": "court",
+      "text": "법원의 판단은?"
+     },
+     "pop": [
+      {
+       "e": "🤔",
+       "at": 0.5,
+       "pos": "tr"
+      }
+     ]
+    },
+    {
+     "say": "일심과 이심은 주민들 손을 들어줬어.",
+     "sub": "1심·2심은|주민 손을 들어줌",
+     "hl": [
+      "주민"
+     ],
+     "scene": [
+      {
+       "type": "photo",
+       "q": [
+        "judge gavel",
+        "의사봉",
+        "law gavel"
+       ],
+       "label": "1심·2심",
+       "emoji": "⚖️"
+      },
+      {
+       "type": "vs",
+       "left": {
+        "face": "happy",
+        "label": "주민"
+       },
+       "right": {
+        "face": "sad",
+        "label": "조합"
+       },
+       "mid": "🏆"
+      }
+     ]
+    },
+    {
+     "say": "근데 대법원에서 뒤집혔어.",
+     "sub": "근데 대법원에서|뒤집혔다",
+     "hl": [
+      "뒤집혔다"
+     ],
+     "scene": [
+      {
+       "type": "big",
+       "emoji": "🔄",
+       "text": "뒤집힘",
+       "bg": "#FFD23F"
+      },
+      {
+       "type": "court",
+       "text": "대법원",
+       "emoji": "⚖️"
+      }
+     ],
+     "pop": [
+      {
+       "t": "대박",
+       "at": 0.7,
+       "pos": "tl",
+       "color": "#FF3B3B"
+      }
+     ]
+    },
+    {
+     "say": "창밖에서 구조물이 보이는 비율은 최대 이십 퍼센트 정도였대.",
+     "sub": "창밖 시야에서 가린 비율|최대 20% 정도",
+     "hl": [
+      "20%"
+     ],
+     "scene": [
+      {
+       "type": "photo",
+       "q": [
+        "apartment window view",
+        "window view city"
+       ],
+       "label": "시야 가림 최대 20%",
+       "emoji": "🪟"
+      },
+      {
+       "type": "title",
+       "text": "최대 20%",
+       "color": "#E3FF5C"
+      }
+     ]
+    },
+    {
+     "say": "햇빛 드는 시간이나 하늘이 보이는 정도도 달라진 게 없어 보였고.",
+     "sub": "햇빛 드는 시간·하늘 보이는 정도|변화 없어 보임",
+     "hl": [
+      "변화 없어"
+     ],
+     "scene": [
+      {
+       "type": "photo",
+       "q": [
+        "sunlight window",
+        "sunlight through window"
+       ],
+       "label": "일조·하늘 조망",
+       "emoji": "☀️"
+      },
+      {
+       "type": "photo",
+       "q": [
+        "blue sky clouds",
+        "sky clouds"
+       ],
+       "label": "하늘 조망도 그대로",
+       "emoji": "☁️"
+      }
+     ]
+    },
+    {
+     "say": "게다가 계약서에 조경 시공 계획은 바뀔 수 있다는 문구가 있었어.",
+     "sub": "계약서에|\"조경 계획은 변경될 수 있음\"",
+     "hl": [
+      "변경될 수 있음"
+     ],
+     "scene": [
+      {
+       "type": "big",
+       "emoji": "📝",
+       "text": "계약서 문구",
+       "bg": "#FFD23F",
+       "size": 130
+      },
+      {
+       "type": "photo",
+       "q": [
+        "contract signing document",
+        "real estate contract"
+       ],
+       "label": "분양계약서",
+       "emoji": "📝"
+      }
+     ],
+     "pop": [
+      {
+       "t": "빼박",
+       "at": 0.6,
+       "pos": "tl"
+      }
+     ]
+    },
+    {
+     "say": "저층이라 주변에 구조물이 생기면 시야가 좀 가릴 수 있다는 것도 예상할 수 있었다는 거야.",
+     "sub": "저층이면|구조물에 시야 일부 가림|예상할 수 있었다",
+     "hl": [
+      "예상할 수"
+     ],
+     "scene": [
+      {
+       "type": "photo",
+       "q": [
+        "seoul apartments",
+        "아파트 단지",
+        "아파트"
+       ],
+       "label": "저층 세대",
+       "emoji": "🏢"
+      },
+      {
+       "type": "char",
+       "face": "think",
+       "label": "대법원",
+       "bg": "#FFF1C9"
+      },
+      {
+       "type": "emoji",
+       "emoji": "🏢👀",
+       "label": "예상 가능한 범위",
+       "bg": "#DCEBFF"
+      }
+     ]
+    },
+    {
+     "say": "주민 공람 때 이의를 낸 사람도 원고 한 명뿐이었대.",
+     "sub": "주민 공람 때 이의 제기|원고 1명뿐",
+     "hl": [
+      "1명뿐"
+     ],
+     "scene": [
+      {
+       "type": "big",
+       "emoji": "☝️",
+       "text": "1명",
+       "bg": "#FFB347"
+      },
+      {
+       "type": "photo",
+       "q": [
+        "legal documents",
+        "law books"
+       ],
+       "label": "주민 공람",
+       "emoji": "📄"
+      }
+     ],
+     "pop": [
+      {
+       "e": "😮",
+       "at": 0.7,
+       "pos": "tr"
+      }
+     ]
+    },
+    {
+     "say": "결국 대법원은 계약 위반으로 보기 어렵다며, 다시 재판하라고 돌려보냈어.",
+     "sub": "계약 위반으로 보기 어렵다|다시 재판하라 돌려보냄",
+     "hl": [
+      "보기 어렵다"
+     ],
+     "scene": [
+      {
+       "type": "photo",
+       "q": [
+        "judge gavel",
+        "의사봉",
+        "law gavel"
+       ],
+       "label": "대법원 파기환송",
+       "emoji": "⚖️"
+      },
+      {
+       "type": "char",
+       "face": "sad",
+       "label": "2~3층 주민",
+       "bg": "#E3E7EE"
+      }
+     ],
+     "pop": [
+      {
+       "e": "😭",
+       "at": 0.6,
+       "pos": "tr"
+      }
+     ]
+    },
+    {
+     "say": "분양받을 땐, 바뀔 수 있다는 계약서 문구부터 꼼꼼히 보자.",
+     "sub": "분양 계약서 '변경 가능' 문구 확인",
+     "scene": {
+      "type": "end",
+      "text": "분양 계약서<br><span style='color:#FFE14D'>변경 가능</span> 문구부터",
+      "sub": "팔로우하면 매일 1분 판례"
+     },
+     "pop": [
+      {
+       "e": "👍",
+       "at": 0.5,
+       "pos": "br"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
