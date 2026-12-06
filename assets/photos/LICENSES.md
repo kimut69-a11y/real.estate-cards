@@ -214,3 +214,15 @@
 | cand/S20261206-4.jpg | [neshom on Pixabay](https://pixabay.com/photos/door-accessibility-lock-doorway-1089560/) | Pixabay License |
 | cand/S20261206-5.jpg | [Tama66 on Pixabay](https://pixabay.com/photos/gate-portal-entrance-passage-1707702/) | Pixabay License |
 | cand/S20261206-6.jpg | [Momentmal on Pixabay](https://pixabay.com/photos/gate-entrance-portcullis-old-gate-2903871/) | Pixabay License |
+| auto/S20261206-15.jpg | [Pexels on Pixabay](https://pixabay.com/ko/photos/%EC%95%84%ED%8C%8C%ED%8A%B8-%EA%B1%B4%EC%B6%95%EB%AC%BC-%EA%B1%B4%EB%AC%BC-%EB%8F%84%EC%8B%9C-2179337/) | Pixabay License |
+| auto/S20261206-16.jpg | [Buchenberger on Pixabay](https://pixabay.com/ko/photos/%EB%8F%84%EC%8B%9C-%EA%B1%B4%EB%AC%BC-%EA%B1%B4%EC%B6%95%ED%95%99-%EB%B0%9C%EC%BD%94%EB%8B%88-4848317/) | Pixabay License |
+| auto/S20261206-17.jpg | [AbsolutVision on Pixabay](https://pixabay.com/photos/architecture-floor-plan-ruler-7843428/) | Pixabay License |
+| auto/S20261206-18.jpg | [wal_172619 on Pixabay](https://pixabay.com/photos/city-building-heaven-skyscraper-5974876/) | Pixabay License |
+| auto/S20261206-19.jpg | [Seoulinspired on Pixabay](https://pixabay.com/photos/market-seoul-korea-travel-korean-4122399/) | Pixabay License |
+| auto/S20261206-20.jpg | [sergeitokmakov on Pixabay](https://pixabay.com/photos/gavel-flag-america-law-courtroom-8101388/) | Pixabay License |
+| cand/S20261206-1.jpg | [neshom on Pixabay](https://pixabay.com/photos/door-accessibility-lock-doorway-1089560/) | Pixabay License |
+| cand/S20261206-2.jpg | [PIRO4D on Pixabay](https://pixabay.com/photos/hallway-corridor-entrance-2623897/) | Pixabay License |
+| cand/S20261206-3.jpg | [RealStash on Pixabay](https://pixabay.com/photos/brooklyn-nyc-new-york-city-4028734/) | Pixabay License |
+| cand/S20261206-4.jpg | [RealStash on Pixabay](https://pixabay.com/photos/brooklyn-nyc-new-york-city-4028737/) | Pixabay License |
+| cand/S20261206-5.jpg | [SabbraCadabra on Pixabay](https://pixabay.com/photos/aged-ancient-apartment-architecture-5264383/) | Pixabay License |
+| cand/S20261206-6.jpg | [hurk on Pixabay](https://pixabay.com/photos/art-deco-building-architecture-deco-1967509/) | Pixabay License |
