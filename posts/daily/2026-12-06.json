@@ -13,7 +13,9 @@
      "apartment entrance gate",
      "apartment gate",
      "apartment complex entrance"
-    ]
+    ],
+    "photo": "cand/S20261206-1",
+    "candidates": 6
    },
    "caption": "분양 때 없던 7m 대문이 창밖에 들어섰다면, 배상받을 수 있을까요? 🏢\n\n서울 은평구의 한 재개발 아파트,\n분양 계약 약 2년 6개월 뒤 설계가 바뀌었습니다. 📐\n\n단지 입구에 길이 22.8m, 높이 7m의 문주가 새로 생겼고,\n경비실 위치도 옮겨졌습니다. 🏗️\n\n2~3층 집주인 8명은 창밖 풍경이 가려졌다며\n조합을 상대로 소송을 냈습니다. ⚖️\n\n1심과 2심의 판단, 그리고 대법원의 결론은\n영상 끝에서 공개합니다. 여러분의 예상은 댓글로 남겨 주세요! 💬\n\n매일 1분 판례가 궁금하시면 팔로우 부탁드립니다. 👉\n\n⚠️ 실제 판결 기반 각색 · 법률 자문 아님 · 개별 사안은 전문가 상담\n\n#부동산썰방 #부동산판례 #1분판례 #분양계약 #조망권 #재개발아파트\n🎙️ AI 음성",
    "lines": [
@@ -40,7 +42,8 @@
         "아파트"
        ],
        "label": "서울 은평구 새 아파트",
-       "emoji": "🏢"
+       "emoji": "🏢",
+       "photo": "auto/S20261206-1"
       },
       {
        "type": "char",
@@ -72,7 +75,8 @@
         "seoul apartments"
        ],
        "label": "단지 입구에 생긴 구조물",
-       "emoji": "🏗️"
+       "emoji": "🏗️",
+       "photo": "auto/S20261206-2"
       }
      ],
      "pop": [
@@ -125,7 +129,8 @@
         "building model"
        ],
        "label": "분양 때 본 모형",
-       "emoji": "🏘️"
+       "emoji": "🏘️",
+       "photo": "auto/S20261206-3"
       },
       {
        "type": "big",
@@ -157,7 +162,8 @@
         "서울 주택가"
        ],
        "label": "경비실 위치 변경",
-       "emoji": "🏠"
+       "emoji": "🏠",
+       "photo": "auto/S20261206-4"
       },
       {
        "type": "emoji",
@@ -181,7 +187,8 @@
         "calendar page"
        ],
        "label": "계약 2년 6개월 뒤",
-       "emoji": "📅"
+       "emoji": "📅",
+       "photo": "auto/S20261206-5"
       },
       {
        "type": "emoji",
@@ -213,7 +220,8 @@
         "window view city"
        ],
        "label": "저층 세대 창밖",
-       "emoji": "🪟"
+       "emoji": "🪟",
+       "photo": "auto/S20261206-6"
       },
       {
        "type": "char",
@@ -269,7 +277,8 @@
         "law gavel"
        ],
        "label": "1심·2심",
-       "emoji": "⚖️"
+       "emoji": "⚖️",
+       "photo": "auto/S20261206-7"
       },
       {
        "type": "vs",
@@ -327,7 +336,8 @@
         "window view city"
        ],
        "label": "시야 가림 최대 20%",
-       "emoji": "🪟"
+       "emoji": "🪟",
+       "photo": "auto/S20261206-8"
       },
       {
        "type": "title",
@@ -350,7 +360,8 @@
         "sunlight through window"
        ],
        "label": "일조·하늘 조망",
-       "emoji": "☀️"
+       "emoji": "☀️",
+       "photo": "auto/S20261206-9"
       },
       {
        "type": "photo",
@@ -359,7 +370,8 @@
         "sky clouds"
        ],
        "label": "하늘 조망도 그대로",
-       "emoji": "☁️"
+       "emoji": "☁️",
+       "photo": "auto/S20261206-10"
       }
      ]
     },
@@ -384,7 +396,8 @@
         "real estate contract"
        ],
        "label": "분양계약서",
-       "emoji": "📝"
+       "emoji": "📝",
+       "photo": "auto/S20261206-11"
       }
      ],
      "pop": [
@@ -410,7 +423,8 @@
         "아파트"
        ],
        "label": "저층 세대",
-       "emoji": "🏢"
+       "emoji": "🏢",
+       "photo": "auto/S20261206-12"
       },
       {
        "type": "char",
@@ -446,7 +460,8 @@
         "law books"
        ],
        "label": "주민 공람",
-       "emoji": "📄"
+       "emoji": "📄",
+       "photo": "auto/S20261206-13"
       }
      ],
      "pop": [
@@ -472,7 +487,8 @@
         "law gavel"
        ],
        "label": "대법원 파기환송",
-       "emoji": "⚖️"
+       "emoji": "⚖️",
+       "photo": "auto/S20261206-14"
       },
       {
        "type": "char",
