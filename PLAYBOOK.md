@@ -122,6 +122,8 @@ GS건설이 최종 선정되었습니다! 🎉
 - **쇼츠는 고정 작업 '썰방 매일 21:00 쇼츠 게시'(매일 21:00)가 자동 게시**한다. 이 작업은 `posts/daily/YYYY-MM-DD.json` 의 type=short, id=YYYYMMDD 게시물의 `caption` 필드와 `reels/SYYYYMMDD.mp4` 를 읽는다. 그러므로 제작 작업은 쇼츠용 1회 예약을 만들지 않고, **JSON에 caption 필드를 꼭 넣어 21:00 전에 push**만 하면 된다. 같은 날 이름이 '썰방 쇼츠 MM/DD 21:00'인 1회 예약이 있으면 고정 작업은 건너뛴다(중복 방지).
 - (이유: 자동 실행 중에는 예약 작업을 새로 만들 때 사용자 승인이 필요해 막힘. 2026-11-24 확인)
 - **카드뉴스는 고정 작업 '썰방 매일 12:30 카드뉴스 게시 (뉴스/경매)'(매일 12:30)가 자동 게시**한다. 뉴스의 날엔 `posts/daily/YYYY-MM-DD.json` type=info + `cards/NYYYYMMDD-1~6.jpg`, 경매의 날엔 `posts/auction/YYYY-MM-DD.json` type=auction + `cards/AYYYYMMDD-1~8.jpg`(또는 1~7)를 읽고 `caption` 필드를 그대로 쓴다. 파일이 없으면 게시하지 않는다. 그러므로 뉴스·경매 작업도 1회 예약을 만들지 말고 **caption 필드를 넣어 12:20까지 push**만 한다. 12:20까지 못 끝내면 push하지 않는다. 같은 날 '썰방 뉴스/경매 MM/DD 12:30' 1회 예약이 있으면 고정 작업은 건너뛴다.
+- **접근 제한 시 재시도(사용자 지시 2026-12-06)**: 게시 중 "Application request limit reached"·"restrict certain activity" 같은 Instagram 접근 제한·요청 한도 오류가 나면 텀을 두고 다시 시도해서라도 올린다. 단 이 오류가 나와도 실제로는 게시된 경우가 있으므로(2026-12-06 대구 경매 카드) 바로 재시도하지 않고, 20분 → 40분 → 60분 간격으로 기다린 뒤 Windsor get_data로 같은 캡션 첫 줄의 게시물이 있는지 먼저 확인(cache_age가 시도 후 지난 시간보다 크면 더 기다림)하고, 없을 때만 다시 게시. 마감은 카드뉴스 15:30, 쇼츠 23:59. 두 고정 게시 작업 지시문에 반영됨
+- **맥이 꺼져 경매 카드가 없는 날**은 사용자가 직접 처리한다. 12:30 작업은 게시하지 않고 "오늘 경매 카드 없음 — 맥 경매 작업 확인 필요"만 보고
 - 아래 1회 예약 방식과 프롬프트는 고정 작업이 멈췄을 때 사용자가 직접 요청하는 경우에만 쓴다.
 - 1회 예약 (Claude_Code_Remote create_trigger) name: `썰방 뉴스 MM/DD 12:30` / `썰방 쇼츠 MM/DD 21:00` / `썰방 경매 MM/DD 12:30`. 같은 이름이 이미 있으면 만들지 않음(list_triggers로 확인)
 - run_once_at: `YYYY-MM-DDTHH:MM:00[Asia/Seoul]`, initiation `human_schedule`, notifications `{"push": false}` (사용자는 매번 알림을 원하지 않음; 실패해도 다음 제작 작업이 보고)
