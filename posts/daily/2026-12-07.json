@@ -55,7 +55,7 @@
      "old wallpaper",
      "floor renovation"
     ],
-    "photo": "cand/S20261207-1",
+    "photo": "cand/S20261207-6",
     "candidates": 6
    },
    "caption": "벽지·장판을 10년 넘게 안 바꿔 준 임대 회사, 20억 원을 물어줘야 할까요? 🏢\n\n경북 경산의 한 임대아파트,\n세입자 269명이 임대 회사를 상대로 소송을 냈습니다. ⚖️\n\n계약서에는 벽지와 장판의 보수 주기가\n10년으로 정해져 있었습니다. 📄\n\n사용승인 후 10년이 지나도록 교체가 없자,\n1심은 교체 비용 약 20억 원의 배상을 명했습니다. 💰\n\n그런데 2심에서 판단이 달라졌습니다.\n서울고등법원의 결론은 영상 끝에서 공개합니다. 여러분의 예상은 댓글로 남겨 주세요! 💬\n\n매일 1분 판례가 궁금하시면 팔로우 부탁드립니다. 👉\n\n⚠️ 실제 판결 기반 각색 · 법률 자문 아님 · 개별 사안은 전문가 상담\n\n#부동산썰방 #부동산판례 #1분판례 #임대아파트 #수선의무 #세입자\n🎙️ AI 음성",
@@ -110,12 +110,12 @@
       {
        "type": "photo",
        "q": [
-        "contract signing document",
-        "real estate contract"
+        "real estate contract",
+        "contract pen",
+        "signing contract"
        ],
        "label": "임대차 계약서",
-       "emoji": "📄",
-       "photo": "auto/S20261207-2"
+       "emoji": "📄"
       },
       {
        "type": "photo",
@@ -339,13 +339,11 @@
       {
        "type": "photo",
        "q": [
-        "judge gavel",
         "의사봉",
-        "law gavel"
+        "wooden gavel"
        ],
        "label": "서울고법 판결",
-       "emoji": "⚖️",
-       "photo": "auto/S20261207-9"
+       "emoji": "⚖️"
       },
       {
        "type": "photo",
@@ -527,13 +525,11 @@
       {
        "type": "photo",
        "q": [
-        "judge gavel",
-        "의사봉",
-        "law gavel"
+        "wooden gavel",
+        "의사봉"
        ],
        "label": "판결 확정",
-       "emoji": "⚖️",
-       "photo": "auto/S20261207-15"
+       "emoji": "⚖️"
       },
       {
        "type": "court",
