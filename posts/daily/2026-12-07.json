@@ -108,15 +108,10 @@
      ],
      "scene": [
       {
-       "type": "photo",
-       "q": [
-        "real estate contract",
-        "contract pen",
-        "signing contract"
-       ],
+       "type": "emoji",
+       "emoji": "📄✍️",
        "label": "임대차 계약서",
-       "emoji": "📄",
-       "photo": "auto/S20261207-16"
+       "bg": "#DCEBFF"
       },
       {
        "type": "photo",
@@ -297,8 +292,8 @@
      ]
     },
     {
-     "say": "근데 회사가 항소했고, 이심에서 판이 뒤집혀.",
-     "sub": "회사 항소|2심에서 뒤집힘",
+     "say": "근데 이심에서, 판이 완전히 뒤집혀.",
+     "sub": "근데 2심에서|판이 완전히 뒤집힘",
      "hl": [
       "뒤집혀"
      ],
