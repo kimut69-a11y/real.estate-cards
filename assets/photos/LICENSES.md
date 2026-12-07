@@ -247,3 +247,6 @@
 | cand/S20261207-4.jpg | [Pexels on Pixabay](https://pixabay.com/photos/aged-antique-art-asia-asian-1851069/) | Pixabay License |
 | cand/S20261207-5.jpg | [MrsMary on Pixabay](https://pixabay.com/photos/background-paper-grunge-1914910/) | Pixabay License |
 | cand/S20261207-6.jpg | [kayelleallen on Pixabay](https://pixabay.com/photos/antique-broken-building-2149780/) | Pixabay License |
+| auto/S20261207-16.jpg | [23555986 on Pixabay](https://pixabay.com/photos/bathroom-interior-design-toilet-6893117/) | Pixabay License |
+| auto/S20261207-17.jpg | [Activedia on Pixabay](https://pixabay.com/photos/law-justice-court-judge-legal-1063249/) | Pixabay License |
+| auto/S20261207-18.jpg | [QuinceCreative on Pixabay](https://pixabay.com/photos/gavel-auction-hammer-justice-legal-3576932/) | Pixabay License |

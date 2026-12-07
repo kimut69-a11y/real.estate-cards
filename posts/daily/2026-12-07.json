@@ -115,7 +115,8 @@
         "signing contract"
        ],
        "label": "임대차 계약서",
-       "emoji": "📄"
+       "emoji": "📄",
+       "photo": "auto/S20261207-16"
       },
       {
        "type": "photo",
@@ -343,7 +344,8 @@
         "wooden gavel"
        ],
        "label": "서울고법 판결",
-       "emoji": "⚖️"
+       "emoji": "⚖️",
+       "photo": "auto/S20261207-17"
       },
       {
        "type": "photo",
@@ -529,7 +531,8 @@
         "의사봉"
        ],
        "label": "판결 확정",
-       "emoji": "⚖️"
+       "emoji": "⚖️",
+       "photo": "auto/S20261207-18"
       },
       {
        "type": "court",
