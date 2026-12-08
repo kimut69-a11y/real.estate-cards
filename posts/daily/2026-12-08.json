@@ -13,7 +13,9 @@
      "real estate contract",
      "contract signing",
      "korean won"
-    ]
+    ],
+    "photo": "cand/S20261208-1",
+    "candidates": 6
    },
    "caption": "잔금 2천만 원을 먼저 보낸 매수인, 계약을 지킬 수 있었을까요? 🏢\n\n2020년 11월, 아파트 분양권을\n4억 140만 원에 사는 계약이 체결됐습니다. 📄\n\n계약서에는 중도금 전까지\n매도인이 계약금의 두 배를 주고\n해제할 수 있다는 조항이 있었습니다. 📌\n\n그런데 계약 6일 뒤 매수인이\n'축 생신'이라는 메모로 2천만 원을 더 보냈고,\n매도인은 6천만 원을 공탁하고 해제를 통보했습니다. 💰\n\n대법원의 결론은 영상 끝에서 공개합니다.\n여러분의 예상은 댓글로 남겨 주세요! 💬\n\n매일 1분 판례가 궁금하시면 팔로우 부탁드립니다. 👉\n\n⚠️ 실제 판결 기반 각색 · 법률 자문 아님 · 개별 사안은 전문가 상담\n\n#부동산썰방 #부동산판례 #1분판례 #분양권 #계약해제 #배액배상\n🎙️ AI 음성",
    "lines": [
@@ -40,7 +42,8 @@
         "아파트"
        ],
        "label": "아파트 분양권",
-       "emoji": "🏢"
+       "emoji": "🏢",
+       "photo": "auto/S20261208-1"
       },
       {
        "type": "money",
@@ -71,7 +74,8 @@
         "real estate contract"
        ],
        "label": "매매 계약",
-       "emoji": "📄"
+       "emoji": "📄",
+       "photo": "auto/S20261208-2"
       },
       {
        "type": "photo",
@@ -80,7 +84,8 @@
         "korean money"
        ],
        "label": "계약금 2천만 원",
-       "emoji": "💵"
+       "emoji": "💵",
+       "photo": "auto/S20261208-3"
       }
      ]
     },
@@ -118,7 +123,8 @@
         "alarm clock"
        ],
        "label": "잔금일",
-       "emoji": "⏰"
+       "emoji": "⏰",
+       "photo": "auto/S20261208-4"
       },
       {
        "type": "title",
@@ -147,7 +153,8 @@
         "korean money"
        ],
        "label": "추가 송금 2천만 원",
-       "emoji": "💸"
+       "emoji": "💸",
+       "photo": "auto/S20261208-5"
       }
      ],
      "pop": [
@@ -200,7 +207,8 @@
         "door key"
        ],
        "label": "파는 사람",
-       "emoji": "🔑"
+       "emoji": "🔑",
+       "photo": "auto/S20261208-6"
       },
       {
        "type": "char",
@@ -231,7 +239,8 @@
         "real estate contract"
        ],
        "label": "해제 통보",
-       "emoji": "📄"
+       "emoji": "📄",
+       "photo": "auto/S20261208-7"
       },
       {
        "type": "big",
@@ -261,7 +270,8 @@
         "korean money"
        ],
        "label": "공탁 6천만 원",
-       "emoji": "💵"
+       "emoji": "💵",
+       "photo": "auto/S20261208-8"
       }
      ],
      "pop": [
@@ -286,7 +296,8 @@
         "legal documents"
        ],
        "label": "매수인 소송",
-       "emoji": "📚"
+       "emoji": "📚",
+       "photo": "auto/S20261208-9"
       },
       {
        "type": "vs",
@@ -323,7 +334,8 @@
         "law gavel"
        ],
        "label": "대법원 판단은?",
-       "emoji": "⚖️"
+       "emoji": "⚖️",
+       "photo": "auto/S20261208-10"
       }
      ],
      "pop": [
@@ -354,7 +366,8 @@
         "law gavel"
        ],
        "label": "대법원 판결",
-       "emoji": "⚖️"
+       "emoji": "⚖️",
+       "photo": "auto/S20261208-11"
       }
      ],
      "pop": [
@@ -392,7 +405,8 @@
         "korean money"
        ],
        "label": "잔금의 약 5%",
-       "emoji": "💵"
+       "emoji": "💵",
+       "photo": "auto/S20261208-12"
       }
      ]
     },
@@ -409,7 +423,8 @@
         "alarm clock"
        ],
        "label": "잔금 기한",
-       "emoji": "⏰"
+       "emoji": "⏰",
+       "photo": "auto/S20261208-13"
       },
       {
        "type": "char",
@@ -433,7 +448,8 @@
         "legal documents"
        ],
        "label": "대법원 법리",
-       "emoji": "📚"
+       "emoji": "📚",
+       "photo": "auto/S20261208-14"
       },
       {
        "type": "big",
@@ -466,7 +482,8 @@
         "law gavel"
        ],
        "label": "상고 기각",
-       "emoji": "⚖️"
+       "emoji": "⚖️",
+       "photo": "auto/S20261208-15"
       },
       {
        "type": "photo",
@@ -476,7 +493,8 @@
         "아파트"
        ],
        "label": "분양권 계약 해제",
-       "emoji": "🏢"
+       "emoji": "🏢",
+       "photo": "auto/S20261208-16"
       }
      ],
      "pop": [
