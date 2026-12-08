@@ -37,13 +37,11 @@
       {
        "type": "photo",
        "q": [
-        "apartment construction",
-        "construction crane",
-        "아파트 공사"
+        "construction crane"
        ],
        "label": "아파트 분양권",
        "emoji": "🏢",
-       "photo": "auto/S20261208-17"
+       "photo": "auto/S20261208-7"
       },
       {
        "type": "money",
@@ -315,8 +313,8 @@
      ]
     },
     {
-     "say": "과연 대법원은 누구 손을 들어줬을까?",
-     "sub": "대법원은|누구 손을 들어줬을까?",
+     "say": "과연 대법원은, 누구 편을 들어줬을까?",
+     "sub": "대법원은|누구 편을 들어줬을까?",
      "hl": [
       "누구"
      ],
@@ -359,14 +357,10 @@
        "emoji": "⚖️"
       },
       {
-       "type": "photo",
-       "q": [
-        "wooden gavel",
-        "의사봉"
-       ],
+       "type": "emoji",
+       "emoji": "🏛️⚖️",
        "label": "대법원 판결",
-       "emoji": "⚖️",
-       "photo": "auto/S20261208-21"
+       "bg": "#DCEBFF"
       }
      ],
      "pop": [
@@ -481,18 +475,13 @@
        ],
        "label": "상고 기각",
        "emoji": "⚖️",
-       "photo": "auto/S20261208-22"
+       "photo": "auto/S20261208-20"
       },
       {
-       "type": "photo",
-       "q": [
-        "apartment construction",
-        "construction crane",
-        "아파트 공사"
-       ],
+       "type": "emoji",
+       "emoji": "🏗️✂️",
        "label": "분양권 계약 해제",
-       "emoji": "🏢",
-       "photo": "auto/S20261208-23"
+       "bg": "#FFE7A3"
       }
      ],
      "pop": [
