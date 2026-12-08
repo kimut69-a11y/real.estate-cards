@@ -37,13 +37,12 @@
       {
        "type": "photo",
        "q": [
-        "seoul apartments",
-        "아파트 단지",
-        "아파트"
+        "apartment construction",
+        "construction crane",
+        "아파트 공사"
        ],
        "label": "아파트 분양권",
-       "emoji": "🏢",
-       "photo": "auto/S20261208-1"
+       "emoji": "🏢"
       },
       {
        "type": "money",
@@ -70,12 +69,12 @@
       {
        "type": "photo",
        "q": [
-        "contract signing document",
+        "signing contract",
+        "document signing pen",
         "real estate contract"
        ],
        "label": "매매 계약",
-       "emoji": "📄",
-       "photo": "auto/S20261208-2"
+       "emoji": "📄"
       },
       {
        "type": "photo",
@@ -235,12 +234,11 @@
       {
        "type": "photo",
        "q": [
-        "contract signing document",
-        "real estate contract"
+        "signing contract",
+        "document signing pen"
        ],
        "label": "해제 통보",
-       "emoji": "📄",
-       "photo": "auto/S20261208-7"
+       "emoji": "📄"
       },
       {
        "type": "big",
@@ -329,13 +327,11 @@
       {
        "type": "photo",
        "q": [
-        "judge gavel",
-        "의사봉",
-        "law gavel"
+        "wooden gavel",
+        "의사봉"
        ],
        "label": "대법원 판단은?",
-       "emoji": "⚖️",
-       "photo": "auto/S20261208-10"
+       "emoji": "⚖️"
       }
      ],
      "pop": [
@@ -361,13 +357,11 @@
       {
        "type": "photo",
        "q": [
-        "judge gavel",
-        "의사봉",
-        "law gavel"
+        "wooden gavel",
+        "의사봉"
        ],
        "label": "대법원 판결",
-       "emoji": "⚖️",
-       "photo": "auto/S20261208-11"
+       "emoji": "⚖️"
       }
      ],
      "pop": [
@@ -477,24 +471,21 @@
       {
        "type": "photo",
        "q": [
-        "judge gavel",
-        "의사봉",
-        "law gavel"
+        "wooden gavel",
+        "의사봉"
        ],
        "label": "상고 기각",
-       "emoji": "⚖️",
-       "photo": "auto/S20261208-15"
+       "emoji": "⚖️"
       },
       {
        "type": "photo",
        "q": [
-        "seoul apartments",
-        "아파트 단지",
-        "아파트"
+        "apartment construction",
+        "construction crane",
+        "아파트 공사"
        ],
        "label": "분양권 계약 해제",
-       "emoji": "🏢",
-       "photo": "auto/S20261208-16"
+       "emoji": "🏢"
       }
      ],
      "pop": [
