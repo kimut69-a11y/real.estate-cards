@@ -272,3 +272,10 @@
 | cand/S20261208-4.jpg | [image4you on Pixabay](https://pixabay.com/photos/house-structure-real-estate-concept-1353389/) | Pixabay License |
 | cand/S20261208-5.jpg | [PublicDomainPictures on Pixabay](https://pixabay.com/photos/architecture-buildings-city-22039/) | Pixabay License |
 | cand/S20261208-6.jpg | [jessebridgewater on Pixabay](https://pixabay.com/photos/kitchen-dining-interior-home-room-2400367/) | Pixabay License |
+| auto/S20261208-17.jpg | [jarmoluk on Pixabay](https://pixabay.com/photos/painter-olejomalba-employee-2751666/) | Pixabay License |
+| auto/S20261208-18.jpg | [IqbalStock on Pixabay](https://pixabay.com/photos/signing-paper-hand-close-up-7520614/) | Pixabay License |
+| auto/S20261208-19.jpg | [ds_30 on Pixabay](https://pixabay.com/photos/graph-chart-pen-document-ink-5598156/) | Pixabay License |
+| auto/S20261208-20.jpg | [QuinceCreative on Pixabay](https://pixabay.com/photos/gavel-auction-hammer-justice-legal-3576955/) | Pixabay License |
+| auto/S20261208-21.jpg | [mrganso on Pixabay](https://pixabay.com/photos/castle-marienburg-interior-hanover-7254622/) | Pixabay License |
+| auto/S20261208-22.jpg | [Van3ssa_ on Pixabay](https://pixabay.com/photos/lavender-dried-lavender-9680870/) | Pixabay License |
+| auto/S20261208-23.jpg | [jarmoluk on Pixabay](https://pixabay.com/photos/painter-painting-employee-building-2751665/) | Pixabay License |

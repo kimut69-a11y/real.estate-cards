@@ -42,7 +42,8 @@
         "아파트 공사"
        ],
        "label": "아파트 분양권",
-       "emoji": "🏢"
+       "emoji": "🏢",
+       "photo": "auto/S20261208-17"
       },
       {
        "type": "money",
@@ -74,7 +75,8 @@
         "real estate contract"
        ],
        "label": "매매 계약",
-       "emoji": "📄"
+       "emoji": "📄",
+       "photo": "auto/S20261208-18"
       },
       {
        "type": "photo",
@@ -238,7 +240,8 @@
         "document signing pen"
        ],
        "label": "해제 통보",
-       "emoji": "📄"
+       "emoji": "📄",
+       "photo": "auto/S20261208-19"
       },
       {
        "type": "big",
@@ -331,7 +334,8 @@
         "의사봉"
        ],
        "label": "대법원 판단은?",
-       "emoji": "⚖️"
+       "emoji": "⚖️",
+       "photo": "auto/S20261208-20"
       }
      ],
      "pop": [
@@ -361,7 +365,8 @@
         "의사봉"
        ],
        "label": "대법원 판결",
-       "emoji": "⚖️"
+       "emoji": "⚖️",
+       "photo": "auto/S20261208-21"
       }
      ],
      "pop": [
@@ -475,7 +480,8 @@
         "의사봉"
        ],
        "label": "상고 기각",
-       "emoji": "⚖️"
+       "emoji": "⚖️",
+       "photo": "auto/S20261208-22"
       },
       {
        "type": "photo",
@@ -485,7 +491,8 @@
         "아파트 공사"
        ],
        "label": "분양권 계약 해제",
-       "emoji": "🏢"
+       "emoji": "🏢",
+       "photo": "auto/S20261208-23"
       }
      ],
      "pop": [
