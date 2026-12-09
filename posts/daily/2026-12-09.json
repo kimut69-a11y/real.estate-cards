@@ -130,15 +130,9 @@
      ],
      "scene": [
       {
-       "type": "photo",
-       "q": [
-        "signing contract",
-        "real estate contract",
-        "document signing pen"
-       ],
-       "label": "보상 합의",
-       "emoji": "📄",
-       "photo": "auto/S20261209-16"
+       "type": "title",
+       "text": "2021.1",
+       "color": "#E3FF5C"
       },
       {
        "type": "emoji",
@@ -251,7 +245,7 @@
        ],
        "label": "매도청구 소송",
        "emoji": "📚",
-       "photo": "auto/S20261209-17"
+       "photo": "auto/S20261209-12"
       },
       {
        "type": "char",
@@ -276,15 +270,10 @@
      ],
      "scene": [
       {
-       "type": "photo",
-       "q": [
-        "document signing pen",
-        "signing contract",
-        "real estate contract"
-       ],
-       "label": "리모델링 동의",
-       "emoji": "✍️",
-       "photo": "auto/S20261209-18"
+       "type": "char",
+       "face": "think",
+       "label": "공동 소유자 2명",
+       "bg": "#E8E1FF"
       },
       {
        "type": "emoji",
@@ -437,7 +426,7 @@
       },
       {
        "type": "title",
-       "text": "매달 62.5만",
+       "text": "월 62.5만",
        "color": "#E3FF5C"
       }
      ]
@@ -530,7 +519,7 @@
      "sub": "조합 보상은 공평하게|합의 조건 꼭 확인",
      "scene": {
       "type": "end",
-      "text": "한 곳만 빼고 보상 = 불법<br><span style='color:#FFE14D'>합의 조건</span> 꼭 확인하기",
+      "text": "차별 보상 = 불법<br><span style='color:#FFE14D'>합의 조건</span> 꼭 확인",
       "sub": "팔로우하면 매일 1분 판례"
      },
      "pop": [
