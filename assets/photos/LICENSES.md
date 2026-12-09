@@ -300,3 +300,7 @@
 | cand/S20261209-1.jpg | [cskkkk on Pixabay](https://pixabay.com/photos/city-building-architecture-seoul-7762651/) | Pixabay License |
 | cand/S20261209-2.jpg | [cskkkk on Pixabay](https://pixabay.com/photos/city-building-sunset-seoul-urban-7762650/) | Pixabay License |
 | cand/S20261209-3.jpg | [cskkkk on Pixabay](https://pixabay.com/photos/city-seoul-overcast-urban-downtown-7095489/) | Pixabay License |
+| auto/S20261209-15.jpg | [cskkkk on Pixabay](https://pixabay.com/photos/city-buildings-night-view-seoul-7459168/) | Pixabay License |
+| auto/S20261209-16.jpg | [23555986 on Pixabay](https://pixabay.com/photos/real-estate-kitchen-interior-design-6893072/) | Pixabay License |
+| auto/S20261209-17.jpg | [mzmatuszewski0 on Pixabay](https://pixabay.com/photos/stamp-document-seal-paper-notary-1840370/) | Pixabay License |
+| auto/S20261209-18.jpg | [ds_30 on Pixabay](https://pixabay.com/photos/administrate-administrative-4857299/) | Pixabay License |

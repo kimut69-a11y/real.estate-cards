@@ -83,7 +83,8 @@
         "seoul apartments"
        ],
        "label": "용인 1,620가구 단지",
-       "emoji": "🏢"
+       "emoji": "🏢",
+       "photo": "auto/S20261209-15"
       },
       {
        "type": "emoji",
@@ -136,7 +137,8 @@
         "document signing pen"
        ],
        "label": "보상 합의",
-       "emoji": "📄"
+       "emoji": "📄",
+       "photo": "auto/S20261209-16"
       },
       {
        "type": "emoji",
@@ -248,7 +250,8 @@
         "law books"
        ],
        "label": "매도청구 소송",
-       "emoji": "📚"
+       "emoji": "📚",
+       "photo": "auto/S20261209-17"
       },
       {
        "type": "char",
@@ -280,7 +283,8 @@
         "real estate contract"
        ],
        "label": "리모델링 동의",
-       "emoji": "✍️"
+       "emoji": "✍️",
+       "photo": "auto/S20261209-18"
       },
       {
        "type": "emoji",
