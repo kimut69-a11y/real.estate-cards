@@ -78,24 +78,18 @@
       {
        "type": "photo",
        "q": [
-        "seoul apartments",
         "아파트 단지",
-        "아파트"
+        "korea residential buildings",
+        "seoul apartments"
        ],
        "label": "용인 1,620가구 단지",
-       "emoji": "🏢",
-       "photo": "auto/S20261209-1"
+       "emoji": "🏢"
       },
       {
-       "type": "photo",
-       "q": [
-        "shop storefront",
-        "store for lease",
-        "shop for rent"
-       ],
-       "label": "단지 내 상가",
-       "emoji": "🏪",
-       "photo": "auto/S20261209-2"
+       "type": "emoji",
+       "emoji": "🏢🏪",
+       "label": "아파트+상가 리모델링",
+       "bg": "#DCEBFF"
       }
      ],
      "pop": [
@@ -120,15 +114,10 @@
        "bg": "#FFE7A3"
       },
       {
-       "type": "photo",
-       "q": [
-        "shop storefront",
-        "store for lease",
-        "shop for rent"
-       ],
+       "type": "emoji",
+       "emoji": "🏪🏪🏪",
        "label": "상가 6개 점포",
-       "emoji": "🏪",
-       "photo": "auto/S20261209-3"
+       "bg": "#DCF5E3"
       }
      ]
     },
@@ -142,12 +131,12 @@
       {
        "type": "photo",
        "q": [
-        "contract signing document",
-        "real estate contract"
+        "signing contract",
+        "real estate contract",
+        "document signing pen"
        ],
        "label": "보상 합의",
-       "emoji": "📄",
-       "photo": "auto/S20261209-4"
+       "emoji": "📄"
       },
       {
        "type": "emoji",
@@ -231,15 +220,10 @@
        "bg": "#E8E1FF"
       },
       {
-       "type": "photo",
-       "q": [
-        "shop storefront",
-        "store for lease",
-        "shop for rent"
-       ],
+       "type": "emoji",
+       "emoji": "🏪💔",
        "label": "제외된 점포",
-       "emoji": "🏪",
-       "photo": "auto/S20261209-6"
+       "bg": "#FFE1EC"
       }
      ],
      "pop": [
@@ -260,12 +244,11 @@
       {
        "type": "photo",
        "q": [
-        "law books",
-        "legal documents"
+        "legal documents",
+        "law books"
        ],
        "label": "매도청구 소송",
-       "emoji": "📚",
-       "photo": "auto/S20261209-7"
+       "emoji": "📚"
       },
       {
        "type": "char",
@@ -292,12 +275,12 @@
       {
        "type": "photo",
        "q": [
-        "contract signing document",
+        "document signing pen",
+        "signing contract",
         "real estate contract"
        ],
        "label": "리모델링 동의",
-       "emoji": "✍️",
-       "photo": "auto/S20261209-8"
+       "emoji": "✍️"
       },
       {
        "type": "emoji",
