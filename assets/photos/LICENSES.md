@@ -297,3 +297,6 @@
 | cand/S20261209-2.jpg | [Pexels on Pixabay](https://pixabay.com/photos/footwear-leather-shoes-oxfords-1838767/) | Pixabay License |
 | cand/S20261209-3.jpg | [paulbr75 on Pixabay](https://pixabay.com/photos/open-sign-sign-signage-neon-light-1617495/) | Pixabay License |
 | cand/S20261209-4.jpg | [Sunriseforever on Pixabay](https://pixabay.com/photos/delivery-online-service-repair-6974506/) | Pixabay License |
+| cand/S20261209-1.jpg | [cskkkk on Pixabay](https://pixabay.com/photos/city-building-architecture-seoul-7762651/) | Pixabay License |
+| cand/S20261209-2.jpg | [cskkkk on Pixabay](https://pixabay.com/photos/city-building-sunset-seoul-urban-7762650/) | Pixabay License |
+| cand/S20261209-3.jpg | [cskkkk on Pixabay](https://pixabay.com/photos/city-seoul-overcast-urban-downtown-7095489/) | Pixabay License |
