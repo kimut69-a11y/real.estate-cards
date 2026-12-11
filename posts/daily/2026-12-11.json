@@ -54,7 +54,9 @@
      "real estate agent",
      "real estate contract",
      "house keys"
-    ]
+    ],
+    "photo": "cand/S20261211-1",
+    "candidates": 6
    },
    "caption": "집주인 말만 믿은 공인중개사, 책임은 어디까지일까요? 🏠\n\n서울 금천구의 20가구 다가구주택에\n보증금 1억 4,000만 원으로 들어간 세입자가 있었습니다. 📍\n\n집주인은 다른 세입자 보증금 자료를 주지 않았고,\n중개사는 선순위 보증금이 '약 9억 원'이라고 전했습니다. 💬\n\n2년 뒤 건물은 경매에 넘어갔고,\n실제 선순위 보증금은 14억 3,700만 원이었습니다. 📉\n\n1·2심은 세입자 패소. 대법원의 판단은\n영상 끝에서 공개합니다. ⚖️\n\n여러분의 예상은 댓글로 남겨 주시고,\n매일 1분 판례가 궁금하시면 팔로우 부탁드립니다. 👉\n\n⚠️ 실제 판결 기반 각색 · 법률 자문 아님 · 개별 사안은 전문가 상담\n\n#부동산썰방 #부동산판례 #1분판례 #전세사기 #공인중개사 #다가구주택\n🎙️ AI 음성",
    "lines": [
@@ -80,7 +82,8 @@
         "서울 주택가"
        ],
        "label": "서울 금천구",
-       "emoji": "📍"
+       "emoji": "📍",
+       "photo": "auto/S20261211-1"
       },
       {
        "type": "photo",
@@ -90,7 +93,8 @@
         "korea residential buildings"
        ],
        "label": "20가구 다가구",
-       "emoji": "🏘️"
+       "emoji": "🏘️",
+       "photo": "auto/S20261211-2"
       }
      ],
      "pop": [
@@ -115,7 +119,8 @@
         "real estate contract"
        ],
        "label": "임대차 계약",
-       "emoji": "📝"
+       "emoji": "📝",
+       "photo": "auto/S20261211-3"
       },
       {
        "type": "money",
@@ -145,7 +150,8 @@
         "law books"
        ],
        "label": "보증금 자료 요청",
-       "emoji": "📄"
+       "emoji": "📄",
+       "photo": "auto/S20261211-4"
       }
      ]
     },
@@ -197,7 +203,8 @@
         "korean money"
        ],
        "label": "\"약 9억 원\"",
-       "emoji": "💸"
+       "emoji": "💸",
+       "photo": "auto/S20261211-5"
       }
      ],
      "pop": [
@@ -230,7 +237,8 @@
         "law gavel"
        ],
        "label": "건물 경매",
-       "emoji": "⚖️"
+       "emoji": "⚖️",
+       "photo": "auto/S20261211-6"
       }
      ],
      "pop": [
@@ -262,7 +270,8 @@
         "korea residential buildings"
        ],
        "label": "20가구 보증금 합계",
-       "emoji": "🏘️"
+       "emoji": "🏘️",
+       "photo": "auto/S20261211-7"
       }
      ],
      "pop": [
@@ -294,7 +303,8 @@
         "korean money"
        ],
        "label": "감정가 약 20억",
-       "emoji": "🏢"
+       "emoji": "🏢",
+       "photo": "auto/S20261211-8"
       }
      ]
     },
@@ -318,7 +328,8 @@
         "door key"
        ],
        "label": "보증금 1억 4,000만 원",
-       "emoji": "🔑"
+       "emoji": "🔑",
+       "photo": "auto/S20261211-9"
       }
      ],
      "pop": [
@@ -343,7 +354,8 @@
         "law books"
        ],
        "label": "손해배상 소송",
-       "emoji": "📚"
+       "emoji": "📚",
+       "photo": "auto/S20261211-10"
       },
       {
        "type": "vs",
@@ -380,7 +392,8 @@
         "law gavel"
        ],
        "label": "1·2심 판단",
-       "emoji": "⚖️"
+       "emoji": "⚖️",
+       "photo": "auto/S20261211-11"
       }
      ],
      "pop": [
@@ -454,7 +467,8 @@
         "law books"
        ],
        "label": "조사·설명 의무",
-       "emoji": "🔍"
+       "emoji": "🔍",
+       "photo": "auto/S20261211-12"
       },
       {
        "type": "char",
@@ -491,7 +505,8 @@
         "real estate contract"
        ],
        "label": "\"약 9억 원\"만 기재",
-       "emoji": "📝"
+       "emoji": "📝",
+       "photo": "auto/S20261211-13"
       }
      ]
     },
@@ -509,7 +524,8 @@
         "서울 주택가"
        ],
        "label": "세입자의 선택",
-       "emoji": "🏠"
+       "emoji": "🏠",
+       "photo": "auto/S20261211-14"
       },
       {
        "type": "char",
@@ -541,7 +557,8 @@
         "law gavel"
        ],
        "label": "대법원 판결",
-       "emoji": "⚖️"
+       "emoji": "⚖️",
+       "photo": "auto/S20261211-15"
       },
       {
        "type": "emoji",
@@ -571,7 +588,8 @@
         "korean money"
        ],
        "label": "배상 범위",
-       "emoji": "💰"
+       "emoji": "💰",
+       "photo": "auto/S20261211-16"
       }
      ]
     },
