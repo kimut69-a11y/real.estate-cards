@@ -13,7 +13,9 @@
      "real estate contract",
      "contract signing document",
      "korean won"
-    ]
+    ],
+    "photo": "cand/S20261212-1",
+    "candidates": 6
    },
    "caption": "보증금을 부풀린 전세계약서, 보증공사가 대신 갚아야 할까요? 📝\n\n2017년 8월, 계약서에 보증금 2억 6,400만 원을 적은\n전세 계약이 있었습니다. 📍\n\n하지만 실제로 집주인에게 건넨 돈은\n2억 3,000만 원이었습니다. 💰\n\n이 계약서로 받은 전세대출 2억 1,000만 원은\n주택도시보증공사(HUG)가 보증했습니다. 🏦\n\n대출이 갚아지지 않자 은행은 HUG에 소송을 냈고,\n1·2심은 대체로 은행 손을 들어줬습니다. ⚖️\n\n대법원의 결론은 영상 끝에서 공개합니다.\n여러분의 예상은 댓글로, 매일 1분 판례는 팔로우로 받아 보세요! 👉\n\n⚠️ 실제 판결 기반 각색 · 법률 자문 아님 · 개별 사안은 전문가 상담\n\n#부동산썰방 #부동산판례 #1분판례 #전세대출 #전세보증 #HUG\n🎙️ AI 음성",
    "lines": [
@@ -41,7 +43,8 @@
         "아파트"
        ],
        "label": "2017년 8월",
-       "emoji": "📅"
+       "emoji": "📅",
+       "photo": "auto/S20261212-1"
       },
       {
        "type": "photo",
@@ -50,7 +53,8 @@
         "real estate contract"
        ],
        "label": "전세 계약",
-       "emoji": "📝"
+       "emoji": "📝",
+       "photo": "auto/S20261212-2"
       }
      ],
      "pop": [
@@ -97,7 +101,8 @@
         "korean money"
        ],
        "label": "실제로 낸 돈",
-       "emoji": "💵"
+       "emoji": "💵",
+       "photo": "auto/S20261212-3"
       },
       {
        "type": "money",
@@ -157,7 +162,8 @@
         "real estate contract"
        ],
        "label": "이 계약서로",
-       "emoji": "📄"
+       "emoji": "📄",
+       "photo": "auto/S20261212-4"
       },
       {
        "type": "photo",
@@ -166,7 +172,8 @@
         "korean money"
        ],
        "label": "전세대출 2억 1,000만 원",
-       "emoji": "🏦"
+       "emoji": "🏦",
+       "photo": "auto/S20261212-5"
       }
      ],
      "pop": [
@@ -211,7 +218,8 @@
         "alarm clock"
        ],
        "label": "2019년 11월 만기",
-       "emoji": "⏰"
+       "emoji": "⏰",
+       "photo": "auto/S20261212-6"
       },
       {
        "type": "big",
@@ -242,7 +250,8 @@
         "legal documents"
        ],
        "label": "보증채무 청구 소송",
-       "emoji": "📚"
+       "emoji": "📚",
+       "photo": "auto/S20261212-7"
       },
       {
        "type": "vs",
@@ -273,7 +282,8 @@
         "law gavel"
        ],
        "label": "1심 판단",
-       "emoji": "🔨"
+       "emoji": "🔨",
+       "photo": "auto/S20261212-8"
       },
       {
        "type": "emoji",
@@ -304,7 +314,8 @@
         "아파트"
        ],
        "label": "2심도 비슷",
-       "emoji": "🏢"
+       "emoji": "🏢",
+       "photo": "auto/S20261212-9"
       }
      ]
     },
@@ -356,7 +367,8 @@
         "real estate contract"
        ],
        "label": "계약서 속 보증금",
-       "emoji": "📝"
+       "emoji": "📝",
+       "photo": "auto/S20261212-10"
       }
      ],
      "pop": [
@@ -387,7 +399,8 @@
         "korean money"
        ],
        "label": "보증 범위",
-       "emoji": "💵"
+       "emoji": "💵",
+       "photo": "auto/S20261212-11"
       }
      ]
     },
@@ -433,7 +446,8 @@
         "law gavel"
        ],
        "label": "대법원 판결",
-       "emoji": "🔨"
+       "emoji": "🔨",
+       "photo": "auto/S20261212-12"
       },
       {
        "type": "char",
