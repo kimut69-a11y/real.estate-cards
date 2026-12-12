@@ -38,13 +38,10 @@
       {
        "type": "photo",
        "q": [
-        "seoul apartments",
-        "아파트 단지",
-        "아파트"
+        "seoul apartments night"
        ],
        "label": "2017년 8월",
-       "emoji": "📅",
-       "photo": "auto/S20261212-1"
+       "emoji": "📅"
       },
       {
        "type": "photo",
@@ -52,7 +49,7 @@
         "contract signing document",
         "real estate contract"
        ],
-       "label": "전세 계약",
+       "label": "전셋집",
        "emoji": "📝",
        "photo": "auto/S20261212-2"
       }
@@ -95,14 +92,10 @@
      ],
      "scene": [
       {
-       "type": "photo",
-       "q": [
-        "korean won",
-        "korean money"
-       ],
+       "type": "emoji",
+       "emoji": "💵👉",
        "label": "실제로 낸 돈",
-       "emoji": "💵",
-       "photo": "auto/S20261212-3"
+       "bg": "#DCF5E3"
       },
       {
        "type": "money",
@@ -158,22 +151,17 @@
       {
        "type": "photo",
        "q": [
-        "contract signing document",
-        "real estate contract"
+        "signing contract pen",
+        "contract paper pen"
        ],
        "label": "이 계약서로",
-       "emoji": "📄",
-       "photo": "auto/S20261212-4"
+       "emoji": "📄"
       },
       {
-       "type": "photo",
-       "q": [
-        "korean won",
-        "korean money"
-       ],
+       "type": "emoji",
+       "emoji": "🏦💸",
        "label": "전세대출 2억 1,000만 원",
-       "emoji": "🏦",
-       "photo": "auto/S20261212-5"
+       "bg": "#DCEBFF"
       }
      ],
      "pop": [
@@ -277,13 +265,11 @@
       {
        "type": "photo",
        "q": [
-        "judge gavel",
-        "의사봉",
-        "law gavel"
+        "wooden gavel",
+        "gavel"
        ],
        "label": "1심 판단",
-       "emoji": "🔨",
-       "photo": "auto/S20261212-8"
+       "emoji": "🔨"
       },
       {
        "type": "emoji",
@@ -313,7 +299,7 @@
         "아파트 단지",
         "아파트"
        ],
-       "label": "2심도 비슷",
+       "label": "2심",
        "emoji": "🏢",
        "photo": "auto/S20261212-9"
       }
@@ -363,12 +349,11 @@
       {
        "type": "photo",
        "q": [
-        "contract signing document",
-        "real estate contract"
+        "contract paper pen",
+        "document signature"
        ],
        "label": "계약서 속 보증금",
-       "emoji": "📝",
-       "photo": "auto/S20261212-10"
+       "emoji": "📝"
       }
      ],
      "pop": [
@@ -393,14 +378,10 @@
        "bg": "#DCEBFF"
       },
       {
-       "type": "photo",
-       "q": [
-        "korean won",
-        "korean money"
-       ],
+       "type": "emoji",
+       "emoji": "🛡️📏",
        "label": "보증 범위",
-       "emoji": "💵",
-       "photo": "auto/S20261212-11"
+       "bg": "#FFF1C9"
       }
      ]
     },
@@ -441,13 +422,11 @@
       {
        "type": "photo",
        "q": [
-        "judge gavel",
-        "의사봉",
-        "law gavel"
+        "wooden gavel",
+        "gavel"
        ],
        "label": "대법원 판결",
-       "emoji": "🔨",
-       "photo": "auto/S20261212-12"
+       "emoji": "🔨"
       },
       {
        "type": "char",
