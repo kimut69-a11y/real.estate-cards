@@ -363,3 +363,8 @@
 | cand/S20261212-4.jpg | [PublicDomainPictures on Pixabay](https://pixabay.com/photos/architecture-buildings-city-22039/) | Pixabay License |
 | cand/S20261212-5.jpg | [jessebridgewater on Pixabay](https://pixabay.com/photos/kitchen-dining-interior-home-room-2400367/) | Pixabay License |
 | cand/S20261212-6.jpg | [PIRO4D on Pixabay](https://pixabay.com/photos/hallway-corridor-entrance-2228277/) | Pixabay License |
+| auto/S20261212-13.jpg | [cskkkk on Pixabay](https://pixabay.com/photos/night-view-bridge-river-building-7603845/) | Pixabay License |
+| auto/S20261212-14.jpg | [Tumisu on Pixabay](https://pixabay.com/photos/mortgage-house-contract-sign-home-5266520/) | Pixabay License |
+| auto/S20261212-15.jpg | [g3gg0 on Pixabay](https://pixabay.com/photos/young-cat-window-sad-scratch-1373879/) | Pixabay License |
+| auto/S20261212-16.jpg | [Catkin on Pixabay](https://pixabay.com/photos/agree-english-consent-contract-1728448/) | Pixabay License |
+| auto/S20261212-17.jpg | [ahmetyuksek on Pixabay](https://pixabay.com/photos/snowy-cabin-winter-retreat-9477457/) | Pixabay License |
