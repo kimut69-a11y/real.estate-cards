@@ -414,3 +414,9 @@
 | cand/S20261214-4.jpg | [JayMantri on Pixabay](https://pixabay.com/photos/building-fire-escape-staircase-622555/) | Pixabay License |
 | cand/S20261214-5.jpg | [SabbraCadabra on Pixabay](https://pixabay.com/photos/aged-ancient-apartment-architecture-5264383/) | Pixabay License |
 | cand/S20261214-6.jpg | [lecreusois on Pixabay](https://pixabay.com/photos/dilapidated-buildings-apartments-8315563/) | Pixabay License |
+| cand/S20261214-1.jpg | [Pexels on Pixabay](https://pixabay.com/photos/apartments-architecture-balconies-1845884/) | Pixabay License |
+| cand/S20261214-2.jpg | [monikazoran on Pixabay](https://pixabay.com/photos/building-apartments-condos-322901/) | Pixabay License |
+| cand/S20261214-3.jpg | [deni_eliash on Pixabay](https://pixabay.com/photos/residential-complex-buildings-6463710/) | Pixabay License |
+| cand/S20261214-4.jpg | [PublicDomainPictures on Pixabay](https://pixabay.com/photos/apartments-building-resorts-14082/) | Pixabay License |
+| cand/S20261214-5.jpg | [WikimediaImages on Pixabay](https://pixabay.com/photos/apartment-complex-denmark-building-876289/) | Pixabay License |
+| cand/S20261214-6.jpg | [Belushus on Pixabay](https://pixabay.com/photos/ebbets-field-building-urban-4781297/) | Pixabay License |
