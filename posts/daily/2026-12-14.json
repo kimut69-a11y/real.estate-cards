@@ -10,12 +10,10 @@
    "cover": {
     "emoji": "🏗️",
     "photo_q": [
-     "apartment demolition",
-     "old apartment",
-     "apartment construction"
-    ],
-    "photo": "cand/S20261214-1",
-    "candidates": 6
+     "seoul apartments",
+     "apartment complex",
+     "korea apartment"
+    ]
    },
    "caption": "사위 집에 잠깐 전입했다가 재건축 분양이 막힌 집주인, 구제받을 수 있을까요? 🏠\n\n서울 송파구 재건축 구역에서\n30여 년을 산 안 씨가 있었습니다.\n\n조합은 안 씨를 새 아파트 대신\n현금청산 대상자로 정했습니다. 📌\n\n사위가 2020년 8월 투기과열지구인 광진구 아파트를 분양받았고,\n안 씨가 주민등록상 사위 세대원이었다는 이유였습니다.\n\n안 씨는 해외 체류 계획이 틀어져\n잠깐 머물렀을 뿐이라며 소송을 냈습니다. ⚖️\n\n법원의 판단은 영상 끝에서 공개합니다.\n여러분의 예상은 댓글로 남겨 주시고, 매일 1분 판례가 궁금하시면 팔로우 부탁드립니다. 👉\n\n⚠️ 실제 판결 기반 각색 · 법률 자문 아님 · 개별 사안은 전문가 상담\n\n#부동산썰방 #부동산판례 #1분판례 #재건축 #현금청산 #조합원분양\n🎙️ AI 음성",
    "lines": [
@@ -43,7 +41,7 @@
        ],
        "label": "송파 재건축 구역",
        "emoji": "🏢",
-       "photo": "auto/S20261214-1"
+       "photo": "auto/S20261128-10"
       },
       {
        "type": "photo",
@@ -54,7 +52,7 @@
        ],
        "label": "30여 년 거주",
        "emoji": "🏠",
-       "photo": "auto/S20261214-2"
+       "photo": "auto/S20261128-1"
       }
      ]
     },
@@ -79,7 +77,7 @@
        ],
        "label": "새 아파트 대신 현금",
        "emoji": "💸",
-       "photo": "auto/S20261214-3"
+       "photo": "auto/S20261126-3"
       }
      ],
      "pop": [
@@ -134,7 +132,7 @@
        ],
        "label": "사위의 광진구 분양",
        "emoji": "🏢",
-       "photo": "auto/S20261214-4"
+       "photo": "auto/S20261129-1"
       },
       {
        "type": "emoji",
@@ -165,7 +163,7 @@
        ],
        "label": "재당첨 제한",
        "emoji": "📄",
-       "photo": "auto/S20261214-5"
+       "photo": "auto/S20261206-11"
       }
      ]
     },
@@ -184,7 +182,7 @@
        ],
        "label": "주민등록상 세대원",
        "emoji": "📄",
-       "photo": "auto/S20261214-6"
+       "photo": "auto/S20261210-6"
       },
       {
        "type": "char",
@@ -358,7 +356,7 @@
        ],
        "label": "관리처분 취소 소송",
        "emoji": "📚",
-       "photo": "auto/S20261214-11"
+       "photo": "auto/S20261206-13"
       },
       {
        "type": "vs",
@@ -403,7 +401,7 @@
        ],
        "label": "법원 판단은?",
        "emoji": "⚖️",
-       "photo": "auto/S20261214-12"
+       "photo": "auto/S20261128-9"
       }
      ],
      "pop": [
@@ -480,7 +478,7 @@
        ],
        "label": "독자 생계",
        "emoji": "💰",
-       "photo": "auto/S20261214-14"
+       "photo": "auto/S20261208-3"
       },
       {
        "type": "emoji",
@@ -498,15 +496,10 @@
      ],
      "scene": [
       {
-       "type": "photo",
-       "q": [
-        "blanket",
-        "bedding",
-        "folded blanket"
-       ],
+       "type": "emoji",
+       "emoji": "🛏️🧸",
        "label": "손자 방바닥에 이불",
-       "emoji": "🛏️",
-       "photo": "auto/S20261214-15"
+       "bg": "#FFF1C9"
       },
       {
        "type": "photo",
@@ -549,7 +542,7 @@
        ],
        "label": "조합 항소",
        "emoji": "⚖️",
-       "photo": "auto/S20261214-17"
+       "photo": "auto/S20261127-11"
       }
      ]
     },
