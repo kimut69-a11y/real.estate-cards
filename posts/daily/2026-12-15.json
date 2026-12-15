@@ -80,7 +80,8 @@
         "korea residential buildings"
        ],
        "label": "지역주택조합 아파트",
-       "emoji": "🏢"
+       "emoji": "🏢",
+       "photo": "auto/S20261215-13"
       },
       {
        "type": "emoji",
@@ -136,7 +137,8 @@
         "construction site"
        ],
        "label": "공정률 69%에서 멈춤",
-       "emoji": "🏗️"
+       "emoji": "🏗️",
+       "photo": "auto/S20261215-14"
       }
      ],
      "pop": [
@@ -158,7 +160,8 @@
         "construction crane"
        ],
        "label": "공사 전면 중단",
-       "emoji": "🏗️"
+       "emoji": "🏗️",
+       "photo": "auto/S20261215-15"
       },
       {
        "type": "emoji",
@@ -178,7 +181,8 @@
        "contract signing document"
       ],
       "label": "분양계약서",
-      "emoji": "📄"
+      "emoji": "📄",
+      "photo": "auto/S20261215-16"
      },
      "pop": [
       {
@@ -418,7 +422,8 @@
         "korean money"
        ],
        "label": "중도금 대출이자",
-       "emoji": "💸"
+       "emoji": "💸",
+       "photo": "auto/S20261215-17"
       }
      ],
      "pop": [

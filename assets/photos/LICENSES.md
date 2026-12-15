@@ -438,3 +438,8 @@
 | cand/S20261215-4.jpg | [joffi on Pixabay](https://pixabay.com/photos/construction-site-1359136/) | Pixabay License |
 | cand/S20261215-5.jpg | [Convegni_Ancisa on Pixabay](https://pixabay.com/photos/worksite-project-tower-crane-2458150/) | Pixabay License |
 | cand/S20261215-6.jpg | [Didgeman on Pixabay](https://pixabay.com/photos/excavator-construction-site-vehicle-800996/) | Pixabay License |
+| auto/S20261215-13.jpg | [jay_jung on Pixabay](https://pixabay.com/photos/seoul-korea-south-korea-4462638/) | Pixabay License |
+| auto/S20261215-14.jpg | [wal_172619 on Pixabay](https://pixabay.com/photos/crane-construction-site-building-7095357/) | Pixabay License |
+| auto/S20261215-15.jpg | [fietzfotos on Pixabay](https://pixabay.com/photos/construction-site-puddle-rainwater-4627844/) | Pixabay License |
+| auto/S20261215-16.jpg | [23555986 on Pixabay](https://pixabay.com/photos/kitchen-sink-interior-design-6893082/) | Pixabay License |
+| auto/S20261215-17.jpg | [adonyig on Pixabay](https://pixabay.com/photos/old-paper-paper-money-bank-antique-3577041/) | Pixabay License |
