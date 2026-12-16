@@ -22,9 +22,10 @@
 ## 만들기
 1. 대본 JSON: `youtube/epNN_<지역>_<사건번호>.json` (ep01 참고). 파일 경로는 `{ROOT}/...` 로 쓰면 slides.py가 저장소 경로로 바꿈
 2. `bash tools/setup_tts.sh` → `python3 tools/slides.py youtube/epNN_....json` → `reels/S<id>.mp4` (약 10분, 백그라운드로 돌리면 답변이 끝날 때 꺼지므로 끝날 때까지 기다리며 확인)
-3. `bash tools/bgm_mix.sh reels/S<id>.mp4 <BGM 파일> <완성본.mp4>`
-4. 챕터 시각 = 렌더 로그의 `slide k Ns` 누적
-5. 결과물(완성본 mp4 · 썸네일 · 업로드정보.txt)은 저장소가 아니라 맥 `01_경매/유튜브/<NN>_<지역>_<사건번호>/` 폴더에 바로 저장(덮어쓰기 · 새 파일 추가). reels/S<id>.* 는 커밋하지 않음
+3. **로고 인트로(2.5초) 넣기 (2026-12-16 사용자 확정)**: `python3 tools/intro.py insert reels/S<id>.mp4 /tmp/intro.mp4 <slide 0 초>` — 첫 장면('결과부터' 훅) 뒤 암전 프레임을 밝기로 찾아 프레임 단위로 잘라 넣고, 이음새 4곳(앞 장면 끝·인트로 처음·끝·다음 장면 처음)이 모두 검정인지 검사한다(실패하면 멈춤 — 고쳐서 다시). 영상 맨 앞에는 넣지 않는다. 인트로 원본 assets/intro/intro.mp4 (디자인 youtube/design/intro.html, 다시 만들기 `python3 tools/intro.py build`)
+4. `bash tools/bgm_mix.sh /tmp/intro.mp4 <BGM 파일> <완성본.mp4>` (BGM은 인트로까지 덮도록 인트로를 넣은 뒤 섞는다)
+5. 챕터 시각 = 렌더 로그의 `slide k Ns` 누적, **둘째 장부터 +2.5초**
+6. 결과물(완성본 mp4 · 썸네일 · 업로드정보.txt)은 저장소가 아니라 맥 `01_경매/유튜브/<NN>_<지역>_<사건번호>/` 폴더에 바로 저장(덮어쓰기 · 새 파일 추가). reels/S<id>.* 는 커밋하지 않음
 
 ## 편 목록
 ### 1편 — https://www.youtube.com/watch?v=DpLJzH46CvA (2026-12-16 사용자가 직접 공개 · BGM 노틸러스 카페) — 자동 업로드분 l4Dhvdmc_nQ 는 중복이라 비공개 보관
