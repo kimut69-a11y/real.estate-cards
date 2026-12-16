@@ -124,7 +124,7 @@ def build(p, pg):
             S.sh(["ffmpeg", "-y", "-loglevel", "error", "-i", w0, "-af", f"{trim},atempo={tempo},apad=pad_dur={pad}", "-ar", "44100", "-ac", "2", w])
             dw = S.dur(w)
             if p.get("subtitles"):
-                chunks = [c.strip() for c in ln.get("sub", ln["say"]).split("|") if c.strip()]
+                chunks = [c.strip().rstrip(" ,.!…·") for c in ln.get("sub", ln["say"]).split("|") if c.strip()]  # 자막 끝 문장부호 제거(? 는 유지)
                 speech = max(0.3, dw - pad); tot = sum(len(S.norm(c)) or 1 for c in chunks); c0 = 0.0
                 for j, c in enumerate(chunks):
                     c1 = speech if j == len(chunks) - 1 else c0 + speech * (len(S.norm(c)) or 1) / tot
