@@ -14,7 +14,9 @@
      "construction waste",
      "excavator digging",
      "vacant land"
-    ]
+    ],
+    "photo": "cand/S20261216-1",
+    "candidates": 6
    },
    "caption": "땅속에 묻힌 폐기물, 판 사람이 물어줘야 할까요? 🗑️\n\n매수인 3명이 매도인 5명에게서\n토지가 포함된 부동산을 샀습니다. 🏞️\n\n그런데 매수 당시 이미 땅 밑에\n폐기물이 묻혀 있었던 것으로 드러났습니다. ⛏️\n\n매수인들은 하자담보책임을 근거로\n폐기물 처리 비용 등을 물어내라며 소송을 냈습니다.\n\n매도인들은 '폐기물이 없는 줄 알았다'며\n착오를 이유로 계약 취소를 주장했습니다. ⚖️\n\n대법원의 결론은 영상 끝에서 공개합니다.\n집 사기 전에 알아야 할 판례, 매일 밤 9시에 올립니다 — 팔로우해 두세요. 👉\n\n⚠️ 실제 판결 기반 각색 · 법률 자문 아님 · 개별 사안은 전문가 상담\n\n#부동산썰방 #부동산판례 #1분판례 #하자담보책임 #토지매매 #부동산매매\n🎙️ AI 음성",
    "lines": [
@@ -57,7 +59,8 @@
         "land plot"
        ],
        "label": "토지 포함 부동산",
-       "emoji": "🏞️"
+       "emoji": "🏞️",
+       "photo": "auto/S20261216-1"
       },
       {
        "type": "vs",
@@ -91,7 +94,8 @@
         "debris"
        ],
        "label": "매립된 폐기물",
-       "emoji": "⛏️"
+       "emoji": "⛏️",
+       "photo": "auto/S20261216-2"
       }
      ],
      "hl": [
@@ -117,7 +121,8 @@
         "digging soil"
        ],
        "label": "폐기물 처리",
-       "emoji": "🚜"
+       "emoji": "🚜",
+       "photo": "auto/S20261216-3"
       },
       {
        "type": "emoji",
@@ -152,7 +157,8 @@
         "legal documents"
        ],
        "label": "손해배상 소송",
-       "emoji": "📚"
+       "emoji": "📚",
+       "photo": "auto/S20261216-4"
       }
      ],
      "pop": [
@@ -194,7 +200,8 @@
         "land plot"
        ],
        "label": "숨은 흠(하자)",
-       "emoji": "🔍"
+       "emoji": "🔍",
+       "photo": "auto/S20261216-5"
       },
       {
        "type": "char",
@@ -251,7 +258,8 @@
         "contract signing document"
        ],
        "label": "매매계약",
-       "emoji": "📄"
+       "emoji": "📄",
+       "photo": "auto/S20261216-6"
       }
      ],
      "pop": [
@@ -315,7 +323,8 @@
         "law gavel"
        ],
        "label": "서울고등법원",
-       "emoji": "⚖️"
+       "emoji": "⚖️",
+       "photo": "auto/S20261216-7"
       },
       {
        "type": "court",
@@ -343,7 +352,8 @@
         "debris"
        ],
        "label": "폐기물 매립 = 하자",
-       "emoji": "🗑️"
+       "emoji": "🗑️",
+       "photo": "auto/S20261216-8"
       },
       {
        "type": "big",
@@ -370,7 +380,8 @@
         "contract signing document"
        ],
        "label": "계약 유지",
-       "emoji": "📄"
+       "emoji": "📄",
+       "photo": "auto/S20261216-9"
       }
      ]
     },
@@ -386,7 +397,8 @@
         "law gavel"
        ],
        "label": "대법원 2026.11.12",
-       "emoji": "⚖️"
+       "emoji": "⚖️",
+       "photo": "auto/S20261216-10"
       },
       {
        "type": "court",
@@ -427,7 +439,8 @@
         "digging soil"
        ],
        "label": "하자 위험은 매도인 몫",
-       "emoji": "🚜"
+       "emoji": "🚜",
+       "photo": "auto/S20261216-11"
       }
      ],
      "hl": [
@@ -451,7 +464,8 @@
         "door key"
        ],
        "label": "매수인 보호",
-       "emoji": "🔑"
+       "emoji": "🔑",
+       "photo": "auto/S20261216-12"
       }
      ],
      "pop": [
@@ -472,7 +486,8 @@
         "alarm clock"
        ],
        "label": "민법 제582조",
-       "emoji": "⏰"
+       "emoji": "⏰",
+       "photo": "auto/S20261216-13"
       },
       {
        "type": "big",
