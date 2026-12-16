@@ -52,15 +52,10 @@
      "sub": "매수인 3명이|매도인 5명한테 부동산 매수",
      "scene": [
       {
-       "type": "photo",
-       "q": [
-        "vacant land",
-        "empty lot",
-        "land plot"
-       ],
+       "type": "emoji",
+       "emoji": "🏞️🤝",
        "label": "토지 포함 부동산",
-       "emoji": "🏞️",
-       "photo": "auto/S20261216-1"
+       "bg": "#E8F5E9"
       },
       {
        "type": "vs",
@@ -158,7 +153,7 @@
        ],
        "label": "손해배상 소송",
        "emoji": "📚",
-       "photo": "auto/S20261216-4"
+       "photo": "auto/S20261215-6"
       }
      ],
      "pop": [
@@ -201,7 +196,7 @@
        ],
        "label": "숨은 흠(하자)",
        "emoji": "🔍",
-       "photo": "auto/S20261216-5"
+       "photo": "auto/S20261216-11"
       },
       {
        "type": "char",
@@ -259,7 +254,7 @@
        ],
        "label": "매매계약",
        "emoji": "📄",
-       "photo": "auto/S20261216-6"
+       "photo": "auto/S20261215-10"
       }
      ],
      "pop": [
@@ -297,7 +292,7 @@
      ]
     },
     {
-     "say": "법원은 누구 손을 들어줬을까?",
+     "say": "과연 판결은 누구 편이었을까?",
      "sub": "법원은 누구 편?",
      "scene": {
       "type": "court",
@@ -322,7 +317,7 @@
         "의사봉",
         "law gavel"
        ],
-       "label": "서울고등법원",
+       "label": "항소심(서울고법) 판단",
        "emoji": "⚖️",
        "photo": "auto/S20261216-7"
       },
@@ -374,19 +369,15 @@
        "bg": "#FFD23F"
       },
       {
-       "type": "photo",
-       "q": [
-        "real estate contract",
-        "contract signing document"
-       ],
+       "type": "emoji",
+       "emoji": "📄✅",
        "label": "계약 유지",
-       "emoji": "📄",
-       "photo": "auto/S20261216-9"
+       "bg": "#DCEBFF"
       }
      ]
     },
     {
-     "say": "매도인들이 상고했지만, 대법원도 상고를 기각했어.",
+     "say": "매도인들은 대법원까지 갔지만, 결과는 그대로였어.",
      "sub": "매도인들 상고|대법원도 기각 (2026.11.12)",
      "scene": [
       {
@@ -398,7 +389,7 @@
        ],
        "label": "대법원 2026.11.12",
        "emoji": "⚖️",
-       "photo": "auto/S20261216-10"
+       "photo": "auto/S20261215-9"
       },
       {
        "type": "court",
@@ -432,15 +423,10 @@
        ]
       },
       {
-       "type": "photo",
-       "q": [
-        "excavator digging",
-        "excavator",
-        "digging soil"
-       ],
+       "type": "emoji",
+       "emoji": "⚠️👉🧑‍💼",
        "label": "하자 위험은 매도인 몫",
-       "emoji": "🚜",
-       "photo": "auto/S20261216-11"
+       "bg": "#FFE7A3"
       }
      ],
      "hl": [
