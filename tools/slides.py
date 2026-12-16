@@ -76,7 +76,8 @@ def slide_html(p, sl, starts, W, H):
     head = (f'<div style="position:absolute;left:{pad}px;right:{pad}px;top:{top}px" class="row">'
             f'<span class="chip" style="font-size:{36 if vert else 30}px;color:#fff;border-color:#FFC83D;background:rgba(0,0,0,.25)">{p.get("badge_emoji","🔨")}&nbsp;{p.get("badge","")}</span>'
             f'<span style="font-size:{34 if vert else 28}px;font-weight:900;padding:8px 24px;border-radius:999px;background:rgba(0,0,0,.35);border:2px solid rgba(255,255,255,.12)">{p.get("brand","부동산 썰방")}</span></div>'
-            f'<div style="position:absolute;left:{pad}px;right:{pad}px;top:{top + (90 if vert else 0)}px;display:flex;gap:10px;flex-wrap:wrap;{"" if vert else "justify-content:center"}">{tabs}</div>')
+            + (f'<div style="position:absolute;left:{pad}px;right:{pad}px;top:{top + 90}px;display:flex;gap:10px;flex-wrap:wrap">{tabs}</div>' if vert else
+             f'<div style="position:absolute;right:{pad + 230}px;top:{top + 2}px;display:flex;gap:8px;justify-content:flex-end">{tabs}</div>'))
     ttop = top + (180 if vert else 80)
     title = (f'<div class="r" style="position:absolute;left:{pad}px;right:{pad}px;top:{ttop}px;display:flex;align-items:center;gap:22px;animation-delay:.1s">'
              f'<span class="num y" style="font-size:{86 if vert else 72}px;line-height:1">{sl.get("no","")}</span>'
@@ -84,11 +85,11 @@ def slide_html(p, sl, starts, W, H):
              f'<span style="font-size:{72 if vert else 62}px;font-weight:900;line-height:1.1">{sl.get("title","")}</span>{tag}</div>')
     btop = ttop + (150 if vert else 110)
     nh = 150 if vert else 120
-    bbot = H - (330 if vert else 62)  # 세로: 아래 인스타 UI 영역 피함
+    bbot = H - (330 if vert else (150 if p.get("subtitles") else 62))  # 세로: 아래 인스타 UI 영역 피함 / 가로 자막: 아래 자막 띠
     bh = bbot - btop - nh - 30
     z = sl.get("zoom", p.get("zoom", 1.2 if vert else 1.0))
     body = (f'<div style="position:absolute;left:{pad}px;right:{pad}px;top:{btop}px;height:{bh}px">'
-            f'<div style="zoom:{z};width:{(W - 2 * pad) / z:.1f}px;height:{bh / z:.1f}px;display:flex;flex-direction:column;justify-content:center;gap:26px">{sl.get("body","")}</div></div>')
+            f'<div class="fit" data-bw="{W - 2 * pad}" data-bh="{bh}" style="zoom:{z};width:{(W - 2 * pad) / z:.1f}px;height:{bh / z:.1f}px;display:flex;flex-direction:column;justify-content:center;gap:26px">{sl.get("body","")}</div></div>')
     note = ""
     if sl.get("note"):
         n = sl["note"]; c = COLORS.get(n.get("color", "yellow"))
@@ -108,7 +109,7 @@ def build(p, pg):
     sid, speed, tempo = v.get("sid", 0), v.get("speed", 1.0), v.get("tempo", 1.0)
     tmp = f"/tmp/slides{n}"; shutil.rmtree(tmp, ignore_errors=True); os.makedirs(tmp)
     pg.set_viewport_size({"width": W, "height": H})
-    problems, clips, auds, raw, says = [], [], [], [], []
+    problems, clips, auds, raw, says, subs = [], [], [], [], [], []
     t_abs = 0.0
     for si, sl in enumerate(p["slides"]):
         # 음성
@@ -121,7 +122,14 @@ def build(p, pg):
             trim = "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse"
             pad = TAIL if li == len(sl["lines"]) - 1 else ln.get("pause", GAP)
             S.sh(["ffmpeg", "-y", "-loglevel", "error", "-i", w0, "-af", f"{trim},atempo={tempo},apad=pad_dur={pad}", "-ar", "44100", "-ac", "2", w])
-            starts.append(t); t += S.dur(w); parts.append(w)
+            dw = S.dur(w)
+            if p.get("subtitles"):
+                chunks = [c.strip() for c in ln.get("sub", ln["say"]).split("|") if c.strip()]
+                speech = max(0.3, dw - pad); tot = sum(len(S.norm(c)) or 1 for c in chunks); c0 = 0.0
+                for j, c in enumerate(chunks):
+                    c1 = speech if j == len(chunks) - 1 else c0 + speech * (len(S.norm(c)) or 1) / tot
+                    subs.append((c, ln.get("hl"), t_abs + t + c0, t_abs + t + (c1 + 0.25 if j == len(chunks) - 1 else c1))); c0 = c1
+            starts.append(t); t += dw; parts.append(w)
         ds = t
         a = f"{tmp}/a{si:02d}.wav"
         open(f"{tmp}/al.txt", "w").write("".join(f"file '{x}'\n" for x in parts))
@@ -131,7 +139,10 @@ def build(p, pg):
         f = f"{tmp}/s{si:02d}.html"
         open(f, "w").write('<!doctype html><html lang="ko"><head><meta charset="utf-8">' + CSS + '</head><body>' + html + '</body></html>')
         pg.goto("file://" + f); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(150)
-        tmax = min(pg.evaluate(js, starts), 60) if True else 0
+        fitz = pg.evaluate("()=>{const e=document.querySelector('.fit');if(!e)return 0;const BW=+e.dataset.bw,BH=+e.dataset.bh;let z=parseFloat(e.style.zoom)||1;"
+                           "const set=v=>{e.style.zoom=v;e.style.width=(BW/v)+'px';e.style.height=(BH/v)+'px'};let n=0;"
+                           "while(n<20&&(e.scrollHeight>e.clientHeight+2||e.scrollWidth>e.clientWidth+2)){z-=0.03;set(z);n++}return z}")
+        tmax = min(pg.evaluate(js, starts), 60)
         pg.evaluate("()=>document.getAnimations().forEach(a=>a.pause())")
         fd = f"{tmp}/f{si:02d}"; os.makedirs(fd)
         dur_v = ds + (XF if si < len(p["slides"]) - 1 else 0)
@@ -160,8 +171,28 @@ def build(p, pg):
     open(f"{tmp}/aa.txt", "w").write("".join(f"file '{x}'\n" for x in auds))
     S.sh(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", f"{tmp}/aa.txt", "-c:a", "pcm_s16le", f"{tmp}/a.wav"])
     out = os.path.join(ROOT, "reels", f"S{n}.mp4")
+    nin = len(clips)
+    if subs:
+        fs = 46 if W > H else 54
+        txt = [";".join(filt) if filt else "[0:v]null[x0]"]
+        for k, (c, hl, ta, tb) in enumerate(subs):
+            for w_ in sorted(hl or [], key=len, reverse=True):
+                c = c.replace(w_, f"<b>{w_}</b>")
+            sp = f"{tmp}/sub{k:03d}.png"
+            html = (f'<div style="width:{W}px;height:{H}px;position:relative">'
+                    f'<div style="position:absolute;left:0;right:0;bottom:{34 if W > H else 360}px;text-align:center">'
+                    f'<span style="display:inline-block;max-width:{W - 240}px;background:rgba(0,0,0,.72);color:#fff;font-family:PRT,EMJ;font-weight:700;font-size:{fs}px;'
+                    f'line-height:1.35;padding:12px 30px;border-radius:14px;letter-spacing:-.5px">{c}</span></div></div>')
+            f = sp + ".html"
+            open(f, "w").write('<!doctype html><html lang="ko"><head><meta charset="utf-8">' + CSS.replace("html,body{background:#070B16}", "html,body{background:transparent}") +
+                               '<style>b{color:#FFC83D;font-weight:800}</style></head><body>' + html + '</body></html>')
+            pg.goto("file://" + f); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(60)
+            pg.screenshot(path=sp, clip={"x": 0, "y": 0, "width": W, "height": H}, omit_background=True)
+            inputs += ["-i", sp]
+            txt.append(f"[{last}][{nin}:v]overlay=0:0:enable='between(t,{ta:.3f},{tb:.3f})'[u{k}]"); last = f"u{k}"; nin += 1
+        open(f"{tmp}/x.txt", "w").write(";".join(txt))
     S.sh(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-i", f"{tmp}/a.wav", "-filter_complex_script", f"{tmp}/x.txt",
-          "-map", f"[{last}]", "-map", f"{len(clips)}:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+          "-map", f"[{last}]", "-map", f"{nin}:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
           "-c:a", "aac", "-b:a", "160k", "-t", f"{total:.3f}", "-movflags", "+faststart", out])
     r16 = []
     for w0 in raw:
