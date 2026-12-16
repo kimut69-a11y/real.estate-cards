@@ -477,3 +477,11 @@
 | cand/S202612161-4.jpg | [WikimediaImages on Pixabay](https://pixabay.com/photos/apartment-complex-denmark-building-876289/) | Pixabay License |
 | cand/S202612161-5.jpg | [Belushus on Pixabay](https://pixabay.com/photos/ebbets-field-building-urban-4781297/) | Pixabay License |
 | cand/S202612161-6.jpg | [hass775521 on Pixabay](https://pixabay.com/photos/buildings-road-complex-apartments-5932039/) | Pixabay License |
+| auto/S20261217-1.jpg | [dldusdn on Pixabay](https://pixabay.com/photos/korea-incheon-ganghwado-landscape-2832422/) | Pixabay License |
+| auto/S20261217-2.jpg | [WilliamCho on Pixabay](https://pixabay.com/photos/justice-statue-lady-justice-2060093/) | Pixabay License |
+| auto/S20261217-3.jpg | [23555986 on Pixabay](https://pixabay.com/photos/bathroom-real-estate-interior-house-8323836/) | Pixabay License |
+| auto/S20261217-4.jpg | [Seoulinspired on Pixabay](https://pixabay.com/photos/city-metropolitan-sunset-building-4119806/) | Pixabay License |
+| cand/S20261217-1.jpg | [jarmoluk on Pixabay](https://pixabay.com/photos/hay-bales-round-farm-sky-clouds-644440/) | Pixabay License |
+| cand/S20261217-2.jpg | [Pexels on Pixabay](https://pixabay.com/photos/highland-cattle-horns-pasture-1850904/) | Pixabay License |
+| cand/S20261217-3.jpg | [Pexels on Pixabay](https://pixabay.com/photos/countryside-tree-field-grass-1846774/) | Pixabay License |
+| cand/S20261217-4.jpg | [12019 on Pixabay](https://pixabay.com/photos/horse-animal-landscape-nature-1977122/) | Pixabay License |
