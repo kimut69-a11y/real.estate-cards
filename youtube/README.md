@@ -9,7 +9,7 @@
 - **자막 필수**(`"subtitles": true`), 자막 끝 쉼표·마침표 없음(물음표·중간 쉼표는 유지), 숫자는 아라비아 표기
 - **왼쪽 위 배지 = 사건번호 · 시도** (예: "2026타경10042 · 경남"), 오른쪽 위 = 경매해부학
 - **나레이션 1.2배속** (`"voice": {"speed":1.0,"tempo":1.2}`), 해요체
-- **BGM**: SlowSnails(느린달팽이) 곡 — 맥 `데스크탑/01_김유탁/01_경매/유튜브/BGM`에 있음(사운드클라우드 Download file로 사용자가 받은 곡). 저장소에 올리지 않음. `bash tools/bgm_mix.sh 영상 BGM 출력`으로 섞음. 설명란 맨 끝 출처: `🎵 BGM: SlowSnails @SlowSnails` / `🔗 https://www.youtube.com/@SlowSnails`. 1편은 '노틸러스 카페'(차분·음량 변화 적음), 다음 편은 '무릉 찻집' 등 돌려 씀
+- **BGM**: SlowSnails(느린달팽이) 곡 — 자동 제작은 **비공개 저장소 kimut69-a11y/kimut-bgm 의 slowsnails/*.mp3** 사용(공개 금지, 2026-12-16). 원본 wav는 맥 `데스크탑/01_김유탁/01_경매/유튜브/BGM`에 있음(사운드클라우드 Download file로 사용자가 받은 곡). 저장소에 올리지 않음. `bash tools/bgm_mix.sh 영상 BGM 출력`으로 섞음. 설명란 맨 끝 출처: `🎵 BGM: SlowSnails @SlowSnails` / `🔗 https://www.youtube.com/@SlowSnails`. 1편은 '노틸러스 카페'(차분·음량 변화 적음), 다음 편은 '무릉 찻집' 등 돌려 씀
 - **인스타 연결 (2026-12-16 사용자 지시, 모든 편 필수)**: 업로드정보.txt 설명란에서 BGM 출처 두 줄 바로 위에 아래 두 줄을 넣는다
   `📷 인스타그램 @auction.anatomy — 매일 1분 판례·경매 쇼츠`
   `🔗 https://www.instagram.com/auction.anatomy/`
@@ -27,5 +27,5 @@
 5. 결과물(완성본 mp4 · 썸네일 · 업로드정보.txt)은 저장소가 아니라 맥 `01_경매/유튜브/<NN>_<지역>_<사건번호>/` 폴더에 바로 저장(덮어쓰기 · 새 파일 추가). reels/S<id>.* 는 커밋하지 않음
 
 ## 편 목록
-### 1편 — https://www.youtube.com/watch?v=l4Dhvdmc_nQ (2026-12-18 19:00 예약 공개)
+### 1편 — https://www.youtube.com/watch?v=DpLJzH46CvA (2026-12-16 사용자가 직접 공개 · BGM 노틸러스 카페) — 자동 업로드분 l4Dhvdmc_nQ 는 중복이라 비공개 보관
 - ep01_geoje_2026타경10042.json — 창원지법 통영지원 2026타경10042, 2026.12.7 매각 1억 4,600만(7명, 2순위 1억 3,240만, 리치고 기일내역) — 3분 40초
