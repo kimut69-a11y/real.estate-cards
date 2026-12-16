@@ -75,7 +75,7 @@ def slide_html(p, sl, starts, W, H):
     top = 190 if vert else 40
     head = (f'<div style="position:absolute;left:{pad}px;right:{pad}px;top:{top}px" class="row">'
             f'<span class="chip" style="font-size:{36 if vert else 30}px;color:#fff;border-color:#FFC83D;background:rgba(0,0,0,.25)">{p.get("badge_emoji","🔨")}&nbsp;{p.get("badge","")}</span>'
-            f'<span style="font-size:{34 if vert else 28}px;font-weight:900;padding:8px 24px;border-radius:999px;background:rgba(0,0,0,.35);border:2px solid rgba(255,255,255,.12)">부동산 썰방</span></div>'
+            f'<span style="font-size:{34 if vert else 28}px;font-weight:900;padding:8px 24px;border-radius:999px;background:rgba(0,0,0,.35);border:2px solid rgba(255,255,255,.12)">{p.get("brand","부동산 썰방")}</span></div>'
             f'<div style="position:absolute;left:{pad}px;right:{pad}px;top:{top + (90 if vert else 0)}px;display:flex;gap:10px;flex-wrap:wrap;{"" if vert else "justify-content:center"}">{tabs}</div>')
     ttop = top + (180 if vert else 80)
     title = (f'<div class="r" style="position:absolute;left:{pad}px;right:{pad}px;top:{ttop}px;display:flex;align-items:center;gap:22px;animation-delay:.1s">'
@@ -84,7 +84,7 @@ def slide_html(p, sl, starts, W, H):
              f'<span style="font-size:{72 if vert else 62}px;font-weight:900;line-height:1.1">{sl.get("title","")}</span>{tag}</div>')
     btop = ttop + (150 if vert else 110)
     nh = 150 if vert else 120
-    bbot = H - (330 if vert else 150)  # 세로: 아래 인스타 UI 영역 피함
+    bbot = H - (330 if vert else 62)  # 세로: 아래 인스타 UI 영역 피함
     bh = bbot - btop - nh - 30
     z = sl.get("zoom", p.get("zoom", 1.2 if vert else 1.0))
     body = (f'<div style="position:absolute;left:{pad}px;right:{pad}px;top:{btop}px;height:{bh}px">'
