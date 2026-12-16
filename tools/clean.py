@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""경매해부학 '클린' 스타일 숏폼 제작기 (9:16, 1080x1920, AI 나레이션) — 2026-12-16 시안.
+"""경매해부학 '클린' 스타일 숏폼 제작기 (2026-12-16 브랜드 개편: 남색 배경 · 숫자는 로고처럼 사선 절개 · 핵심 장면 전환에 노란 칼선 스윕 · 끝 카드 '해' 로고) (9:16, 1080x1920, AI 나레이션) — 2026-12-16 시안.
 
 shorts.py(빠른 1분 썰, 낙서·스티커·효과음)와 다른, 차분한 해설 영상 스타일:
 - 느린 호흡: 합성 1.0배속·재생 1.0배, 문장 사이 0.35초 쉼 (60~90초)
@@ -35,12 +35,50 @@ CSS = """<style>
 html,body{margin:0;background:transparent}
 *{box-sizing:border-box}
 .cv{width:1080px;height:1920px;position:relative;overflow:hidden;font-family:'NSK','EMJ',sans-serif;word-break:keep-all;color:%(t)s;letter-spacing:-1.5px}
-.bg{position:absolute;inset:0;background:radial-gradient(ellipse 90%% 55%% at 50%% 38%%,#1B2230 0%%,%(bg)s 70%%)}
+.bg{position:absolute;inset:0;background:radial-gradient(ellipse 95%% 58%% at 50%% 40%%,#1E2F63 0%%,#121A33 45%%,%(bg)s 78%%)}
+.cut{position:relative;display:inline-block;line-height:1.05}
+.cut .a,.cut .b{position:absolute;inset:0}
+.cut .a{clip-path:polygon(0 0,100%% 0,100%% 34%%,0 66%%)}
+.cut .b{clip-path:polygon(0 66%%,100%% 34%%,100%% 100%%,0 100%%);transform:translate(8px,6px);color:%(a)s}
 .stage{position:absolute;left:70px;right:70px;top:300px;height:1000px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px;text-align:center}
 .mut{color:%(m)s}
 .sub{position:absolute;left:80px;right:80px;top:1400px;text-align:center;font-weight:700;font-size:58px;line-height:1.42;color:#fff;text-shadow:0 4px 18px rgba(0,0,0,.6)}
 .sub b{color:%(a)s;font-weight:800}
 </style>""" % {"r": ROOT, "bg": BG, "m": MUTED, "t": TXT, "a": ACC}
+
+
+def cut(text):
+    """경매해부학 로고처럼 사선으로 잘린 글자(위 흰색 / 아래 노란색이 살짝 어긋남)."""
+    return (f'<span class="cut"><span style="visibility:hidden">{text}</span>'
+            f'<span class="a">{text}</span><span class="b">{text}</span></span>')
+
+
+SLASH_N = 11  # 사선 스윕 프레임 수(30fps ≈ 0.37초)
+
+
+def slash_frames():
+    """핵심 장면(숫자·챕터)으로 바뀔 때 화면을 가로지르는 노란 사선 — '해부' 칼선. 한 번 만들어 캐시."""
+    d = "/tmp/haebu_slash"
+    if os.path.exists(f"{d}/s{SLASH_N-1:02d}.png"):
+        return d
+    os.makedirs(d, exist_ok=True)
+    from PIL import Image, ImageDraw, ImageFilter
+    import math
+    ang = math.radians(-22)
+    L = 2600
+    for i in range(SLASH_N):
+        t = i / (SLASH_N - 1)
+        im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        dr = ImageDraw.Draw(im)
+        cx, cy = -200 + (W + 400) * min(1, t * 1.25), H * 0.5 + 300 - 600 * min(1, t * 1.25)
+        dx, dy = math.cos(ang) * L / 2, math.sin(ang) * L / 2
+        a = int(255 * (1 - max(0, (t - 0.55) / 0.45)))
+        glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ImageDraw.Draw(glow).line([(cx - dx, cy - dy), (cx + dx, cy + dy)], fill=(255, 200, 61, int(a * .55)), width=46)
+        glow = glow.filter(ImageFilter.GaussianBlur(22))
+        dr.line([(cx - dx, cy - dy), (cx + dx, cy + dy)], fill=(255, 200, 61, a), width=12)
+        Image.alpha_composite(glow, im).save(f"{d}/s{i:02d}.png")
+    return d
 
 
 def to_clean(sc):
@@ -73,7 +111,7 @@ def scene_html(sc, seed=0):
         em = f'<div>{emoji_html(sc["emoji"], 150)}</div>' if sc.get("emoji") else ""
         note = f'<div class="mut" style="font-size:46px;font-weight:600">{sc["note"]}</div>' if sc.get("note") else ""
         body = (f'{em}<div class="mut" style="font-size:54px;font-weight:700">{sc["label"]}</div>'
-                f'<div style="font-size:{sc.get("size",150)}px;font-weight:900;line-height:1.05;color:{sc.get("accent",TXT)}">{sc["value"]}</div>'
+                f'<div style="font-size:{sc.get("size",150)}px;font-weight:900;color:{TXT}">{cut(sc["value"])}</div>'
                 f'<div style="width:140px;height:10px;border-radius:6px;background:{ACC}"></div>{note}')
     elif t == "compare":
         rows = ""
@@ -87,8 +125,10 @@ def scene_html(sc, seed=0):
         title = f'<div style="font-size:56px;font-weight:800;align-self:flex-start">{sc["title"]}</div>' if sc.get("title") else ""
         body = f'{title}<div style="width:100%;display:flex;flex-direction:column;gap:64px">{rows}</div>'
     elif t == "chapter":
-        k = f'<div style="font-size:52px;font-weight:800;color:{ACC}">{sc["kicker"]}</div>' if sc.get("kicker") else ""
-        body = f'{k}<div style="font-size:{sc.get("size",104)}px;font-weight:900;line-height:1.25">{sc["text"]}</div>'
+        k = (f'<div style="font-size:46px;font-weight:900;color:{BG};background:{ACC};border-radius:999px;padding:10px 34px">{sc["kicker"]}</div>'
+             if sc.get("kicker") else "")
+        body = (f'{k}<div style="font-size:{sc.get("size",104)}px;font-weight:900;line-height:1.25">{sc["text"]}</div>'
+                f'<div style="width:420px;height:10px;border-radius:5px;background:{ACC};transform:rotate(-8deg);box-shadow:0 0 24px rgba(255,200,61,.5)"></div>')
     elif t == "icon":
         s2 = f'<div class="mut" style="font-size:46px;font-weight:600">{sc["sub"]}</div>' if sc.get("sub") else ""
         body = (f'<div style="width:300px;height:300px;border-radius:50%;background:{CARD};border:2px solid rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center">'
@@ -101,11 +141,50 @@ def scene_html(sc, seed=0):
         body = (f'<div style="width:100%;background:{CARD};border-radius:36px;padding:50px 56px;text-align:left;border:2px solid rgba(255,255,255,.06)">'
                 f'<div style="font-size:50px;font-weight:800;margin-bottom:14px">{sc.get("title","")}</div>{items}{tot}</div>')
     elif t == "end":
-        body = (f'<div style="font-size:{sc.get("size",96)}px;font-weight:900;line-height:1.28">{sc["text"]}</div>'
-                f'<div style="margin-top:20px;background:{ACC};color:#111;border-radius:999px;padding:26px 56px;font-size:50px;font-weight:900">{sc.get("sub","팔로우")}</div>')
+        body = (f'{brand.mono(220)}<div style="font-size:{sc.get("size",92)}px;font-weight:900;line-height:1.28">{sc["text"]}</div>'
+                f'<div style="margin-top:10px;background:{ACC};color:{BG};border-radius:999px;padding:26px 56px;font-size:50px;font-weight:900">{sc.get("sub","팔로우")}</div>'
+                f'<div class="mut" style="font-size:42px;font-weight:700">{brand.HANDLE} · 유튜브 {brand.NAME}</div>')
     else:
         raise ValueError(t)
     return f'<div class="cv"><div class="bg"></div><div class="stage">{body}</div></div>'
+
+
+def cover_html(p):
+    """릴스 커버(1080x1920): 남색 + 사진 + 사선 절개 큰 숫자 + '해' 로고. p["cover"] = {big, line, kicker, photo}"""
+    c = p.get("cover") or {}
+    f = S.find_photo(c.get("photo", ""), 0) if c.get("photo") else None
+    if not f:
+        for ln in p["lines"]:
+            for sc in (ln["scene"] if isinstance(ln["scene"], list) else [ln["scene"]]):
+                if sc.get("type") == "photo" and sc.get("photo") and not f:
+                    f = S.find_photo(sc["photo"], 0)
+    ph = (f'<div style="position:absolute;inset:0;background:url(\'file://{f}\') center/cover;filter:brightness(.42) saturate(.9)"></div>') if f else ""
+    big = c.get("big", "")
+    return (f'<div class="cv"><div class="bg"></div>{ph}'
+            f'<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,15,26,.35) 0%,rgba(11,15,26,.15) 35%,rgba(11,15,26,.92) 70%,{BG} 100%)"></div>'
+            f'<div style="position:absolute;left:70px;top:150px;display:flex;align-items:center;gap:20px;font-size:50px;font-weight:900">{brand.mono(66)}{brand.NAME}</div>'
+            f'<div id="box" style="position:absolute;left:70px;right:70px;top:820px;bottom:200px;display:flex;flex-direction:column;justify-content:flex-end;gap:34px">'
+            f'<div><span style="background:{ACC};color:{BG};font-size:50px;font-weight:900;border-radius:999px;padding:12px 36px">{c.get("kicker","1분 경매 판례")}</span></div>'
+            f'<div id="t" style="font-size:{c.get("size",230)}px;font-weight:900;letter-spacing:-8px;white-space:nowrap">{cut(big)}</div>'
+            f'<div id="q" style="font-size:86px;font-weight:900;line-height:1.22;letter-spacing:-3px">{c.get("line", p.get("title",""))}</div>'
+            f'<div style="width:300px;height:10px;border-radius:5px;background:{ACC};transform:rotate(-8deg);box-shadow:0 0 24px rgba(255,200,61,.5)"></div></div>'
+            f'<div class="mut" style="position:absolute;left:70px;bottom:120px;font-size:42px;font-weight:700">{brand.HANDLE}</div></div>')
+
+
+def make_cover(p, pg):
+    n = int(p["id"]); tmp = f"/tmp/ccover{n}"; os.makedirs(tmp, exist_ok=True)
+    f = f"{tmp}/cover.html"
+    open(f, "w").write('<!doctype html><html lang="ko"><head><meta charset="utf-8">' + CSS + '</head><body>' + cover_html(p) + '</body></html>')
+    pg.goto("file://" + f); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(200)
+    pg.evaluate("()=>{const b=document.getElementById('box'),t=document.getElementById('t');let s=parseInt(getComputedStyle(t).fontSize);"
+                "while(s>100&&(t.scrollWidth>b.clientWidth)){s-=8;t.style.fontSize=s+'px'}}")
+    over = pg.evaluate("(()=>{const b=document.getElementById('box');return Math.max(b.scrollHeight-b.clientHeight,0)})()")
+    png = f"{tmp}/cover.png"
+    pg.screenshot(path=png, clip={"x": 0, "y": 0, "width": W, "height": H})
+    out = os.path.join(ROOT, "reels", f"S{n}.jpg")
+    S.sh(["ffmpeg", "-y", "-loglevel", "error", "-i", png, "-q:v", "2", out])
+    print(f"cover {out} {os.path.getsize(out)//1024}KB")
+    return [f"COVER OVERFLOW S{n}"] if over > 4 else []
 
 
 def header_html(badge):
@@ -134,7 +213,7 @@ def build(p, pg):
         pg.screenshot(path=path, clip={"x": 0, "y": 0, "width": W, "height": H}, omit_background=True)
         return pg.evaluate("(()=>{const s=document.querySelector('.stage')||document.querySelector('.sub');if(!s)return 0;return Math.max(s.scrollHeight-s.clientHeight,s.scrollWidth-s.clientWidth)})()")
 
-    problems, segs_all, wavs, raw = [], [], [], []
+    problems, segs_all, wavs, raw, keyflags = [], [], [], [], []
     t_line = 0.0
     for i, ln in enumerate(p["lines"]):
         w0 = f"{tmp}/l{i:02d}.wav"; S.tts(ln["say"], w0, sid, speed); raw.append(w0)
@@ -165,10 +244,12 @@ def build(p, pg):
             if shot(scene_html(sc, n + i + k), img) > 4:
                 problems.append(f"SCENE OVERFLOW S{n} line {i}")
             segs_all.append((img, t_line + a0, t_line + a1, subs if k == 0 else []))
+            keyflags.append(to_clean(sc)["type"] in ("stat", "chapter", "compare"))
         t_line += d
     total = t_line
     # 장면 클립(디졸브 겹침만큼 길게, 자막은 클립 안에서 얹음) → xfade 로 이어 붙임
     allsubs = [s for (_, _, _, ss) in segs_all for s in ss]
+    key = [k for k in keyflags]
     clips = []
     for q, (img, a0, a1, _) in enumerate(segs_all):
         dd = (a1 - a0) + (XF if q < len(segs_all) - 1 else 0)
@@ -177,6 +258,9 @@ def build(p, pg):
         inputs = ["-loop", "1", "-i", img]
         filt = [f"[0:v]scale={W*2}:{H*2},zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={W}x{H}:fps={FPS}[b0]"]
         last, idx = "b0", 1
+        if q > 0 and key[q]:
+            inputs += ["-framerate", str(FPS), "-i", f"{slash_frames()}/s%02d.png"]
+            filt.append(f"[{last}][{idx}:v]overlay=0:0:eof_action=pass[b{idx}]"); last = f"b{idx}"; idx += 1
         for (sp, ta, tb) in allsubs:
             la, lb = max(ta, a0) - a0, min(tb, a1) - a0
             if lb <= la:
@@ -197,7 +281,7 @@ def build(p, pg):
           "-map", f"[{last}]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", f"{tmp}/v.mp4"])
     shot(header_html((p.get("cover") or {}).get("badge", brand.NAME)), f"{tmp}/head.png")
     inputs = ["-i", f"{tmp}/v.mp4", "-i", f"{tmp}/head.png"]
-    filt = ["[0:v][1:v]overlay=0:0[h0]", f"[h0]drawbox=x=70:y=255:w=940:h=6:color=white@0.12:t=fill,drawbox=x=70:y=255:w='940*t/{total:.2f}':h=6:color=0xC6F432@1:t=fill[h1]"]
+    filt = ["[0:v][1:v]overlay=0:0[h0]", f"[h0]drawbox=x=70:y=255:w=940:h=6:color=white@0.12:t=fill,drawbox=x=70:y=255:w='940*t/{total:.2f}':h=6:color=0xFFC83D@1:t=fill[h1]"]
     last, idx = "h1", 2
     open(f"{tmp}/a.txt", "w").write("".join(f"file '{w}'\n" for w in wavs))
     S.sh(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", f"{tmp}/a.txt", "-c:a", "pcm_s16le", f"{tmp}/a.wav"])
@@ -214,7 +298,7 @@ def build(p, pg):
         if s < 0.8:
             problems.append(f"PRONUNCIATION S{n} line {i} ({s:.2f}): '{ln['say']}' -> '{hrd}'")
     print(f"rendered {out} {total:.1f}s {os.path.getsize(out)//1024}KB")
-    problems += S.make_cover(p, pg)
+    problems += make_cover(p, pg)
     return problems
 
 
