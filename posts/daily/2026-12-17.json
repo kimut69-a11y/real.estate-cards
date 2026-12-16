@@ -4,18 +4,14 @@
   {
    "id": 20261217,
    "type": "short",
-   "style": "clean",
    "slot": "2026-12-17T21:00",
-   "title": "낙찰받고 석 달 뒤, 지분이 사라졌다?",
+   "title": "석 달 뒤, 지분이 사라졌다?",
    "src": "대법원 제2부 2025다217707 (2026.3.12 선고, 상고기각 · 원심 제주지법 2025나1051(2025.9.15) · 대법원 판결문·주요판결 요지, 국가법령정보센터, 법무법인 세종 판례 해설)",
    "voice": {
-    "speed": 1.1,
-    "tempo": 1.18
+    "tempo": 1.12
    },
    "cover": {
-    "kicker": "1분 경매 판례",
-    "big": "85분의 3",
-    "line": "낙찰받고 석 달 뒤<br>사라진 지분",
+    "emoji": "😱",
     "photo_q": [
      "korean land plot",
      "vacant land",
@@ -34,15 +30,22 @@
      ],
      "scene": [
       {
-       "type": "chapter",
-       "kicker": "1분 경매 판례",
-       "text": "통째로<br>낙찰받았는데"
+       "type": "big",
+       "emoji": "🔨",
+       "text": "통째로 낙찰",
+       "bg": "#FFD23F"
       },
       {
-       "type": "stat",
-       "label": "석 달 뒤 사라진 지분",
-       "value": "3/85",
-       "note": "대법원 2025다217707"
+       "type": "title",
+       "text": "3/85 증발?",
+       "color": "#FFC83D"
+      }
+     ],
+     "pop": [
+      {
+       "e": "😱",
+       "at": 0.5,
+       "pos": "tr"
       }
      ]
     },
@@ -52,19 +55,15 @@
      "scene": [
       {
        "type": "photo",
-       "q": [
-        "korean land plot",
-        "vacant land",
-        "rural land korea"
-       ],
+       "photo": "auto/S20261217-1",
        "label": "공유 부동산",
-       "tag": "📍",
-       "photo": "auto/S20261217-1"
+       "emoji": "📍"
       },
       {
-       "type": "icon",
-       "emoji": "🧩",
-       "text": "지분을 나눠 가진<br>공유 재산"
+       "type": "emoji",
+       "emoji": "🧩🏡",
+       "label": "지분 나눠 가진 공유 재산",
+       "bg": "#E8F5E9"
       }
      ]
     },
@@ -77,19 +76,14 @@
      "scene": [
       {
        "type": "photo",
-       "q": [
-        "korea court building",
-        "courthouse",
-        "court law"
-       ],
+       "photo": "auto/S20261217-2",
        "label": "공유물분할 소송",
-       "tag": "⚖️",
-       "photo": "auto/S20261217-2"
+       "emoji": "⚖️"
       },
       {
-       "type": "chapter",
-       "kicker": "2017년 판결",
-       "text": "경매로 팔아서<br>돈으로 나눠라"
+       "type": "court",
+       "text": "경매로 팔아<br>돈으로 나눠라",
+       "emoji": "📄"
       }
      ]
     },
@@ -101,16 +95,25 @@
      ],
      "scene": [
       {
-       "type": "stat",
-       "label": "가등기 접수",
-       "value": "2011년",
-       "note": "매매예약 · 지분 3/85"
+       "type": "big",
+       "emoji": "🤫",
+       "text": "2011년 가등기",
+       "bg": "#FF8FAB",
+       "size": 120
       },
       {
-       "type": "icon",
-       "emoji": "📝",
-       "text": "일부 지분에<br>가등기",
-       "sub": "판결 변론종결 전"
+       "type": "char",
+       "face": "smug",
+       "label": "가등기 주인",
+       "say": "이 지분 내 순번!",
+       "bg": "#FFE3EC"
+      }
+     ],
+     "pop": [
+      {
+       "t": "복선",
+       "at": 0.5,
+       "pos": "tl"
       }
      ]
     },
@@ -118,9 +121,10 @@
      "say": "가등기는 나중에 소유권을 가져갈 순서를 미리 잡아 두는 등기야.",
      "sub": "가등기 = 소유권 가져갈|순서를 미리 잡아 두는 등기",
      "scene": {
-      "type": "chapter",
-      "kicker": "가등기란?",
-      "text": "소유권 받을<br>순서표"
+      "type": "emoji",
+      "emoji": "🎟️📜",
+      "label": "소유권 받을 순서표",
+      "bg": "#DCEBFF"
      }
     },
     {
@@ -132,40 +136,52 @@
      "scene": [
       {
        "type": "photo",
-       "q": [
-        "auction gavel",
-        "real estate auction",
-        "contract documents"
-       ],
+       "photo": "auto/S20261217-4",
        "label": "공유물분할 경매",
-       "tag": "🔨",
-       "photo": "auto/S20261217-4"
+       "emoji": "🔨"
       },
       {
-       "type": "stat",
-       "label": "낙찰자 지분",
-       "value": "100%",
-       "note": "2022.5.31 완납 · 6.2 등기"
+       "type": "char",
+       "face": "happy",
+       "label": "낙찰자",
+       "say": "전부 내 거!",
+       "bg": "#FFF1C9"
+      }
+     ],
+     "pop": [
+      {
+       "e": "🥳",
+       "at": 0.6,
+       "pos": "tr"
       }
      ]
     },
     {
-     "say": "근데 석 달 뒤, 가등기 주인이 그걸로 본등기를 해 버렸어.",
+     "say": "근데 석 달 뒤에, 그 가등기가 진짜 소유권 등기로 바뀌었어.",
      "sub": "근데 석 달 뒤|가등기 주인이 본등기",
      "hl": [
       "본등기"
      ],
      "scene": [
       {
-       "type": "chapter",
-       "kicker": "반전",
-       "text": "가등기가<br>본등기로"
+       "type": "big",
+       "emoji": "🤯",
+       "text": "반전",
+       "bg": "#FF8FAB"
       },
       {
-       "type": "stat",
-       "label": "본등기",
-       "value": "2022.9.13",
-       "size": 120
+       "type": "char",
+       "face": "smug",
+       "label": "가등기 주인",
+       "say": "본등기 할게요~",
+       "bg": "#FFE3EC"
+      }
+     ],
+     "pop": [
+      {
+       "t": "헐",
+       "at": 0.3,
+       "pos": "tl"
       }
      ]
     },
@@ -177,30 +193,49 @@
      ],
      "scene": {
       "type": "compare",
-      "title": "낙찰자 지분",
-      "rows": [
-       [
-        "등기 직후",
-        "85/85",
-        100
-       ],
-       [
-        "본등기 뒤",
-        "82/85",
-        96,
-        true
-       ]
+      "a": [
+       "등기 직후",
+       "85/85",
+       100
+      ],
+      "b": [
+       "본등기 뒤",
+       "82/85",
+       96
       ]
-     }
+     },
+     "pop": [
+      {
+       "e": "😭",
+       "at": 0.5,
+       "pos": "tr"
+      }
+     ]
     },
     {
      "say": "낙찰자는 공유물분할 판결로 가등기가 이미 사라졌다며 소송을 냈어.",
      "sub": "낙찰자의 반격|판결로 가등기는 소멸했다",
-     "scene": {
-      "type": "chapter",
-      "kicker": "낙찰자 주장",
-      "text": "가등기는<br>이미 끝났다"
-     }
+     "scene": [
+      {
+       "type": "char",
+       "face": "angry",
+       "label": "낙찰자",
+       "say": "가등기는 끝났잖아!",
+       "bg": "#FFD6D6"
+      },
+      {
+       "type": "court",
+       "text": "소송 시작",
+       "emoji": "📄"
+      }
+     ],
+     "pop": [
+      {
+       "e": "😤",
+       "at": 0.4,
+       "pos": "tr"
+      }
+     ]
     },
     {
      "say": "권리남용이라는 주장까지 했지. 법원은 누구 손을 들어줬을까?",
@@ -212,19 +247,13 @@
      "scene": [
       {
        "type": "photo",
-       "q": [
-        "korea court building",
-        "courthouse",
-        "court law"
-       ],
+       "photo": "auto/S20261217-2",
        "label": "1심 · 2심 · 대법원",
-       "tag": "⚖️",
-       "photo": "auto/S20261217-2"
+       "emoji": "⚖️"
       },
       {
-       "type": "chapter",
-       "kicker": "Q.",
-       "text": "누가<br>이겼을까?"
+       "type": "court",
+       "text": "법원의 판단은?"
       }
      ]
     },
@@ -234,33 +263,47 @@
      "hl": [
       "낙찰자 패소"
      ],
-     "scene": {
-      "type": "stat",
-      "label": "1심 · 2심 · 대법원",
-      "value": "패소",
-      "note": "2026.3.12 상고기각"
-     }
+     "scene": [
+      {
+       "type": "big",
+       "emoji": "❌",
+       "text": "낙찰자 패소",
+       "bg": "#FFD6D6"
+      },
+      {
+       "type": "title",
+       "text": "1심·2심·대법원 전부",
+       "color": "#FFC83D"
+      }
+     ],
+     "pop": [
+      {
+       "t": "3전 3패",
+       "at": 0.5,
+       "pos": "tl"
+      }
+     ]
     },
     {
-     "say": "앞선 담보권이나 가압류가 없는 가등기는, 경매로 안 지워지고 낙찰자가 떠안는대.",
+     "say": "맨 앞 순위에 있는 가등기는 경매로 안 지워지고, 낙찰자가 떠안는대.",
      "sub": "앞선 담보권·가압류 없는 가등기|경매로 안 지워지고 낙찰자가 인수",
      "hl": [
       "낙찰자가 인수"
      ],
      "scene": {
-      "type": "chapter",
-      "kicker": "대법원",
-      "text": "낙찰자가<br>떠안는다"
+      "type": "court",
+      "text": "앞선 가등기는<br>낙찰자가 떠안는다",
+      "emoji": "🏛️"
      }
     },
     {
      "say": "공유물분할을 위한 경매여도 마찬가지라고 봤어.",
      "sub": "공유물분할 경매도|마찬가지",
      "scene": {
-      "type": "icon",
-      "emoji": "🏛️",
-      "text": "공유물분할 경매도<br>예외 없음",
-      "sub": "민사집행법 제91조"
+      "type": "emoji",
+      "emoji": "🔨🧩",
+      "label": "공유물분할 경매도 예외 없음",
+      "bg": "#DCEBFF"
      }
     },
     {
@@ -271,15 +314,24 @@
      ],
      "scene": [
       {
-       "type": "icon",
-       "emoji": "📄",
-       "text": "매각물건명세서",
-       "sub": "인수되는 권리 칸"
+       "type": "emoji",
+       "emoji": "📄🔍",
+       "label": "매각물건명세서에 가등기",
+       "bg": "#FFF1C9"
       },
       {
-       "type": "chapter",
-       "kicker": "2심 판단",
-       "text": "알고 산<br>위험"
+       "type": "char",
+       "face": "normal",
+       "label": "2심",
+       "say": "알고 산 위험이에요",
+       "bg": "#E8F5E9"
+      }
+     ],
+     "pop": [
+      {
+       "e": "🫢",
+       "at": 0.6,
+       "pos": "tr"
       }
      ]
     },
@@ -289,32 +341,29 @@
      "hl": [
       "앞선 가등기"
      ],
-     "scene": {
-      "type": "list",
-      "title": "입찰 전 체크",
-      "items": [
-       [
-        "등기부 갑구",
-        "앞선 가등기"
-       ],
-       [
-        "가등기 종류",
-        "담보 vs 순위보전"
-       ],
-       [
-        "매각물건명세서",
-        "인수 권리"
-       ]
-      ]
-     }
+     "scene": [
+      {
+       "type": "big",
+       "emoji": "✅",
+       "text": "앞선 가등기 체크",
+       "bg": "#C3F0CA",
+       "size": 120
+      },
+      {
+       "type": "emoji",
+       "emoji": "📑👀",
+       "label": "등기부 갑구 · 명세서",
+       "bg": "#E8F5E9"
+      }
+     ]
     },
     {
      "say": "경매 판례, 매일 밤 아홉 시에 해부해 줄게. 팔로우해 둬.",
      "sub": "경매 판례|매일 밤 9시에 해부",
      "scene": {
       "type": "end",
-      "text": "경매 판례<br>매일 밤 9시 해부",
-      "sub": "팔로우"
+      "text": "경매 판례<br><span style='color:#FFC83D'>매일 밤 9시</span> 해부",
+      "sub": "팔로우하면 매일 1분 경매 판례"
      }
     }
    ]
