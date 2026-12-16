@@ -163,7 +163,7 @@ def cover_html(p):
     return (f'<div class="cv"><div class="bg"></div>{ph}'
             f'<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,15,26,.35) 0%,rgba(11,15,26,.15) 35%,rgba(11,15,26,.92) 70%,{BG} 100%)"></div>'
             f'<div style="position:absolute;left:70px;top:150px;display:flex;align-items:center;gap:20px;font-size:50px;font-weight:900">{brand.mono(66)}{brand.NAME}</div>'
-            f'<div id="box" style="position:absolute;left:70px;right:70px;top:820px;bottom:200px;display:flex;flex-direction:column;justify-content:flex-end;gap:34px">'
+            f'<div id="box" style="position:absolute;left:70px;right:70px;top:700px;bottom:170px;padding-bottom:24px;display:flex;flex-direction:column;justify-content:flex-end;gap:34px">'
             f'<div><span style="background:{ACC};color:{BG};font-size:50px;font-weight:900;border-radius:999px;padding:12px 36px">{c.get("kicker","1분 경매 판례")}</span></div>'
             f'<div id="t" style="font-size:{c.get("size",230)}px;font-weight:900;letter-spacing:-8px;white-space:nowrap">{cut(big)}</div>'
             f'<div id="q" style="font-size:86px;font-weight:900;line-height:1.22;letter-spacing:-3px">{c.get("line", p.get("title",""))}</div>'
@@ -279,7 +279,8 @@ def build(p, pg):
     open(f"{tmp}/x.txt", "w").write(";".join(filt))
     S.sh(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex_script", f"{tmp}/x.txt",
           "-map", f"[{last}]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", f"{tmp}/v.mp4"])
-    shot(header_html((p.get("cover") or {}).get("badge", brand.NAME)), f"{tmp}/head.png")
+    c0 = p.get("cover") or {}
+    shot(header_html(c0.get("badge") or c0.get("kicker") or "1분 판례"), f"{tmp}/head.png")
     inputs = ["-i", f"{tmp}/v.mp4", "-i", f"{tmp}/head.png"]
     filt = ["[0:v][1:v]overlay=0:0[h0]", f"[h0]drawbox=x=70:y=255:w=940:h=6:color=white@0.12:t=fill,drawbox=x=70:y=255:w='940*t/{total:.2f}':h=6:color=0xFFC83D@1:t=fill[h1]"]
     last, idx = "h1", 2
