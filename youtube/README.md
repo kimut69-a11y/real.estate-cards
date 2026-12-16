@@ -17,6 +17,8 @@
 - 사실: 우리가 낙찰받은 게 아님을 영상·설명에 밝힘. 필요한 현금·비용·차익은 '추정', 계산 공식·계수는 공개하지 않음. 낙찰가·응찰자·2순위는 법원 경매정보와 대조
 - 디자인: 프로필 = '해' 모노그램(design/logo.html #L3), 배너 = design/banner.html, 썸네일 = design/thumb_ep01.html ('해' 로고 톤으로 개편 완료 2026-12-16: 남색 배경 · 노란 사선 절개 숫자 · 왼쪽 위 사건번호 배지 · 오른쪽 위 '해' 아이콘+경매해부학 · 수익엔 '추정 · 세금 전')
 
+운영 일정·쇼츠·지표·자동화 분담은 youtube/OPERATIONS.md (v1, 2026-12-16).
+
 ## 만들기
 1. 대본 JSON: `youtube/epNN_<지역>_<사건번호>.json` (ep01 참고). 파일 경로는 `{ROOT}/...` 로 쓰면 slides.py가 저장소 경로로 바꿈
 2. `bash tools/setup_tts.sh` → `python3 tools/slides.py youtube/epNN_....json` → `reels/S<id>.mp4` (약 10분, 백그라운드로 돌리면 답변이 끝날 때 꺼지므로 끝날 때까지 기다리며 확인)
