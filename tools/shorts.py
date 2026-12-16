@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""부동산 썰방 '1분 썰' 쇼츠 제작기 (9:16, 1080x1920, AI 나레이션).
+"""경매해부학 '1분 썰' 쇼츠 제작기 (9:16, 1080x1920, AI 나레이션).
 
 사용법: python3 tools/shorts.py posts/weekNN.json [id ...]
 - posts JSON에서 type == "short" 인 게시물을 reels/S{id}.mp4 로 만든다.
 - 먼저 tools/setup_tts.sh 로 음성 합성 도구를 설치해야 한다 (~/tts).
 
 스타일: 빠르고 친근한 반말 나레이션 + 3~5초마다 바뀌는 장면(낙서 캐릭터·이모지·큰 글자)
-+ 하단 큰 자막(핵심어 노란색) + 오른쪽 위 카운트다운 + 왼쪽 위 '부동산 썰방' 로고.
++ 하단 큰 자막(핵심어 노란색) + 오른쪽 위 카운트다운 + 왼쪽 위 '경매해부학' 로고.
 
 게시물 형식 (type=short):
 {
@@ -59,7 +59,9 @@ BIN = f"{TTS}/sherpa-onnx-v1.13.8-linux-x64-shared"
 ST = f"{TTS}/sherpa-onnx-supertonic-3-tts-int8-2026-05-11"
 ASR = f"{TTS}/sherpa-onnx-zipformer-korean-2024-06-24"
 W, H, FPS = 1080, 1920, 30
-BLUE, LIME, INK, YEL = "#2E4BFF", "#E3FF5C", "#111111", "#FFE14D"
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import brand
+BLUE, LIME, INK, YEL = brand.NAVY, brand.YELLOW, brand.INK, brand.YELLOW
 GAP = 0.07  # 문장 사이 쉼(초)
 TEMPO = 1.16  # 1.15배속 합성 후 재생 속도(음높이 유지) — 발음 정확도와 속도의 최적 조합
 
@@ -196,7 +198,7 @@ def scene_html(sc, seed=0):
 
 def overlay_html():
     return f'''<div class="cv" style="background:transparent">
-<div style="position:absolute;left:60px;top:150px;background:{LIME};color:{INK};font-weight:900;font-size:46px;padding:14px 32px;border-radius:999px;border:5px solid {INK}">부동산 썰방</div>
+<div style="position:absolute;left:60px;top:150px;background:{LIME};color:{INK};font-weight:900;font-size:46px;padding:14px 32px 14px 18px;border-radius:999px;border:5px solid {INK};display:flex;align-items:center;gap:20px">{brand.mono(60)}{brand.NAME}</div>
 </div>'''
 
 
@@ -282,7 +284,7 @@ def cover_html(p):
         emo_px = 300
     return f'''{bg}
 <div style="position:absolute;left:0;right:0;top:250px;display:flex;justify-content:center;gap:24px">
- <div style="background:{LIME};color:{INK};font-weight:900;font-size:52px;padding:14px 36px;border-radius:999px;border:6px solid {INK}">부동산 썰방</div>
+ <div style="background:{LIME};color:{INK};font-weight:900;font-size:52px;padding:14px 36px 14px 20px;border-radius:999px;border:6px solid {INK};display:flex;align-items:center;gap:22px">{brand.mono(68)}{brand.NAME}</div>
  <div style="background:#fff;color:{INK};font-weight:900;font-size:52px;padding:14px 36px;border-radius:999px;border:6px solid {INK}">{esc(c.get("badge", "1분 판례"))}</div></div>
 <div id="box" style="position:absolute;left:60px;right:60px;top:400px;height:1240px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:56px;text-align:center">
  <div>{emoji_html(emo, emo_px)}</div>

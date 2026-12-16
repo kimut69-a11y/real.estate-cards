@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""부동산 썰방 카드 렌더러.
+"""경매해부학(인스타 @auction.anatomy) 카드 렌더러.
 사용법: python3 tools/cards.py posts/weekNN.json [게시물번호 ...]
 posts JSON의 각 게시물을 cards/PNN-1.jpg ~ PNN-6.jpg (1080x1350 JPEG)로 렌더링한다.
 필드 설명은 PLAYBOOK.md 참고."""
 import json, sys, os, re, html
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BLUE, LIME, INK = "#2E4BFF", "#E3FF5C", "#111111"
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import brand
+BLUE, LIME, INK = brand.NAVY, brand.YELLOW, brand.INK  # 이름은 예전 그대로, 색은 경매해부학 톤
 import re as _re
 def vis_len(line):
     t = _re.sub(r"<[^>]+>", "", line)
@@ -22,9 +24,7 @@ def fit(text, base, width):
     return int(min(base, width / (m * 0.97)))
 
 def page(title, bg, color, body, num, foot_right, pill_dark=False, total=6):
-    pill = (f'<span style="background: {INK}; color: {LIME}; font-weight: 900; font-size: 30px; padding: 12px 26px; border-radius: 999px">부동산 썰방</span>'
-            if pill_dark else
-            f'<span style="background: {LIME}; color: {INK}; font-weight: 900; font-size: 30px; padding: 12px 26px; border-radius: 999px">부동산 썰방</span>')
+    pill = brand.pill(30, dark=pill_dark)
     handle_op = "" if pill_dark else "; opacity: 0.85"
     footer = foot_right if foot_right is not None else ""
     return f'''<!doctype html>
@@ -65,7 +65,7 @@ return {{}};
 def foot(right, dark=False):
     op = "" if dark else "; opacity: 0.85"
     return f'''<div style="display: flex; justify-content: space-between; align-items: center; font-size: 32px; font-weight: 700">
-<span style="{op.strip('; ')}">@real.estate_kr</span>
+<span style="{op.strip('; ')}">{brand.HANDLE}</span>
 <span>{right}</span>
 </div>'''
 
@@ -103,7 +103,7 @@ def cards(n, p):
 </div>
 <div style="font-size: 40px; font-weight: 700">댓글로 정답 남기고 넘기기!</div>
 </div>''', 4, f'''<div style="display: flex; justify-content: space-between; align-items: center; font-size: 32px; font-weight: 700">
-<span>@real.estate_kr</span>
+<span>{brand.HANDLE}</span>
 <span>정답 공개 →</span>
 </div>''', pill_dark=True)
     pts = "\n".join(f'<div style="background: #FFFFFF; color: {INK}; border-radius: 28px; padding: 30px 36px; font-size: 40px; font-weight: 700; line-height: 1.45">{x}</div>' for x in p["v_points"])
@@ -122,12 +122,12 @@ def cards(n, p):
 <div style="font-size: 40px; font-weight: 700; color: #C8C8C8">오늘의 한 줄</div>
 <div style="font-family: 'Black Han Sans', sans-serif; font-size: {fit(p["l_big"],92,888)}px; line-height: 1.2">{p["l_big"]}</div>{line}
 <div style="display: flex; align-items: center; gap: 24px; background: {BLUE}; border-radius: 32px; padding: 34px 40px">
-<svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#E3FF5C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"></path></svg>
+<svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="{LIME}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"></path></svg>
 <span style="font-size: 42px; font-weight: 700; line-height: 1.4">저장해두면 언젠가 써먹는 판례</span>
 </div>
 </div>''', 6, f'''<div style="display: flex; flex-direction: column; gap: 16px">
 <div style="font-size: 26px; color: #C8C8C8; line-height: 1.5">실제 판결 기반 각색 · 법률 자문 아님 · 개별 사안은 전문가 상담<br>출처: {p["src"]}</div>
-<span style="font-size: 32px; font-weight: 700; opacity: 0.85">@real.estate_kr</span>
+<span style="font-size: 32px; font-weight: 700; opacity: 0.85">{brand.HANDLE}</span>
 </div>''')
     return out
 
@@ -151,7 +151,7 @@ def info_cards(n, p):
 <div style="font-family: 'Black Han Sans', sans-serif; font-size: {fit(it["t"],100,888)}px; line-height: 1.15">{it["t"]}</div>
 <div style="background: {box_bg}; color: {box_fg}; font-size: 44px; font-weight: 700; line-height: 1.55; padding: 44px 48px; border-radius: 36px">{it["b"]}</div>{tip}
 </div>""", i + 2, f"""<div style="display: flex; justify-content: space-between; align-items: center; font-size: 32px; font-weight: 700">
-<span>@real.estate_kr</span><span>→</span></div>""", pill_dark=dark)
+<span>{brand.HANDLE}</span><span>→</span></div>""", pill_dark=dark)
     rows = "\n".join(f"""<div style="display: flex; align-items: flex-start; gap: 26px; background: #FFFFFF; color: {INK}; border-radius: 30px; padding: 32px 38px">
 <span style="flex: none; width: 56px; height: 56px; border-radius: 50%; background: {LIME}; font-family: 'Black Han Sans', sans-serif; font-size: 36px; line-height: 56px; text-align: center">✓</span>
 <span style="font-size: 42px; font-weight: 900; line-height: 1.4">{x}</span></div>""" for x in p["sum_points"])
@@ -163,7 +163,7 @@ def info_cards(n, p):
 </div>{note}
 </div>""", 6, f"""<div style="display: flex; flex-direction: column; gap: 16px">
 <div style="font-size: 26px; color: #C8C8C8; line-height: 1.5">{p.get("asof", "")} · 일반 정보이며 개별 상황은 전문가 확인<br>출처: {p["src"]}</div>
-<span style="font-size: 32px; font-weight: 700; opacity: 0.85">@real.estate_kr</span>
+<span style="font-size: 32px; font-weight: 700; opacity: 0.85">{brand.HANDLE}</span>
 </div>""")
     return out
 
@@ -176,11 +176,11 @@ def auction_cards(n, p):
         return "\n".join(f"""<div style="display: flex; justify-content: space-between; align-items: center; gap: 24px; background: {bg}; color: {fg}; border-radius: 26px; padding: 26px 34px">
 <span style="font-size: 36px; font-weight: 700; opacity: 0.75; flex: none">{k}</span>
 <span style="font-size: 40px; font-weight: 900; text-align: right">{v}</span></div>""" for k, v in items)
-    arrow = """<div style="display: flex; justify-content: space-between; font-size: 32px; font-weight: 700"><span>@real.estate_kr</span><span>→</span></div>"""
+    arrow = f"""<div style="display: flex; justify-content: space-between; font-size: 32px; font-weight: 700"><span>{brand.HANDLE}</span><span>→</span></div>"""
     pages = []  # (title, bg, color, body, foot, pill_dark)
     cover_bg, credit = BLUE, ""
     if p.get("bg_image"):  # 법원경매정보 현황조사서 전경 사진 (사람·차량번호·호수 안 보이는 것)
-        cover_bg = (f"linear-gradient(180deg, rgba(17,17,17,0.12) 0%, rgba(17,17,17,0.38) 38%, rgba(46,75,255,0.88) 72%, rgba(46,75,255,0.97) 100%), "
+        cover_bg = (f"linear-gradient(180deg, rgba(11,15,26,0.12) 0%, rgba(11,15,26,0.38) 38%, rgba(26,43,94,0.88) 72%, rgba(26,43,94,0.97) 100%), "
                     f"url('file://{ROOT}/{p['bg_image']}') center/cover no-repeat")
         credit = f'<div style="font-size: 24px; opacity: 0.75">사진: {p.get("bg_credit", "법원경매정보 현황조사서")}</div>'
     pages.append(("표지", cover_bg, "#FFFFFF", f"""<div style="display: flex; flex-direction: column; gap: 34px; margin-top: auto">
@@ -192,7 +192,7 @@ def auction_cards(n, p):
 </div>""", foot("넘겨서 분석 보기 →"), False))
     loc = p.get("location")
     if loc:  # 입지 포인트: 배경 지도(OpenStreetMap) + 핀 + 강점 3개
-        bg = (f"linear-gradient(180deg, rgba(255,255,255,0.10) 0%, rgba(255,255,255,0) 30%, rgba(17,17,17,0) 50%, rgba(17,17,17,0.88) 62%, rgba(17,17,17,1) 82%), "
+        bg = (f"linear-gradient(180deg, rgba(255,255,255,0.10) 0%, rgba(255,255,255,0) 30%, rgba(11,15,26,0) 50%, rgba(11,15,26,0.88) 62%, rgba(11,15,26,1) 82%), "
               f"url('file://{ROOT}/{loc['map_image']}') 0px {-loc.get('shift', 0)}px / 1080px 1350px no-repeat, {INK}")
         pins = ""
         for pin in loc.get("pins", []):
@@ -220,14 +220,14 @@ def auction_cards(n, p):
 {rows(p["rights"], light=False)}
 <div style="background: {LIME}; color: {INK}; border-radius: 26px; padding: 28px 34px; font-size: 42px; font-weight: 900; line-height: 1.4">{risk}</div>
 </div>""", f"""<div style="display: flex; flex-direction: column; gap: 12px"><div style="font-size: 26px; color: #C8C8C8">매각물건명세서·현황조사서 기준 ({p.get("doc_date","")}) · 원문 확인 필수</div>
-<span style="font-size: 32px; font-weight: 700; opacity: 0.85">@real.estate_kr</span></div>""", False))
+<span style="font-size: 32px; font-weight: 700; opacity: 0.85">{brand.HANDLE}</span></div>""", False))
     pages.append(("시세", LIME, INK, f"""<div style="display: flex; flex-direction: column; gap: 22px">
 <div style="font-family: 'Black Han Sans', sans-serif; font-size: 84px; line-height: 1.1">시세 비교</div>
 {rows(p["market"])}
 <div style="font-size: 36px; font-weight: 700; line-height: 1.45">{p.get("market_note","")}</div>
 </div>""", arrow, True))
     pages.append(("입찰가", BLUE, "#FFFFFF", f"""<div style="display: flex; flex-direction: column; gap: 30px">
-<div style="font-size: 42px; font-weight: 700">썰방 예상 입찰가</div>
+<div style="font-size: 42px; font-weight: 700">경매해부학 예상 입찰가</div>
 <div style="font-family: 'Black Han Sans', sans-serif; font-size: {fit(p["bid"],120,888)}px; line-height: 1.1; color: {LIME}">{p["bid"]}</div>
 <div style="font-size: 40px; font-weight: 700; line-height: 1.5">{p["bid_basis"]}</div>
 {rows(p.get("bid_rows", []))}
@@ -238,13 +238,13 @@ def auction_cards(n, p):
 <div style="display: flex; flex-direction: column; gap: 18px">{checks}</div>
 <div style="border: 4px solid #FF5A5A; border-radius: 26px; padding: 26px 32px; font-size: 34px; font-weight: 700; line-height: 1.5; color: #FFD0D0">⚠ 투자 판단과 책임은 본인에게 있습니다. 공개 자료를 바탕으로 한 개인 분석이며 법률·투자 자문이 아닙니다. 입찰 전 등기부등본·매각물건명세서 원문과 현장을 반드시 직접 확인하세요.</div>
 </div>""", f"""<div style="display: flex; flex-direction: column; gap: 12px"><div style="font-size: 26px; color: #C8C8C8">출처: {p["src"]}</div>
-<span style="font-size: 32px; font-weight: 700; opacity: 0.85">@real.estate_kr</span></div>""", False))
+<span style="font-size: 32px; font-weight: 700; opacity: 0.85">{brand.HANDLE}</span></div>""", False))
     pages.append(("팔로우", BLUE, "#FFFFFF", f"""<div style="display: flex; flex-direction: column; gap: 44px; align-items: flex-start">
 <div style="display: flex; gap: 18px">{emoji_html("🏠", 150)}{emoji_html("🔔", 150)}</div>
 <div style="font-family: 'Black Han Sans', sans-serif; font-size: 96px; line-height: 1.15">계속해서<br><span style="color: {LIME}">매력적인 경매 매물</span>을<br>받아보고 싶으면</div>
 <div style="background: {LIME}; color: {INK}; font-family: 'Black Han Sans', sans-serif; font-size: 80px; padding: 14px 44px; border-radius: 999px; border: 6px solid {INK}">팔로우! 부탁드려요</div>
 <div style="display: flex; align-items: center; gap: 20px; font-size: 42px; font-weight: 700; line-height: 1.5">{emoji_html("💬", 72)}<span>궁금하신 사항 있으면<br>DM 혹은 댓글 부탁드립니다</span></div>
-</div>""", """<div style="display: flex; justify-content: space-between; align-items: center; font-size: 36px; font-weight: 900"><span>@real.estate_kr</span><span style="opacity: 0.85">부동산 썰방</span></div>""", False))
+</div>""", f"""<div style="display: flex; justify-content: space-between; align-items: center; font-size: 36px; font-weight: 900"><span>{brand.HANDLE}</span><span style="opacity: 0.85">{brand.NAME}</span></div>""", False))
     total = len(pages)
     return {i: page(f"경매 {n} {i} {t}", bg, col, body, i, ft, pill_dark=pd, total=total)
             for i, (t, bg, col, body, ft, pd) in enumerate(pages, 1)}

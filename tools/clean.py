@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""부동산 썰방 '클린' 스타일 숏폼 제작기 (9:16, 1080x1920, AI 나레이션) — 2026-12-16 시안.
+"""경매해부학 '클린' 스타일 숏폼 제작기 (9:16, 1080x1920, AI 나레이션) — 2026-12-16 시안.
 
 shorts.py(빠른 1분 썰, 낙서·스티커·효과음)와 다른, 차분한 해설 영상 스타일:
 - 느린 호흡: 합성 1.0배속·재생 1.0배, 문장 사이 0.35초 쉼 (60~90초)
@@ -11,7 +11,7 @@ shorts.py(빠른 1분 썰, 낙서·스티커·효과음)와 다른, 차분한 �
 대본 형식은 shorts.py와 같고, 장면 종류는 아래(shorts.py 장면도 자동으로 비슷한 클린 장면으로 바뀜):
   photo   {"photo": "auto/S..-3", "label": "거제 코아루파크드림", "tag": "📍"}
   stat    {"label": "실제 낙찰가", "value": "1억 4,600만", "note": "감정가의 66%", "accent": "#C6F432"}
-  compare {"rows": [["썰방 예상 상한", "1억 3,333만", 91], ["실제 낙찰가", "1억 4,600만", 100, true]]}  (4번째 true = 강조)
+  compare {"rows": [["경매해부학 예상 상한", "1억 3,333만", 91], ["실제 낙찰가", "1억 4,600만", 100, true]]}  (4번째 true = 강조)
   chapter {"kicker": "Q.", "text": "이 가격이면<br>얼마 남을까?"}
   icon    {"emoji": "🏫", "text": "지세포중 약 240m", "sub": "단지 기준 직선거리"}
   list    {"title": "비용 (추정)", "items": [["취득세", "약 160만"], ...], "total": ["합계", "약 1,000만"]}
@@ -23,7 +23,9 @@ import shorts as S  # noqa: E402
 from emoji import emoji_html  # noqa: E402
 
 ROOT, W, H, FPS = S.ROOT, S.W, S.H, S.FPS
-BG, CARD, MUTED, TXT, ACC = "#0E1116", "#171B22", "#8A94A6", "#F5F7FA", "#C6F432"
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import brand
+BG, CARD, MUTED, TXT, ACC = brand.INK, "#151B2B", "#8E9AB8", "#F5F7FA", brand.YELLOW
 XF = 0.35     # 디졸브 길이
 GAP = 0.25    # 문장 사이 쉼
 
@@ -108,7 +110,7 @@ def scene_html(sc, seed=0):
 
 def header_html(badge):
     return (f'<div class="cv" style="background:transparent"><div style="position:absolute;left:70px;right:70px;top:150px;display:flex;justify-content:space-between;align-items:center">'
-            f'<div style="display:flex;align-items:center;gap:18px;font-size:44px;font-weight:900"><span style="width:22px;height:22px;border-radius:50%;background:{ACC}"></span>부동산 썰방</div>'
+            f'<div style="display:flex;align-items:center;gap:18px;font-size:44px;font-weight:900">{brand.mono(56)}{brand.NAME}</div>'
             f'<div class="mut" style="font-size:40px;font-weight:700;border:2px solid rgba(255,255,255,.18);border-radius:999px;padding:10px 28px">{badge}</div></div></div>')
 
 
@@ -193,7 +195,7 @@ def build(p, pg):
     open(f"{tmp}/x.txt", "w").write(";".join(filt))
     S.sh(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex_script", f"{tmp}/x.txt",
           "-map", f"[{last}]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", f"{tmp}/v.mp4"])
-    shot(header_html((p.get("cover") or {}).get("badge", "부동산 썰방")), f"{tmp}/head.png")
+    shot(header_html((p.get("cover") or {}).get("badge", brand.NAME)), f"{tmp}/head.png")
     inputs = ["-i", f"{tmp}/v.mp4", "-i", f"{tmp}/head.png"]
     filt = ["[0:v][1:v]overlay=0:0[h0]", f"[h0]drawbox=x=70:y=255:w=940:h=6:color=white@0.12:t=fill,drawbox=x=70:y=255:w='940*t/{total:.2f}':h=6:color=0xC6F432@1:t=fill[h1]"]
     last, idx = "h1", 2

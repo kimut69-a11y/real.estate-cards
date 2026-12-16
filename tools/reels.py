@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""부동산 썰방 분쟁 릴스 렌더러 (9:16, 1080x1920 MP4).
+"""경매해부학 분쟁 릴스 렌더러 (9:16, 1080x1920 MP4).
 사용법: python3 tools/reels.py posts/weekNN.json [게시물번호 ...]
 posts JSON의 type이 "reel"(또는 type 없음)인 게시물을 reels/RNN.mp4 로 만든다.
 카드뉴스와 같은 필드(hook, s_title, t_big, opts, v_head ...)를 사용한다.
@@ -11,7 +11,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 from cards import fit  # noqa: E402
 
-BLUE, LIME, INK, WHITE = "#2E4BFF", "#E3FF5C", "#111111", "#FFFFFF"
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import brand
+BLUE, LIME, INK, WHITE = brand.NAVY, brand.YELLOW, brand.INK, "#FFFFFF"
 W, H = 1080, 1920
 FPS = 30
 
@@ -35,8 +37,8 @@ def frame(bg, color, body, step, total, pill_dark=False):
     prog = int(100 * step / total)
     bar_fg = INK if pill_dark else LIME
     return f'''<div class="f" style="background:{bg};color:{color}">
-<div class="top"><span class="pill" style="background:{pill_bg};color:{pill_fg}">부동산 썰방</span>
-<span style="font-size:32px;font-weight:700">@real.estate_kr</span></div>
+<div class="top">{brand.pill(40, dark=pill_dark)}
+<span style="font-size:32px;font-weight:700">{brand.HANDLE}</span></div>
 {body}
 <div class="bar" style="background:{'rgba(0,0,0,.15)' if pill_dark else 'rgba(255,255,255,.25)'}"><i style="width:{prog}%;background:{bar_fg}"></i></div>
 </div>'''
