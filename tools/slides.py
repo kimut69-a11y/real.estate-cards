@@ -210,7 +210,7 @@ def build(p, pg):
 
 def main():
     args = sys.argv[1:]
-    data = json.load(open(args[0])); only = {int(x) for x in args[1:]}
+    data = json.loads(open(args[0]).read().replace("{ROOT}", ROOT)); only = {int(x) for x in args[1:]}
     from playwright.sync_api import sync_playwright
     problems = []
     with sync_playwright() as pw:

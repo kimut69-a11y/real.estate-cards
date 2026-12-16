@@ -1,0 +1,50 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:'PRT';src:url('../../fonts/PretendardVariable.ttf');font-weight:100 900}
+@font-face{font-family:'OSW';src:url('../../fonts/Oswald-700.woff2')}
+*{margin:0;box-sizing:border-box}body{background:#000;display:flex;flex-wrap:wrap;gap:20px;width:1700px}
+.c{width:800px;height:800px;position:relative;overflow:hidden;font-family:PRT;display:flex;align-items:center;justify-content:center}
+.cut{position:relative;font-weight:900;letter-spacing:-12px;line-height:.92;text-align:center}
+.cut .a,.cut .b{position:absolute;inset:0}
+</style></head><body>
+
+<!-- 1. 잘린 글자 (메스로 그은 듯 사선 절개) -->
+<div class="c" id="L1" style="background:#0B0F1A">
+ <div class="cut" style="color:#F5F7FA;font-size:230px;margin-top:-50px">
+  <div style="visibility:hidden">경매<br>해부</div>
+  <div class="a" style="clip-path:polygon(0 0,100% 0,100% 38%,0 62%)">경매<br>해부</div>
+  <div class="b" style="clip-path:polygon(0 62%,100% 38%,100% 100%,0 100%);transform:translate(14px,10px);color:#FFC83D">경매<br>해부</div>
+ </div>
+ <div style="position:absolute;left:-40px;right:-40px;top:400px;height:4px;background:#FFC83D;transform:rotate(-16deg);opacity:.9"></div>
+ <div style="position:absolute;bottom:150px;font-weight:700;font-size:30px;letter-spacing:12px;color:#8E9AB8">AUCTION ANATOMY</div>
+</div>
+
+<!-- 2. 블루프린트(도면) 워드마크 -->
+<div class="c" id="L2" style="background:#0E2A5C;background-image:linear-gradient(rgba(255,255,255,.08) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.08) 2px,transparent 2px),linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:100px 100px,100px 100px,20px 20px,20px 20px">
+ <div style="position:absolute;left:120px;right:120px;top:240px;height:2px;background:rgba(255,255,255,.6)"></div>
+ <div style="position:absolute;left:120px;right:120px;bottom:240px;height:2px;background:rgba(255,255,255,.6)"></div>
+ <div style="position:absolute;left:120px;top:226px;width:2px;height:30px;background:#fff"></div><div style="position:absolute;right:120px;top:226px;width:2px;height:30px;background:#fff"></div>
+ <div style="position:absolute;top:186px;font-family:OSW;font-size:30px;color:#9CC3FF;letter-spacing:4px">A-01 · SECTION</div>
+ <div style="font-weight:900;font-size:150px;color:#fff;letter-spacing:-6px;line-height:1.05;text-align:center">경매<br><span style="color:#FFD34D">해부학</span></div>
+ <div style="position:absolute;bottom:186px;font-family:OSW;font-size:30px;color:#9CC3FF;letter-spacing:4px">SCALE 1 : 1 · 실제 낙찰</div>
+</div>
+
+<!-- 3. 미니멀 모노그램 '해' + 절개선 -->
+<div class="c" id="L3" style="background:#FFC83D">
+ <div style="width:560px;height:560px;border-radius:120px;background:#0B0F1A;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden">
+  <div class="cut" style="color:#fff;font-size:400px;letter-spacing:0">
+   <div style="visibility:hidden">해</div>
+   <div class="a" style="clip-path:polygon(0 0,100% 0,100% 30%,0 70%)">해</div>
+   <div class="b" style="clip-path:polygon(0 70%,100% 30%,100% 100%,0 100%);transform:translate(12px,8px);color:#FFC83D">해</div>
+  </div>
+ </div>
+</div>
+
+<!-- 4. 깔끔한 2줄 워드마크 + 계측 눈금 -->
+<div class="c" id="L4" style="background:#F4F1EA">
+ <div style="text-align:center">
+  <div style="font-weight:300;font-size:70px;color:#5A6275;letter-spacing:22px;margin-bottom:18px;padding-left:22px">경매</div>
+  <div style="font-weight:900;font-size:200px;color:#0B0F1A;letter-spacing:-8px;line-height:1">해부학</div>
+  <div style="margin:34px auto 0;width:520px;height:26px;border-bottom:4px solid #E0483B;background:repeating-linear-gradient(90deg,#E0483B 0 3px,transparent 3px 52px);-webkit-mask:linear-gradient(#000 0 0)"></div>
+ </div>
+</div>
+</body></html>
