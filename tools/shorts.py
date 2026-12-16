@@ -256,8 +256,8 @@ def cover_html(p):
     qd = (f'<div id="q" class="h" style="background:{YEL};color:{INK};border:8px solid {INK};border-radius:28px;padding:18px 40px;'
           f'font-size:110px;box-shadow:14px 14px 0 {INK};transform:rotate(-2deg);white-space:nowrap">{q}</div>') if q else ""
     photo = cover_photo(p)
+    c = p.get("cover") or {}
     if photo:
-        c = p.get("cover") or {}
         dim = c.get("dim", 0.45)
         # 선명한 사진은 원래 비율로 가운데 띠(가로 꽉, 세로 최대 960px)에만 두고 위·아래 끝은 부드럽게 사라지게,
         # 화면 위·아래는 같은 사진을 크게 흐리게 깔아 채움 → 늘어난 느낌 없이 꽉 찬 화면
@@ -283,7 +283,7 @@ def cover_html(p):
     return f'''{bg}
 <div style="position:absolute;left:0;right:0;top:250px;display:flex;justify-content:center;gap:24px">
  <div style="background:{LIME};color:{INK};font-weight:900;font-size:52px;padding:14px 36px;border-radius:999px;border:6px solid {INK}">부동산 썰방</div>
- <div style="background:#fff;color:{INK};font-weight:900;font-size:52px;padding:14px 36px;border-radius:999px;border:6px solid {INK}">1분 판례</div></div>
+ <div style="background:#fff;color:{INK};font-weight:900;font-size:52px;padding:14px 36px;border-radius:999px;border:6px solid {INK}">{esc(c.get("badge", "1분 판례"))}</div></div>
 <div id="box" style="position:absolute;left:60px;right:60px;top:400px;height:1240px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:56px;text-align:center">
  <div>{emoji_html(emo, emo_px)}</div>
  <div id="t" class="h" style="font-size:190px;color:#fff;-webkit-text-stroke:16px {INK};paint-order:stroke fill;line-height:1.12">{text}</div>
