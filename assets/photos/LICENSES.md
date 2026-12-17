@@ -485,3 +485,9 @@
 | cand/S20261217-2.jpg | [Pexels on Pixabay](https://pixabay.com/photos/highland-cattle-horns-pasture-1850904/) | Pixabay License |
 | cand/S20261217-3.jpg | [Pexels on Pixabay](https://pixabay.com/photos/countryside-tree-field-grass-1846774/) | Pixabay License |
 | cand/S20261217-4.jpg | [12019 on Pixabay](https://pixabay.com/photos/horse-animal-landscape-nature-1977122/) | Pixabay License |
+| cand/S20261217-1.jpg | [qimono on Pixabay](https://pixabay.com/photos/club-auction-law-symbol-judge-2492013/) | Pixabay License |
+| cand/S20261217-2.jpg | [Pexels on Pixabay](https://pixabay.com/photos/house-garage-driveway-architecture-1867187/) | Pixabay License |
+| cand/S20261217-3.jpg | [image4you on Pixabay](https://pixabay.com/photos/house-structure-real-estate-concept-1353389/) | Pixabay License |
+| cand/S20261217-4.jpg | [jessebridgewater on Pixabay](https://pixabay.com/photos/kitchen-dining-interior-home-room-2400367/) | Pixabay License |
+| cand/S20261217-5.jpg | [PublicDomainPictures on Pixabay](https://pixabay.com/photos/architecture-buildings-city-22039/) | Pixabay License |
+| cand/S20261217-6.jpg | [PIRO4D on Pixabay](https://pixabay.com/photos/hallway-corridor-entrance-2228277/) | Pixabay License |
