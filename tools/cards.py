@@ -249,6 +249,68 @@ def auction_cards(n, p):
     return {i: page(f"경매 {n} {i} {t}", bg, col, body, i, ft, pill_dark=pd, total=total)
             for i, (t, bg, col, body, ft, pd) in enumerate(pages, 1)}
 
+def result_cards(n, p):
+    """경매 결과 해부(2026-12-17~, 매일 12:30): 표지 → 입지(지도) → 물건 개요 → 권리분석 → 경매 진행·결과 → 최종 분석(낙찰가 vs 3개월 실거래 vs 호가) → 해부 포인트·경고 → 팔로우.
+    p: case_no, hook, sub, bg_image?, location?, overview, rights, rights_verdict, doc_date, history[[회차·날짜, 최저가, 결과]],
+       result{winning_bid, rate, bidders, second, note}, final[[이름, 값 글자, 금액(만원 숫자), 강조?]], final_note, final_verdict, takeaways[], src"""
+    from emoji import emoji_html
+    base = auction_cards(n, dict(p, bid="-", bid_basis="", bid_rows=[], market=[], checklist=[], src=p.get("src", ""), hook=p["hook"]))
+    # auction_cards 의 표지·입지·개요·권리 장을 그대로 쓰고(배지 문구만 바꿈) 뒤쪽을 결과용으로 새로 만든다
+    keep = 4 if p.get("location") else 3
+    pages = [base[i] for i in range(1, keep + 1)]
+    pages[0] = pages[0].replace(">추천 경매 매물</span>", ">경매 결과 해부</span>")
+    def rows(items, light=True):
+        bg, fg = ("#FFFFFF", INK) if light else ("rgba(255,255,255,0.12)", "#FFFFFF")
+        return "\n".join(f"""<div style="display: flex; justify-content: space-between; align-items: center; gap: 24px; background: {bg}; color: {fg}; border-radius: 26px; padding: 24px 34px">
+<span style="font-size: 34px; font-weight: 700; opacity: 0.75; flex: none">{k}</span>
+<span style="font-size: 38px; font-weight: 900; text-align: right">{v}</span></div>""" for k, v in items)
+    r = p["result"]
+    hist = "\n".join(f"""<div style="display: flex; justify-content: space-between; align-items: center; gap: 18px; font-size: 34px; font-weight: 700; padding: 14px 0; border-bottom: 2px solid rgba(255,255,255,0.18)">
+<span style="opacity: 0.8; flex: none">{a}</span><span style="font-weight: 900">{b}</span><span style="flex: none; background: {'#FF5A5A' if '유찰' in c else LIME}; color: {'#FFFFFF' if '유찰' in c else INK}; font-size: 28px; font-weight: 900; padding: 6px 18px; border-radius: 999px">{c}</span></div>""" for a, b, c in p["history"])
+    res_rows = [["낙찰가율", r["rate"]], ["응찰자", r["bidders"]]] + ([["2순위", r["second"]]] if r.get("second") else [])
+    tail = []
+    tail.append(("결과", BLUE, "#FFFFFF", f"""<div style="display: flex; flex-direction: column; gap: 26px">
+<div style="font-family: 'Black Han Sans', sans-serif; font-size: 84px; line-height: 1.1">경매 진행·결과</div>
+<div style="display: flex; flex-direction: column">{hist}</div>
+<div style="background: {LIME}; color: {INK}; border-radius: 30px; padding: 26px 34px; display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 34px; font-weight: 900">실제 낙찰가</span>
+<span style="font-family: 'Black Han Sans', sans-serif; font-size: {fit(r['winning_bid'],104,820)}px; line-height: 1.1">{r['winning_bid']}</span></div>
+{rows(res_rows, light=False)}
+<div style="font-size: 30px; font-weight: 700; opacity: 0.85; line-height: 1.45">{r.get('note','')}</div>
+</div>""", foot("→"), False))
+    mx = max(v for _, _, v, *_ in p["final"]) or 1
+    bars = "\n".join(f"""<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; justify-content: space-between; font-size: 34px; font-weight: {900 if (h[0] if h else False) else 700}"><span>{lab}</span><span>{txt}</span></div>
+<div style="height: 44px; border-radius: 14px; background: rgba(255,255,255,0.10)"><div style="height: 100%; width: {max(8, round(v / mx * 100))}%; border-radius: 14px; background: {LIME if (h[0] if h else False) else 'rgba(255,255,255,0.55)'}"></div></div></div>""" for lab, txt, v, *h in p["final"])
+    tail.append(("최종", INK, "#FFFFFF", f"""<div style="display: flex; flex-direction: column; gap: 26px">
+<div style="display: flex; align-items: center; gap: 18px"><span style="background: {LIME}; color: {INK}; font-size: 32px; font-weight: 900; padding: 8px 22px; border-radius: 999px">최종 분석</span><span style="font-size: 30px; font-weight: 700; opacity: 0.75">{p.get('final_note','')}</span></div>
+<div style="font-family: 'Black Han Sans', sans-serif; font-size: 76px; line-height: 1.12">낙찰가 vs 지금 시장</div>
+{bars}
+<div style="background: {LIME}; color: {INK}; border-radius: 26px; padding: 26px 32px; font-size: 38px; font-weight: 900; line-height: 1.42">{p['final_verdict']}</div>
+</div>""", f"""<div style="display: flex; flex-direction: column; gap: 12px"><div style="font-size: 26px; color: #C8C8C8">실거래 국토부 · 호가 공개 매물 기준 · 세금·비용 전</div>
+<span style="font-size: 32px; font-weight: 700; opacity: 0.85">{brand.HANDLE}</span></div>""", False))
+    tk = "\n".join(f"""<div style="display: flex; gap: 22px; align-items: flex-start; font-size: 40px; font-weight: 700; line-height: 1.4"><span style="color: {LIME}">{i}</span><span>{t}</span></div>""" for i, t in enumerate(p["takeaways"], 1))
+    tail.append(("포인트", INK, "#FFFFFF", f"""<div style="display: flex; flex-direction: column; gap: 30px">
+<div style="font-family: 'Black Han Sans', sans-serif; font-size: 84px; line-height: 1.1">해부 포인트</div>
+<div style="display: flex; flex-direction: column; gap: 20px">{tk}</div>
+<div style="border: 4px solid #FF5A5A; border-radius: 26px; padding: 24px 30px; font-size: 32px; font-weight: 700; line-height: 1.5; color: #FFD0D0">⚠ 경매해부학이 낙찰받은 물건이 아닙니다. 법원 공개 결과와 공개 시세로 만든 분석이며 법률·투자 자문이 아닙니다. 투자 판단과 책임은 본인에게 있습니다.</div>
+</div>""", f"""<div style="display: flex; flex-direction: column; gap: 12px"><div style="font-size: 26px; color: #C8C8C8">출처: {p["src"]}</div>
+<span style="font-size: 32px; font-weight: 700; opacity: 0.85">{brand.HANDLE}</span></div>""", False))
+    tail.append(("팔로우", BLUE, "#FFFFFF", f"""<div style="display: flex; flex-direction: column; gap: 44px; align-items: flex-start">
+<div style="display: flex; gap: 18px">{emoji_html("🔨", 150)}{emoji_html("🔍", 150)}</div>
+<div style="font-family: 'Black Han Sans', sans-serif; font-size: 96px; line-height: 1.15">매일 하나씩<br><span style="color: {LIME}">실제 낙찰 결과</span>를<br>해부합니다</div>
+<div style="background: {LIME}; color: {INK}; font-family: 'Black Han Sans', sans-serif; font-size: 80px; padding: 14px 44px; border-radius: 999px; border: 6px solid {INK}">팔로우! 부탁드려요</div>
+<div style="display: flex; align-items: center; gap: 20px; font-size: 42px; font-weight: 700; line-height: 1.5">{emoji_html("💬", 72)}<span>해부해 보고 싶은 사건번호를<br>DM·댓글로 보내 주세요</span></div>
+</div>""", f"""<div style="display: flex; justify-content: space-between; align-items: center; font-size: 36px; font-weight: 900"><span>{brand.HANDLE}</span><span style="opacity: 0.85">{brand.NAME}</span></div>""", False))
+    total = len(pages) + len(tail)
+    # 앞 장들의 쪽 번호(n/total)를 새 총 장수로 다시 맞춘다
+    import re as _re
+    pages = [_re.sub(r"(\d+) / \d+<", lambda m: f"{m.group(1)} / {total}<", pg, count=1) for pg in pages]
+    out = {i: pg for i, pg in enumerate(pages, 1)}
+    for j, (t, bg, col, body, ft, pd) in enumerate(tail, len(pages) + 1):
+        out[j] = page(f"결과 {n} {j} {t}", bg, col, body, j, ft, pill_dark=pd, total=total)
+    return out
+
 FONT_CSS = """<style>
 @font-face{font-family:'Black Han Sans';src:url('file://%(r)s/fonts/BlackHanSans-Regular.ttf')}
 @font-face{font-family:'Noto Sans KR';src:url('file://%(r)s/fonts/NotoSansKR[wght].ttf');font-weight:100 900}
@@ -271,7 +333,7 @@ def main():
         for post in data["posts"]:
             n = int(post["id"])
             if only and n not in only: continue
-            maker = {"info": info_cards, "auction": auction_cards}.get(post.get("type"), cards)
+            maker = {"info": info_cards, "auction": auction_cards, "auction_result": result_cards}.get(post.get("type"), cards)
             if post.get("type") in ("reel", "short") and not post.get("also_cards"): continue
             for k, s in maker(n, post).items():
                 tmp = os.path.join("/tmp", f"X{n}-{k}.html")
