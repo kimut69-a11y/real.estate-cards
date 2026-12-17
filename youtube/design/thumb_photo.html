@@ -1,0 +1,22 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:'PRT';src:url('../../fonts/PretendardVariable.ttf');font-weight:100 900}
+@font-face{font-family:'BHS';src:url('../../fonts/BlackHanSans-Regular.ttf')}
+*{margin:0;box-sizing:border-box}
+body{width:1280px;height:720px;overflow:hidden;position:relative;font-family:'PRT';background:#0B0F1A;color:#F5F7FA}
+.cut{position:relative;line-height:1;white-space:nowrap}.cut .a,.cut .b{position:absolute;inset:0}
+.brand{position:absolute;right:44px;top:34px;display:flex;align-items:center;gap:14px;font-size:34px;font-weight:900;letter-spacing:-1px;z-index:5}
+.mono{width:58px;height:58px;border-radius:14px;background:#FFC83D;display:flex;align-items:center;justify-content:center}
+.mono>div{width:48px;height:48px;border-radius:11px;background:#0B0F1A;display:flex;align-items:center;justify-content:center;overflow:hidden}
+/* D. 현장 사진형 — 사진을 꽉 채우고 아래 큰 문장 하나. 입지·지역이 이야기인 편에 */
+.bg{position:absolute;inset:0;background:url('{{PHOTO}}') center/cover;filter:saturate(.85) contrast(1.05)}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,15,26,.55) 0%,rgba(11,15,26,0) 28%,rgba(11,15,26,.15) 45%,rgba(11,15,26,.92) 78%,#0B0F1A 100%)}
+.num{position:absolute;left:44px;top:34px;display:flex;align-items:baseline;gap:10px;background:#FFC83D;color:#0B0F1A;padding:6px 22px 10px;border-radius:16px;transform:rotate(-3deg);z-index:5}
+.num b{font-family:'BHS';font-size:76px;line-height:1}.num span{font-size:30px;font-weight:900}
+.t{position:absolute;left:44px;right:44px;bottom:54px;font-family:'BHS';font-size:{{T_SIZE}}px;line-height:1.12;letter-spacing:-2px;text-shadow:0 6px 24px rgba(0,0,0,.6)}
+.t .y{color:#FFC83D}
+.loc{position:absolute;left:46px;bottom:{{LOC_BOTTOM}}px;font-size:30px;font-weight:800;color:#C9D1E6}
+</style></head><body><div class="bg"></div><div class="shade"></div>
+<div class="num"><b>{{NUM}}</b><span>{{NUM_UNIT}}</span></div><div class="brand"><div class="mono"><div><div class="cut" style="color:#fff;font-size:36px;font-weight:900"><div style="visibility:hidden">해</div><div class="a" style="clip-path:polygon(0 0,100% 0,100% 30%,0 70%)">해</div><div class="b" style="clip-path:polygon(0 70%,100% 30%,100% 100%,0 100%);transform:translate(2px,1.5px);color:#FFC83D">해</div></div></div></div>경매해부학</div>
+<div class="loc">{{LOC}}</div>
+<div class="t">{{T1}}<br><span class="y">{{T2}}</span></div>
+</body></html>
