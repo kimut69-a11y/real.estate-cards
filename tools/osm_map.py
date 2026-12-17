@@ -15,7 +15,7 @@ from PIL import Image, ImageEnhance, ImageFilter
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 W, H = 1080, 1350
 SCALE = 1.5                      # 타일을 1.5배로 키워 글자가 보이게 (1080px ≈ 720 타일px)
-PIN_BOX = (170, 500, 910, 770)   # 핀 끝이 들어가야 하는 영역 (제목 상자 아래 ~ 하단 어두운 패널 위)
+PIN_BOX = (170, 515, 910, 770)   # 핀 끝이 들어가야 하는 영역 (제목 상자 아래 ~ 하단 어두운 패널 위)
 UA = "real.estate-cards-map/1.0 (+https://github.com/kimut69-a11y/real.estate-cards)"
 
 

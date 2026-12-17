@@ -42,7 +42,7 @@ def page(title, bg, color, body, num, foot_right, pill_dark=False, total=6):
 body{{margin:0}}
 </style>
 </helmet>
-<div style="position: relative; width: 1080px; height: 1350px; background: {bg}; box-sizing: border-box; padding: 88px 96px; display: flex; flex-direction: column; justify-content: space-between; font-family: 'Noto Sans KR', sans-serif; word-break: keep-all; color: {color}">
+<div style="position: relative; width: 1080px; height: 1350px; background: {bg}; box-sizing: border-box; padding: 88px 96px; display: flex; flex-direction: column; justify-content: space-between; gap: 44px; font-family: 'Noto Sans KR', sans-serif; word-break: keep-all; color: {color}">
 <div style="display: flex; justify-content: space-between; align-items: center">
 {pill}
 <span style="font-size: 30px; font-weight: 700; text-shadow: 0 0 6px rgba(0,0,0,0.6), 0 2px 12px rgba(0,0,0,0.4)">{num} / {total}</span>
@@ -204,9 +204,9 @@ def auction_cards(n, p):
         pts = "\n".join(f"""<div style="display: flex; gap: 22px; align-items: center">{emoji_html(e, 70)}
 <div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 40px; font-weight: 900">{t}</span><span style="font-size: 30px; font-weight: 700; color: #D6D6D6">{d}</span></div></div>""" for e, t, d in loc["points"])
         pages.append(("입지", bg, "#FFFFFF", f"""{pins}
-<div style="position: absolute; left: 96px; top: 168px; display: flex; flex-direction: column; align-items: flex-start; gap: 14px">
-<span style="background: {INK}; color: #FFFFFF; font-size: 32px; font-weight: 900; padding: 8px 22px; border-radius: 12px">입지 포인트</span>
-<div style="font-family: 'Black Han Sans', sans-serif; font-size: {fit(loc['headline'],84,860)}px; line-height: 1.15; color: {INK}; background: {LIME}; padding: 10px 26px; border-radius: 18px; border: 5px solid {INK}">{loc['headline']}</div></div>
+<div style="position: absolute; left: 96px; top: 196px; display: flex; flex-direction: column; align-items: flex-start; gap: 10px">
+<span style="color: {INK}; font-size: 30px; font-weight: 900; letter-spacing: 1px; text-shadow: 0 0 3px #FFFFFF, 0 0 8px #FFFFFF, 0 0 14px rgba(255,255,255,0.9)">입지 포인트</span>
+<div style="font-family: 'Black Han Sans', sans-serif; font-size: {fit(loc['headline'],78,860)}px; line-height: 1.15; color: {INK}; background: {LIME}; padding: 10px 26px; border-radius: 18px; border: 5px solid {INK}">{loc['headline']}</div></div>
 <div style="display: flex; flex-direction: column; gap: 26px; margin-top: auto">
 {pts}
 </div>""", f"""<div style="display: flex; justify-content: space-between; align-items: center; font-size: 24px; color: #BDBDBD"><span>{loc.get('note','거리는 단지 기준 직선거리')} · 지도 © OpenStreetMap</span><span style="font-size: 32px; font-weight: 700; color: #FFFFFF">→</span></div>""", False))
@@ -261,32 +261,33 @@ def result_cards(n, p):
     pages[0] = pages[0].replace(">추천 경매 매물</span>", ">경매 결과 해부</span>")
     def rows(items, light=True):
         bg, fg = ("#FFFFFF", INK) if light else ("rgba(255,255,255,0.12)", "#FFFFFF")
-        return "\n".join(f"""<div style="display: flex; justify-content: space-between; align-items: center; gap: 24px; background: {bg}; color: {fg}; border-radius: 26px; padding: 24px 34px">
+        return "\n".join(f"""<div style="display: flex; justify-content: space-between; align-items: center; gap: 24px; background: {bg}; color: {fg}; border-radius: 22px; padding: 16px 34px">
 <span style="font-size: 34px; font-weight: 700; opacity: 0.75; flex: none">{k}</span>
 <span style="font-size: 38px; font-weight: 900; text-align: right">{v}</span></div>""" for k, v in items)
     r = p["result"]
-    hist = "\n".join(f"""<div style="display: flex; justify-content: space-between; align-items: center; gap: 18px; font-size: 34px; font-weight: 700; padding: 14px 0; border-bottom: 2px solid rgba(255,255,255,0.18)">
+    hist = "\n".join(f"""<div style="display: flex; justify-content: space-between; align-items: center; gap: 18px; font-size: 34px; font-weight: 700; padding: 10px 0; border-bottom: 2px solid rgba(255,255,255,0.18)">
 <span style="opacity: 0.8; flex: none">{a}</span><span style="font-weight: 900">{b}</span><span style="flex: none; background: {'#FF5A5A' if '유찰' in c else LIME}; color: {'#FFFFFF' if '유찰' in c else INK}; font-size: 28px; font-weight: 900; padding: 6px 18px; border-radius: 999px">{c}</span></div>""" for a, b, c in p["history"])
     res_rows = [["낙찰가율", r["rate"]], ["응찰자", r["bidders"]]] + ([["2순위", r["second"]]] if r.get("second") else [])
     tail = []
-    tail.append(("결과", BLUE, "#FFFFFF", f"""<div style="display: flex; flex-direction: column; gap: 26px">
-<div style="font-family: 'Black Han Sans', sans-serif; font-size: 84px; line-height: 1.1">경매 진행·결과</div>
+    tail.append(("결과", BLUE, "#FFFFFF", f"""<div style="display: flex; flex-direction: column; gap: 20px">
+<div style="font-family: 'Black Han Sans', sans-serif; font-size: 80px; line-height: 1.1">경매 진행·결과</div>
 <div style="display: flex; flex-direction: column">{hist}</div>
-<div style="background: {LIME}; color: {INK}; border-radius: 30px; padding: 26px 34px; display: flex; flex-direction: column; gap: 6px">
-<span style="font-size: 34px; font-weight: 900">실제 낙찰가</span>
-<span style="font-family: 'Black Han Sans', sans-serif; font-size: {fit(r['winning_bid'],104,820)}px; line-height: 1.1">{r['winning_bid']}</span></div>
-{rows(res_rows, light=False)}
+<div style="background: {LIME}; color: {INK}; border-radius: 30px; padding: 20px 34px; display: flex; justify-content: space-between; align-items: center; gap: 20px">
+<span style="font-size: 34px; font-weight: 900; flex: none">실제 낙찰가</span>
+<span style="font-family: 'Black Han Sans', sans-serif; font-size: {fit(r['winning_bid'],88,560)}px; line-height: 1.1">{r['winning_bid']}</span></div>
+<div style="display: flex; flex-direction: column; gap: 14px">{rows(res_rows, light=False)}</div>
 <div style="font-size: 30px; font-weight: 700; opacity: 0.85; line-height: 1.45">{r.get('note','')}</div>
 </div>""", foot("→"), False))
     mx = max(v for _, _, v, *_ in p["final"]) or 1
-    bars = "\n".join(f"""<div style="display: flex; flex-direction: column; gap: 10px">
-<div style="display: flex; justify-content: space-between; font-size: 34px; font-weight: {900 if (h[0] if h else False) else 700}"><span>{lab}</span><span>{txt}</span></div>
-<div style="height: 44px; border-radius: 14px; background: rgba(255,255,255,0.10)"><div style="height: 100%; width: {max(8, round(v / mx * 100))}%; border-radius: 14px; background: {LIME if (h[0] if h else False) else 'rgba(255,255,255,0.55)'}"></div></div></div>""" for lab, txt, v, *h in p["final"])
-    tail.append(("최종", INK, "#FFFFFF", f"""<div style="display: flex; flex-direction: column; gap: 26px">
-<div style="display: flex; align-items: center; gap: 18px"><span style="background: {LIME}; color: {INK}; font-size: 32px; font-weight: 900; padding: 8px 22px; border-radius: 999px">최종 분석</span><span style="font-size: 30px; font-weight: 700; opacity: 0.75">{p.get('final_note','')}</span></div>
-<div style="font-family: 'Black Han Sans', sans-serif; font-size: 76px; line-height: 1.12">낙찰가 vs 지금 시장</div>
+    bars = "\n".join(f"""<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; justify-content: space-between; font-size: 32px; font-weight: {900 if (h[0] if h else False) else 700}"><span>{lab}</span><span>{txt}</span></div>
+<div style="height: 32px; border-radius: 12px; background: rgba(255,255,255,0.10)"><div style="height: 100%; width: {max(8, round(v / mx * 100))}%; border-radius: 14px; background: {LIME if (h[0] if h else False) else 'rgba(255,255,255,0.55)'}"></div></div></div>""" for lab, txt, v, *h in p["final"])
+    tail.append(("최종", INK, "#FFFFFF", f"""<div style="display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 32px; font-weight: 900; color: {brand.YELLOW}; letter-spacing: 1px">최종 분석 <span style="color: #FFFFFF; opacity: 0.6; font-weight: 700; letter-spacing: 0">· {p.get('final_note','')}</span></div>
+<div style="font-family: 'Black Han Sans', sans-serif; font-size: 76px; line-height: 1.12">낙찰가 vs 지금 시장</div></div>
 {bars}
-<div style="background: {LIME}; color: {INK}; border-radius: 26px; padding: 26px 32px; font-size: 38px; font-weight: 900; line-height: 1.42">{p['final_verdict']}</div>
+<div style="background: {LIME}; color: {INK}; border-radius: 26px; padding: 24px 32px; font-size: 34px; font-weight: 900; line-height: 1.42">{p['final_verdict']}</div>
 </div>""", f"""<div style="display: flex; flex-direction: column; gap: 12px"><div style="font-size: 26px; color: #C8C8C8">실거래 국토부 · 호가 공개 매물 기준 · 세금·비용 전</div>
 <span style="font-size: 32px; font-weight: 700; opacity: 0.85">{brand.HANDLE}</span></div>""", False))
     tk = "\n".join(f"""<div style="display: flex; gap: 22px; align-items: flex-start; font-size: 40px; font-weight: 700; line-height: 1.4"><span style="color: {LIME}">{i}</span><span>{t}</span></div>""" for i, t in enumerate(p["takeaways"], 1))
@@ -342,10 +343,11 @@ def main():
                 pg.evaluate("document.fonts.ready")
                 pg.wait_for_timeout(200)
                 fonts_ok = pg.evaluate("document.fonts.check(\"40px 'Black Han Sans'\") && document.fonts.check(\"40px 'Noto Sans KR'\")")
-                ov = pg.evaluate("(()=>{const r=document.body.firstElementChild; return [r.scrollWidth, r.scrollHeight]})()")
+                ov = pg.evaluate("(()=>{const r=document.body.firstElementChild; const c=[...r.children].filter(e=>getComputedStyle(e).position!=='absolute').map(e=>e.getBoundingClientRect()); let g=999; for(let i=1;i<c.length;i++) g=Math.min(g, c[i].top-c[i-1].bottom); return [r.scrollWidth, r.scrollHeight, Math.round(g)]})()")
                 path = os.path.join(out_dir, f"{post.get('prefix', 'P')}{n:02d}-{k}.jpg")
                 pg.screenshot(path=path, type="jpeg", quality=90, clip={"x": 0, "y": 0, "width": 1080, "height": 1350})
                 if ov[0] > 1080 or ov[1] > 1350: problems.append(f"OVERFLOW P{n:02d}-{k} {ov}")
+                if ov[2] < 40: problems.append(f"TIGHT P{n:02d}-{k} 머리글·본문·바닥글 간격 {ov[2]}px")
                 if not fonts_ok: problems.append(f"FONT P{n:02d}-{k}")
                 print("rendered", path)
         br.close()
