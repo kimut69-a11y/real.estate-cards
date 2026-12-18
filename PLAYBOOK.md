@@ -65,6 +65,7 @@
 - 법률 용어(가압류·담보권·본등기 등)는 음성 인식이 잘 못 알아들어 PRONUNCIATION 경고가 잦다 → say 는 쉬운 말로 풀고(예: '맨 앞 순위 가등기'), 정확한 용어는 자막(sub)에 둔다
 - 끝 장면 문구는 주제에 맞게: 경매 판례면 "경매 판례 매일 밤 9시 해부", 그 밖은 "집 살 때 알아야 할 판례 매일 밤 9시"
 - 주제: 채널이 '경매해부학'이 됐으므로 **경매 판례(낙찰 후 문제·인수 권리·유치권·명도·관리비·대항력·배당 등)를 주 3편 이상**, 나머지는 매수자 리스크(매매·분양) 판례
+- ★ 정리 — 카드뉴스·유튜브도 같음(사용자 지시 2026-12-18): 경매 결과 카드는 12:30 게시 작업이 게시를 확인하면 `bash tools/cleanup_card.sh <ID> [media_id]` → commit → push. 스크립트는 `posts/auction/게시기록.json` 에 날짜·사건번호·제목만 남기고(맥 사건 선정 작업이 이 파일의 case_no 로 중복을 거름) 카드 JSON·이미지·표지 사진·지도·지도 작업 파일을 지운다. 유튜브는 편 목록(youtube/README.md)이 기록이고, 업로드용 `youtube/upload/ep<NN>/`·편별 대본 `youtube/ep<NN>_*.json`·썸네일 `youtube/design/thumb_ep<NN>.html`·표지 사진 `cards/bg/Y*.jpg` 는 맥 저장 작업이 받아 간 뒤 다음 제작 작업이 지운다(1편 대본·thumb_ep01.html·youtube/assets/ep01_map.jpg 는 견본·틀이라 남김).
 - ★ 정리(사용자 지시 2026-12-18 — 지저분한 것을 싫어함): 게시가 끝난 쇼츠의 제작 파일은 저장소에 남기지 않는다. 21:00 게시 작업이 게시 성공을 확인하면 `bash tools/cleanup_short.sh <ID>` → commit("쇼츠 <DATE> 게시 후 정리") → push. 그날 못 지웠으면 다음 날 제작 작업이 시작할 때 오늘 이전 날짜의 `posts/daily/*.json` 중 Instagram 게시가 확인된 것을 같은 스크립트로 정리한다(게시 확인이 안 된 것은 지우지 말고 보고). 스크립트는 `posts/shorts_log.md` 에 날짜·제목·판결 한 줄만 남기고 대본 JSON·영상·썸네일·사진(auto·cand·status)을 지운다. 렌더 중 만든 임시 파일(/tmp, 장면 타일 등)도 저장소에 넣지 않는다.
 - 이미 그날 대본(posts/daily/<DATE>.json 의 type=short, id=<ID>)과 reels/S<ID>.mp4 가 저장소에 있으면 새로 만들지 않는다(미리 만들어 둔 편)
 ### 사례 고르기
