@@ -325,12 +325,39 @@ def profit_calc(pf, year=None):
     net = sale - bid - sum(v for _, v in costs)
     return {"sale": sale, "bid": bid, "costs": costs, "net": net, "basis": pf.get("sale_basis", "3개월 실거래 평균")}
 
+def profit_input(p):
+    """profit 필드가 없으면 카드 JSON의 기존 값에서 뽑는다(맥 작업 형식을 바꾸지 않아도 되게).
+    낙찰가 = final 의 강조(true) 막대(만원), 매도가 = final 의 '3개월 실거래' 막대(만원),
+    면적 = overview '면적'의 '전용 ○㎡', 준공 = overview '단지'의 '○○○○년', 점유 = rights '임차인' 문구.
+    하나라도 못 찾으면 None(순이익 표시 없이 렌더)."""
+    if p.get("profit"):
+        return dict(p["profit"])
+    fin = p.get("final") or []
+    bid = next((r[2] for r in fin if len(r) > 3 and r[3]), None)
+    sale_row = next((r for r in fin if str(r[0]).startswith("3개월 실거래")), None)
+    ov = {k: v for k, v in (p.get("overview") or [])}
+    rt = {k: v for k, v in (p.get("rights") or [])}
+    area = re.search(r"([\d.]+)\s*㎡", ov.get("면적", "") or p.get("sub", ""))
+    built = re.search(r"((?:19|20)\d\d)년", ov.get("단지", "") + " " + ov.get("준공", "") + " " + ov.get("연식", ""))
+    if not (bid and sale_row and area):
+        return None
+    t = rt.get("임차인", "")
+    if "공실" in t: occ = "공실"
+    elif "소유자" in t or "채무자" in t: occ = "소유자"
+    elif "배당" in t and not any(x in t for x in ("미배당", "못", "없음", "안 함", "안함")): occ = "임차인_배당"
+    else: occ = "임차인_미배당"  # 애매하면 명도비를 크게 잡는다
+    m = re.search(r"(\d+)\s*건", str(sale_row[0]))
+    basis = "3개월 실거래 " + ((m.group(1) + "건" + ("" if m.group(1) == "1" else " 평균")) if m else "평균")
+    return {"winning_bid": int(bid) * 10000, "sale_price": int(sale_row[2]) * 10000, "sale_basis": basis,
+            "area": float(area.group(1)), "built": int(built.group(1)) if built else None, "occupancy": occ}
+
 def result_cards(n, p):
     """경매 결과 해부(2026-12-17~, 매일 12:30): 표지 → 입지(지도) → 물건 개요 → 권리분석 → 경매 진행·결과 → 최종 분석(낙찰가 vs 3개월 실거래 vs 호가) → 해부 포인트·경고 → 팔로우.
     p: case_no, hook, sub, bg_image?, location?, overview, rights, rights_verdict, doc_date, history[[회차·날짜, 최저가, 결과]],
        result{winning_bid, rate, bidders, second, note}, final[[이름, 값 글자, 금액(만원 숫자), 강조?]], final_note, final_verdict, takeaways[], src"""
     from emoji import emoji_html
-    pr = profit_calc(dict(p["profit"])) if p.get("profit") else None
+    pi = profit_input(p)
+    pr = profit_calc(pi) if pi else None
     cover_extra = ""
     if pr:
         gain = pr["net"] >= 0
