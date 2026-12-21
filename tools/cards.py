@@ -168,6 +168,28 @@ def info_cards(n, p):
     return out
 
 
+def cover_photo(path, W=1080, H=1350):
+    """표지 사진이 작으면(세로 < 1350) 꽉 채우려 3배 넘게 늘리지 않는다(2026-12-21 사용자 지적: 1장 사진이 너무 깨짐).
+    원래 비율 그대로 가로 1080에 맞춰 위쪽에 선명하게 두고, 아래는 같은 사진을 흐리게 채워 이어 붙인다.
+    합성 결과는 /tmp 에만 만든다(저장소에 파일을 남기지 않음)."""
+    from PIL import Image, ImageFilter, ImageEnhance
+    im = Image.open(path).convert("RGB"); w, h = im.size
+    if h >= H and w >= W:
+        return path
+    s = max(W / w, H / h)
+    back = im.resize((round(w * s), round(h * s)), Image.LANCZOS)
+    l, t = (back.width - W) // 2, (back.height - H) // 2
+    back = ImageEnhance.Brightness(back.crop((l, t, l + W, t + H)).filter(ImageFilter.GaussianBlur(28))).enhance(0.7)
+    fh = min(round(h * W / w), H)
+    fg = im.resize((W, round(h * W / w)), Image.LANCZOS).crop((0, 0, W, fh)).filter(ImageFilter.UnsharpMask(2, 60, 2))
+    fade = min(160, fh // 4)
+    mask = Image.linear_gradient("L").rotate(180).resize((W, fade))  # 255(위) → 0(아래)
+    full = Image.new("L", (W, fh), 255); full.paste(mask, (0, fh - fade))
+    back.paste(fg, (0, 0), full)
+    out = os.path.join("/tmp", "cover_" + os.path.basename(path))
+    back.save(out, quality=94)
+    return out
+
 def auction_cards(n, p):
     """추천 경매 매물: 표지 → 입지 포인트(지도) → 물건 개요 → 권리분석 → 시세 → 예상 입찰가 → 체크리스트·경고 → 팔로우 안내."""
     from emoji import emoji_html
@@ -181,7 +203,7 @@ def auction_cards(n, p):
     cover_bg, credit = BLUE, ""
     if p.get("bg_image"):  # 법원경매정보 현황조사서 전경 사진 (사람·차량번호·호수 안 보이는 것)
         cover_bg = (f"linear-gradient(180deg, rgba(11,15,26,0.12) 0%, rgba(11,15,26,0.38) 38%, rgba(26,43,94,0.88) 72%, rgba(26,43,94,0.97) 100%), "
-                    f"url('file://{ROOT}/{p['bg_image']}') center/cover no-repeat")
+                    f"url('file://{cover_photo(os.path.join(ROOT, p['bg_image']))}') center/cover no-repeat")
         credit = f'<div style="font-size: 24px; opacity: 0.75">사진: {p.get("bg_credit", "법원경매정보 현황조사서")}</div>'
     pages.append(("표지", cover_bg, "#FFFFFF", f"""<div style="display: flex; flex-direction: column; gap: 34px; margin-top: auto">
 <span style="align-self: flex-start; background: {LIME}; color: {INK}; font-size: 34px; font-weight: 900; padding: 12px 28px; border-radius: 999px">추천 경매 매물</span>
