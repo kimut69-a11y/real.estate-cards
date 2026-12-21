@@ -209,6 +209,7 @@ def auction_cards(n, p):
 <span style="align-self: flex-start; background: {LIME}; color: {INK}; font-size: 34px; font-weight: 900; padding: 12px 28px; border-radius: 999px">추천 경매 매물</span>
 <div style="font-size: 44px; font-weight: 900; opacity: 0.9">{p["case_no"]}</div>
 <div style="font-family: 'Black Han Sans', sans-serif; font-size: {fit(p["hook"],108,888)}px; line-height: 1.12; color: {LIME}">{p["hook"]}</div>
+{p.get("cover_extra", "")}
 <div style="font-size: 46px; font-weight: 700; line-height: 1.45">{p["sub"]}</div>
 {credit}
 </div>""", foot("넘겨서 분석 보기 →"), False))
@@ -271,12 +272,72 @@ def auction_cards(n, p):
     return {i: page(f"경매 {n} {i} {t}", bg, col, body, i, ft, pill_dark=pd, total=total)
             for i, (t, bg, col, body, ft, pd) in enumerate(pages, 1)}
 
+def won_txt(v):
+    """원 → '3억 9,418만' (만 원 단위 반올림)."""
+    m = round(abs(v) / 10000)
+    e, r = divmod(m, 10000)
+    s = (f"{e}억" if e else "") + (f" {r:,}만" if r else "")
+    return s.strip() or "0"
+
+def eok_txt(v):
+    """원 → '3.9억' (1억 미만은 '7,200만')."""
+    return f"{abs(v) / 1e8:.1f}억" if abs(v) >= 1e8 else f"{round(abs(v) / 10000):,}만"
+
+def profit_calc(pf, year=None):
+    """경매 결과 카드의 '팔면 남는 돈'(2026-12-21 사용자 요청). 숫자는 모두 여기서 계산한다(손계산 금지).
+    pf: winning_bid(원), sale_price(원, 같은 면적 3개월 실거래 평균), area(전용㎡), built(준공 연도),
+        occupancy('소유자'|'임차인_배당'|'임차인_미배당'|'공실'), [repair, eviction 원 — 직접 지정 시]
+    가정: 1주택·전액 현금 매입, 양도세·보유 중 이자 제외(세전)."""
+    import datetime
+    year = year or datetime.date.today().year
+    bid, sale, area = pf["winning_bid"], pf["sale_price"], float(pf["area"])
+    # 취득세(주택 유상취득·1주택): 6억 이하 1%, 6~9억 구간 비례, 9억 초과 3% + 지방교육세(취득세율의 1/10) + 농특세(85㎡ 초과 0.2%)
+    if bid <= 6e8: t = 1.0
+    elif bid <= 9e8: t = bid / 1e8 * 2 / 3 - 3
+    else: t = 3.0
+    acq_rate = t + t / 10 + (0.2 if area > 85 else 0)
+    acq = bid * acq_rate / 100
+    # 매도 중개보수 상한요율(2021.10~): 5천 미만 0.6%(한도 25만), 2억 미만 0.5%(한도 80만), 9억 미만 0.4%, 12억 미만 0.5%, 15억 미만 0.6%, 그 이상 0.7%
+    if sale < 5e7: br_rate, cap = 0.6, 250000
+    elif sale < 2e8: br_rate, cap = 0.5, 800000
+    elif sale < 9e8: br_rate, cap = 0.4, None
+    elif sale < 12e8: br_rate, cap = 0.5, None
+    elif sale < 15e8: br_rate, cap = 0.6, None
+    else: br_rate, cap = 0.7, None
+    broker = sale * br_rate / 100
+    if cap: broker = min(broker, cap)
+    # 인테리어(수리비): 연식 25년 이상 700만, 15~24년 500만, 15년 미만 300만 (auction-case-analysis 기본값), 84㎡ 넘으면 면적 비례
+    age = year - int(pf.get("built") or year)
+    base = 700e4 if age >= 25 else 500e4 if age >= 15 else 300e4
+    repair = pf.get("repair", round(base * max(1.0, area / 84.9), -4))
+    occ = pf.get("occupancy", "소유자")
+    ev_default = {"소유자": 300e4, "임차인_배당": 100e4, "임차인_미배당": 500e4, "공실": 0}
+    eviction = pf.get("eviction", ev_default.get(occ, 500e4))
+    occ_txt = {"소유자": "소유자 점유", "임차인_배당": "배당받는 임차인", "임차인_미배당": "배당 못 받는 임차인", "공실": "공실"}.get(occ, occ)
+    etc = 160e4  # 법무·등기 60만 + 기타 100만
+    costs = [
+        (f"취득세 등 ({acq_rate:.1f}%)", acq),
+        (f"매도 중개보수 ({br_rate:g}%)", broker),
+        ("인테리어", repair),
+        (f"명도비 ({occ_txt})", eviction),
+        ("법무·기타", etc),
+    ]
+    net = sale - bid - sum(v for _, v in costs)
+    return {"sale": sale, "bid": bid, "costs": costs, "net": net, "basis": pf.get("sale_basis", "3개월 실거래 평균")}
+
 def result_cards(n, p):
     """경매 결과 해부(2026-12-17~, 매일 12:30): 표지 → 입지(지도) → 물건 개요 → 권리분석 → 경매 진행·결과 → 최종 분석(낙찰가 vs 3개월 실거래 vs 호가) → 해부 포인트·경고 → 팔로우.
     p: case_no, hook, sub, bg_image?, location?, overview, rights, rights_verdict, doc_date, history[[회차·날짜, 최저가, 결과]],
        result{winning_bid, rate, bidders, second, note}, final[[이름, 값 글자, 금액(만원 숫자), 강조?]], final_note, final_verdict, takeaways[], src"""
     from emoji import emoji_html
-    base = auction_cards(n, dict(p, bid="-", bid_basis="", bid_rows=[], market=[], checklist=[], src=p.get("src", ""), hook=p["hook"]))
+    pr = profit_calc(dict(p["profit"])) if p.get("profit") else None
+    cover_extra = ""
+    if pr:
+        gain = pr["net"] >= 0
+        cover_extra = f"""<div style="align-self: flex-start; display: flex; align-items: center; gap: 22px; background: {'#FFFFFF' if gain else '#FF5A5A'}; color: {INK if gain else '#FFFFFF'}; border-radius: 24px; padding: 14px 30px">
+<span style="font-size: 34px; font-weight: 900; line-height: 1.25">{'팔면 남는 돈' if gain else '팔면 손해'}<br><span style="font-size: 24px; font-weight: 700; opacity: 0.7">3개월 실거래가 매도 · 비용 차감 · 세전</span></span>
+<span style="font-family: 'Black Han Sans', sans-serif; font-size: 76px; line-height: 1; color: {'#E5484D' if gain else '#FFFFFF'}">{'+' if gain else '−'}{eok_txt(pr['net'])}</span></div>"""
+    base = auction_cards(n, dict(p, bid="-", bid_basis="", bid_rows=[], market=[], checklist=[], src=p.get("src", ""), hook=p["hook"], cover_extra=cover_extra))
     # auction_cards 의 표지·입지·개요·권리 장을 그대로 쓰고(배지 문구만 바꿈) 뒤쪽을 결과용으로 새로 만든다
     keep = 4 if p.get("location") else 3
     pages = [base[i] for i in range(1, keep + 1)]
@@ -311,6 +372,22 @@ def result_cards(n, p):
 {bars}
 <div style="background: {LIME}; color: {INK}; border-radius: 26px; padding: 24px 32px; font-size: 34px; font-weight: 900; line-height: 1.42">{p['final_verdict']}</div>
 </div>""", f"""<div style="display: flex; flex-direction: column; gap: 12px"><div style="font-size: 26px; color: #C8C8C8">실거래 국토부 · 호가 공개 매물 기준 · 세금·비용 전</div>
+<span style="font-size: 32px; font-weight: 700; opacity: 0.85">{brand.HANDLE}</span></div>""", False))
+    if pr:
+        def prow(lab, v, sign, strong=False):
+            return f"""<div style="display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 13px 0; border-bottom: 2px solid rgba(255,255,255,0.14); font-size: {36 if strong else 33}px; font-weight: {900 if strong else 700}">
+<span style="opacity: {1 if strong else 0.85}">{lab}</span><span style="font-weight: 900; flex: none">{sign}{won_txt(v)}</span></div>"""
+        lines = prow(f"매도가 · {pr['basis']}", pr["sale"], "", True) + prow("낙찰가", pr["bid"], "− ") + "".join(prow(l, v, "− ") for l, v in pr["costs"])
+        gain = pr["net"] >= 0
+        tail.append(("순이익", INK, "#FFFFFF", f"""<div style="display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 32px; font-weight: 900; color: {brand.YELLOW}; letter-spacing: 1px">결론</div>
+<div style="font-family: 'Black Han Sans', sans-serif; font-size: 76px; line-height: 1.12">지금 팔면 얼마 남나</div></div>
+<div style="display: flex; flex-direction: column">{lines}</div>
+<div style="background: {LIME if gain else '#FF5A5A'}; color: {INK if gain else '#FFFFFF'}; border-radius: 30px; padding: 22px 34px; display: flex; justify-content: space-between; align-items: center; gap: 20px">
+<span style="font-size: 36px; font-weight: 900; flex: none">{'예상 순이익' if gain else '예상 손실'}<br><span style="font-size: 24px; font-weight: 700; opacity: 0.7">세전</span></span>
+<span style="font-family: 'Black Han Sans', sans-serif; font-size: {fit(won_txt(pr['net']), 84, 560)}px; line-height: 1.1">{'' if gain else '−'}{won_txt(pr['net'])}</span></div>
+</div>""", f"""<div style="display: flex; flex-direction: column; gap: 12px"><div style="font-size: 25px; color: #C8C8C8; line-height: 1.45">1주택·전액 현금 매입 가정 · 양도세·보유 중 이자 제외(세전) · 취득세·중개보수는 법정 요율, 인테리어·명도비는 경매해부학 기준 추정</div>
 <span style="font-size: 32px; font-weight: 700; opacity: 0.85">{brand.HANDLE}</span></div>""", False))
     tk = "\n".join(f"""<div style="display: flex; gap: 22px; align-items: flex-start; font-size: 40px; font-weight: 700; line-height: 1.4"><span style="color: {LIME}">{i}</span><span>{t}</span></div>""" for i, t in enumerate(p["takeaways"], 1))
     tail.append(("포인트", INK, "#FFFFFF", f"""<div style="display: flex; flex-direction: column; gap: 30px">
