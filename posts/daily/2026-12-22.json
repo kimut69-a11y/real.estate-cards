@@ -8,7 +8,7 @@
    "title": "낙찰받은 공장, 유치권에 막힐까?",
    "src": "대법원 2005다22688 건물명도등 (2005.8.19 선고, 상고기각 · 원심 서울고법 2004나58453(2005.3.30) · 판결문(국가법령정보센터·nepla 판례 원문))",
    "voice": {
-    "tempo": 1.12
+    "tempo": 1.15
    },
    "cover": {
     "emoji": "🏭",
@@ -34,7 +34,8 @@
       {
        "type": "title",
        "text": "1년 늦은 점유",
-       "color": "#FFC83D"
+       "color": "#FFC83D",
+       "size": 140
       },
       {
        "type": "photo",
@@ -94,14 +95,10 @@
        "bg": "#FFD6D6"
       },
       {
-       "type": "photo",
-       "q": [
-        "korean won",
-        "korean money"
-       ],
+       "type": "emoji",
+       "emoji": "💸🧾",
        "label": "못 받은 공사대금",
-       "emoji": "💸",
-       "photo": "auto/S20261222-15"
+       "bg": "#FFF1C9"
       }
      ],
      "pop": [
@@ -287,7 +284,7 @@
        ],
        "label": "소유권 취득",
        "emoji": "🔑",
-       "photo": "auto/S20261222-18"
+       "photo": "cand/S20261222-3"
       },
       {
        "type": "char",
@@ -310,14 +307,10 @@
      "sub": "공장 인도 · 컨테이너 철거|사용료 상당 손해배상 청구",
      "scene": [
       {
-       "type": "photo",
-       "q": [
-        "container yard",
-        "cargo containers"
-       ],
-       "label": "컨테이너 철거 청구",
-       "emoji": "📦",
-       "photo": "auto/S20261222-19"
+       "type": "emoji",
+       "emoji": "📦🏭",
+       "label": "인도 · 컨테이너 철거 청구",
+       "bg": "#DCEBFF"
       },
       {
        "type": "vs",
@@ -378,7 +371,7 @@
        "type": "title",
        "text": "2심·대법원 모두",
        "color": "#FFC83D",
-       "size": 150
+       "size": 120
       }
      ],
      "pop": [
@@ -406,14 +399,11 @@
      ],
      "scene": [
       {
-       "type": "photo",
-       "q": [
-        "judge gavel",
-        "law gavel"
-       ],
-       "label": "낙찰자에게 대항 불가",
-       "emoji": "📄",
-       "photo": "auto/S20261222-20"
+       "type": "char",
+       "face": "sad",
+       "label": "공사업자들",
+       "say": "유치권 안 통해?",
+       "bg": "#DCEBFF"
       },
       {
        "type": "emoji",
