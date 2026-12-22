@@ -1,0 +1,31 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:'PRT';src:url('../../fonts/PretendardVariable.ttf');font-weight:100 900}
+@font-face{font-family:'BHS';src:url('../../fonts/BlackHanSans-Regular.ttf')}
+*{margin:0;box-sizing:border-box}
+body{width:1280px;height:720px;overflow:hidden;position:relative;font-family:'PRT';background:#0B0F1A;color:#F5F7FA}
+.cut{position:relative;line-height:1;white-space:nowrap}.cut .a,.cut .b{position:absolute;inset:0}
+.brand{position:absolute;right:44px;top:34px;display:flex;align-items:center;gap:14px;font-size:34px;font-weight:900;letter-spacing:-1px;z-index:5}
+.mono{width:58px;height:58px;border-radius:14px;background:#FFC83D;display:flex;align-items:center;justify-content:center}
+.mono>div{width:48px;height:48px;border-radius:11px;background:#0B0F1A;display:flex;align-items:center;justify-content:center;overflow:hidden}
+/* C. 노랑 비교형 — 노란 바탕에 남색 글씨, 감정가 → 낙찰가 대비. 가격 반전이 큰 편에 */
+body{background:#FFC83D;color:#0B0F1A}
+.brand{color:#0B0F1A}.mono{background:#0B0F1A;box-shadow:0 0 0 3px #0B0F1A}
+.badge{position:absolute;left:44px;top:38px;font-size:30px;font-weight:800;border:3px solid #0B0F1A;padding:6px 20px 7px;border-radius:14px}
+.row{position:absolute;left:44px;right:44px;top:182px;display:flex;align-items:center;gap:30px}
+.tag{border-radius:28px;padding:22px 34px 28px;display:flex;flex-direction:column;gap:6px}
+.tag .k{font-size:34px;font-weight:900;letter-spacing:-1px}
+.old{background:rgba(11,15,26,.10);color:rgba(11,15,26,.55)}
+.old .v{position:relative;font-family:'BHS';font-size:120px;line-height:1}
+.old .v:after{content:'';position:absolute;left:-8px;right:-8px;top:50%;height:12px;background:#E0483B;transform:rotate(-8deg)}
+.arrow{font-family:'BHS';font-size:110px;line-height:1}
+.new{background:#0B0F1A;color:#F5F7FA}
+.new .v{font-family:'BHS';font-size:170px;line-height:1;color:#FFC83D}
+.strip{position:absolute;left:0;right:0;bottom:0;height:150px;background:#0B0F1A;color:#F5F7FA;display:flex;align-items:center;padding:0 44px;gap:22px;font-size:58px;font-weight:900;letter-spacing:-2px}
+.strip .chip{font-size:30px;font-weight:900;color:#0B0F1A;background:#FFC83D;padding:6px 18px;border-radius:12px;letter-spacing:0;flex:none}
+</style></head><body>
+<div class="badge">2026타경1068 · 대구</div><div class="brand"><div class="mono"><div><div class="cut" style="color:#fff;font-size:36px;font-weight:900"><div style="visibility:hidden">해</div><div class="a" style="clip-path:polygon(0 0,100% 0,100% 30%,0 70%)">해</div><div class="b" style="clip-path:polygon(0 70%,100% 30%,100% 100%,0 100%);transform:translate(2px,1.5px);color:#FFC83D">해</div></div></div></div>경매해부학</div>
+<div class="row"><div class="tag old"><span class="k">최저가</span><span class="v">1.3억</span></div>
+<div class="arrow">→</div>
+<div class="tag new"><span class="k">16명 중 1등</span><span class="v">1.95억</span></div></div>
+<div class="strip"><span class="chip">대구 아파트</span>2등보다 3,374만 원 더 썼다</div>
+</body></html>

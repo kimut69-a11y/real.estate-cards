@@ -1,0 +1,754 @@
+{
+  "posts": [
+    {
+      "id": 202612222,
+      "type": "short",
+      "style": "slides",
+      "size": [
+        1920,
+        1080
+      ],
+      "brand": "경매해부학",
+      "badge": "2026타경1068 · 대구",
+      "badge_emoji": "⚖️",
+      "tabs": [
+        "결과",
+        "물건",
+        "가격",
+        "권리",
+        "시세",
+        "동네",
+        "입찰",
+        "예측",
+        "수익",
+        "정리"
+      ],
+      "voice": {
+        "speed": 1.0,
+        "tempo": 1.1
+      },
+      "slides": [
+        {
+          "tab": 0,
+          "no": "01",
+          "title": "결과부터",
+          "tag": "2026타경1068",
+          "body": "<div style=\"display:flex;gap:26px;align-items:stretch\"><div class=\"photo r\" data-at=\"0\" data-d=\"0\" style=\"width:640px;height:441px;flex:none;position:relative;align-self:center;background-image:url('file://{ROOT}/cards/bg/Y20261222.jpg')\"><span class=\"lab\" style=\"background:rgba(0,0,0,.6);font-size:30px\">📍 대구 성광우방타운 · 59.9㎡</span></div><div style=\"flex:1;display:flex;flex-direction:column;gap:22px\"><div class=\"panel blue r\" data-at=\"0\" data-d=\"1.0\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">감정가</div><div class=\"b\" style=\"font-size:60px;font-weight:900;margin-top:6px;white-space:nowrap\">1억 8,600만</div></div><div class=\"panel yellow r\" data-at=\"1\" data-d=\"0.6\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">실제 낙찰가</div><div class=\"y\" style=\"font-size:60px;font-weight:900;margin-top:6px;white-space:nowrap\">1억 9,500만</div><div class=\"mut\" style=\"font-size:28px;font-weight:700;margin-top:8px\">감정가의 104.8%</div></div><div class=\"panel green r\" data-at=\"0\" data-d=\"2.2\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">응찰자</div><div class=\"g\" style=\"font-size:60px;font-weight:900;margin-top:6px;white-space:nowrap\">16명</div><div class=\"mut\" style=\"font-size:28px;font-weight:700;margin-top:8px\">2026년 12월 15일 매각</div></div></div></div>",
+          "lines": [
+            {
+              "say": "감정가 일억 팔천육백만 원짜리 대구 아파트에, 열여섯 명이 몰렸어요.",
+              "sub": "감정가 1억 8,600만 원짜리 대구 아파트에|16명이 몰렸어요",
+              "hl": [
+                "16명"
+              ]
+            },
+            {
+              "say": "한 번 유찰된 집인데, 일등은 감정가보다 구백만 원 높은 일억 구천오백만 원을 썼어요.",
+              "sub": "한 번 유찰된 집인데 1등은|감정가보다 900만 원 높은 1억 9,500만 원을 썼어요",
+              "hl": [
+                "1억 9,500만 원"
+              ]
+            },
+            {
+              "say": "이등보다 삼천삼백칠십사만 원 높은 값이에요. 이 가격을 해부해 볼게요.",
+              "sub": "2등보다 3,374만 원 높은 값이에요|이 가격을 해부해 볼게요",
+              "hl": [
+                "3,374만 원"
+              ]
+            }
+          ],
+          "note": {
+            "label": "참고",
+            "text": "법원 공개 매각 결과를 분석한 영상이에요 · <span class='y'>경매해부학이 낙찰받은 물건이 아니에요</span>",
+            "at": 2
+          }
+        },
+        {
+          "tab": 1,
+          "no": "02",
+          "title": "어떤 집인가",
+          "tag": "물건 개요",
+          "body": "<div style=\"display:flex;gap:26px;align-items:stretch\"><div class=\"panel r\" data-at=\"0\" data-d=\"0\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:30px;font-weight:700;margin-bottom:6px\">물건 정보</div><div class=\"row\" style=\"font-size:36px;font-weight:700;padding:14px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">소재지</span><span>대구 북구 칠성동2가</span></div><div class=\"row\" style=\"font-size:36px;font-weight:700;padding:14px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">단지</span><span>성광우방타운</span></div><div class=\"row\" style=\"font-size:36px;font-weight:700;padding:14px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">규모</span><span>1,010세대 · 1996년 준공</span></div><div class=\"row\" style=\"font-size:36px;font-weight:700;padding:14px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">면적</span><span>전용 59.9㎡</span></div><div class=\"row\" style=\"font-size:36px;font-weight:700;padding:14px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">층</span><span>6층 (20층 중)</span></div></div><div class=\"photo r\" data-at=\"1\" data-d=\"0.3\" style=\"width:640px;height:441px;flex:none;position:relative;align-self:center;background-image:url('file://{ROOT}/cards/bg/Y20261222.jpg')\"><span class=\"lab\" style=\"background:rgba(0,0,0,.6);font-size:30px\">단지 외관</span></div></div>",
+          "lines": [
+            {
+              "say": "먼저 어떤 집인지 볼게요.",
+              "sub": "먼저 어떤 집인지 볼게요"
+            },
+            {
+              "say": "대구 북구 칠성동이가에 있는, 천구백구십육년에 지은 천십 세대 단지예요.",
+              "sub": "대구 북구 칠성동2가에 있는|1996년에 지은 1,010세대 단지예요",
+              "hl": [
+                "1,010세대"
+              ]
+            },
+            {
+              "say": "전용면적 오십구 점 구 제곱미터, 이십 층 중 육 층이에요.",
+              "sub": "전용면적 59.9㎡|20층 중 6층이에요",
+              "hl": [
+                "6층"
+              ]
+            },
+            {
+              "say": "감정평가 때는 문이 닫혀 있어서, 집 안 상태는 확인되지 않았어요.",
+              "sub": "감정평가 때는 문이 닫혀 있어서|집 안 상태는 확인되지 않았어요",
+              "hl": [
+                "확인되지 않았어요"
+              ]
+            }
+          ],
+          "note": {
+            "label": "주의",
+            "text": "지은 지 30년 된 단지 · 내부 미확인이라 <span class='y'>수리비 여유</span>가 필요해요",
+            "at": 3,
+            "color": "red"
+          }
+        },
+        {
+          "tab": 1,
+          "no": "03",
+          "title": "입지",
+          "tag": "단지 기준 직선거리",
+          "body": "<div style=\"display:flex;gap:26px;align-items:stretch\"><div class=\"photo r\" data-at=\"0\" data-d=\"0\" style=\"width:474px;height:600px;flex:none;position:relative;align-self:center;background-image:url('file:///tmp/ep02/map_crop.jpg')\"><div style=\"position:absolute;left:46.0%;top:48.5%;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center\"><span style=\"background:#FFC83D;color:#111;font-weight:900;font-size:28px;padding:4px 14px;border-radius:10px;white-space:nowrap;box-shadow:0 4px 12px rgba(0,0,0,.35)\">🏠 단지</span><span style=\"width:0;height:0;border:11px solid transparent;border-top:15px solid #FFC83D\"></span></div><div style=\"position:absolute;left:26.2%;top:23.5%;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center\"><span style=\"background:#F5F7FA;color:#111;font-weight:900;font-size:24px;padding:4px 14px;border-radius:10px;white-space:nowrap;box-shadow:0 4px 12px rgba(0,0,0,.35)\">이마트</span><span style=\"width:0;height:0;border:11px solid transparent;border-top:15px solid #F5F7FA\"></span></div><div style=\"position:absolute;left:58.3%;top:12.5%;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center\"><span style=\"background:#F5F7FA;color:#111;font-weight:900;font-size:24px;padding:4px 14px;border-radius:10px;white-space:nowrap;box-shadow:0 4px 12px rgba(0,0,0,.35)\">칠성초</span><span style=\"width:0;height:0;border:11px solid transparent;border-top:15px solid #F5F7FA\"></span></div><div style=\"position:absolute;left:87.0%;top:95.3%;transform:translate(-80%,-100%);display:flex;flex-direction:column;align-items:center\"><span style=\"background:#F5F7FA;color:#111;font-weight:900;font-size:24px;padding:4px 14px;border-radius:10px;white-space:nowrap;box-shadow:0 4px 12px rgba(0,0,0,.35)\">대구역</span><span style=\"width:0;height:0;border:11px solid transparent;border-top:15px solid #F5F7FA\"></span></div><span class=\"lab\" style=\"background:rgba(0,0,0,.6);font-size:30px\">지도: © OpenStreetMap</span></div><div style=\"flex:1;display:flex;flex-direction:column;gap:22px\"><div class=\"panel yellow r\" data-at=\"1\" data-d=\"0\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">🛒 이마트 칠성점</div><div class=\"y\" style=\"font-size:56px;font-weight:900;margin-top:6px;white-space:nowrap\">약 410m</div></div><div class=\"panel yellow r\" data-at=\"1\" data-d=\"1.6\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">🏫 칠성초</div><div class=\"y\" style=\"font-size:56px;font-weight:900;margin-top:6px;white-space:nowrap\">약 510m</div></div></div><div style=\"flex:1;display:flex;flex-direction:column;gap:22px\"><div class=\"panel plain r\" data-at=\"1\" data-d=\"3.2\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">🏫 경명여중</div><div class=\"\" style=\"font-size:56px;font-weight:900;margin-top:6px;white-space:nowrap\">약 620m</div></div><div class=\"panel green r\" data-at=\"2\" data-d=\"0\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">🚉 대구역</div><div class=\"g\" style=\"font-size:56px;font-weight:900;margin-top:6px;white-space:nowrap\">약 780m</div></div></div></div>",
+          "lines": [
+            {
+              "say": "입지를 보면,",
+              "sub": "입지를 보면"
+            },
+            {
+              "say": "이마트가 약 사백십 미터, 칠성초등학교가 약 오백십 미터, 경명여중이 약 육백이십 미터 거리예요.",
+              "sub": "이마트 약 410m, 칠성초 약 510m|경명여중 약 620m 거리예요",
+              "hl": [
+                "약 410m",
+                "약 510m"
+              ]
+            },
+            {
+              "say": "그리고 대구역이 직선으로 약 칠백팔십 미터라, 도심 접근성이 이 단지의 강점이에요.",
+              "sub": "대구역이 직선으로 약 780m라|도심 접근성이 이 단지의 강점이에요",
+              "hl": [
+                "대구역"
+              ]
+            }
+          ],
+          "note": {
+            "label": "TIP",
+            "text": "거리는 지도 좌표로 잰 <span class='y'>직선거리</span>예요 · 실제 걷는 길은 더 길어요",
+            "at": 1
+          }
+        },
+        {
+          "tab": 2,
+          "no": "04",
+          "title": "가격이 내려온 과정",
+          "tag": "유찰 1회",
+          "tag_color": "red",
+          "body": "<div class=\"r\" data-at=\"0\" data-d=\"0\"><div class=\"row\" style=\"font-size:34px;font-weight:800;margin-bottom:10px\"><span>1회 · 11월 17일 <span class='chip' style='font-size:24px;border-color:#FF4D5E;color:#FF4D5E;margin-left:10px'>유찰</span></span><span class=\"\">최저가 1억 8,600만 (100%)</span></div><div class=\"bar\" style=\"height:40px\"><div class=\"grow\" style=\"--w:95.4%;background:#5E6A88\"></div></div></div><div class=\"r\" data-at=\"1\" data-d=\"0\"><div class=\"row\" style=\"font-size:34px;font-weight:800;margin-bottom:10px\"><span>2회 · 12월 15일</span><span class=\"y\">최저가 1억 3,020만 (70%)</span></div><div class=\"bar\" style=\"height:40px\"><div class=\"grow\" style=\"--w:66.8%;background:#FFC83D\"></div></div></div><div class=\"r\" data-at=\"2\" data-d=\"0\"><div class=\"row\" style=\"font-size:34px;font-weight:800;margin-bottom:10px\"><span>실제 낙찰가 · 16명 경쟁</span><span class=\"g\">1억 9,500만 (104.8%)</span></div><div class=\"bar\" style=\"height:40px\"><div class=\"grow\" style=\"--w:100%;background:#3DDC97\"></div></div></div>",
+          "lines": [
+            {
+              "say": "십일월 십칠일 첫 경매는, 감정가 그대로인 최저가에 아무도 입찰하지 않았어요.",
+              "sub": "11월 17일 첫 경매는|감정가 그대로인 최저가에 아무도 입찰하지 않았어요",
+              "hl": [
+                "아무도"
+              ]
+            },
+            {
+              "say": "십이월 십오일 두 번째 경매에선, 최저가가 삼십 퍼센트 내려간 일억 삼천이십만 원이 됐어요.",
+              "sub": "12월 15일 두 번째 경매에선|최저가가 30% 내려간 1억 3,020만 원이 됐어요",
+              "hl": [
+                "1억 3,020만 원"
+              ]
+            },
+            {
+              "say": "그런데 낙찰가는 첫 회차 최저가보다도 높은, 감정가의 백사 점 팔 퍼센트였어요.",
+              "sub": "그런데 낙찰가는 첫 회차 최저가보다도 높은|감정가의 104.8%였어요",
+              "hl": [
+                "104.8%"
+              ]
+            }
+          ],
+          "note": {
+            "label": "핵심",
+            "text": "한 달 전엔 <span class='y'>1억 8,600만</span>에 아무도 안 샀는데 · 이번엔 1억 9,500만에 팔렸어요",
+            "at": 2
+          }
+        },
+        {
+          "tab": 2,
+          "no": "05",
+          "title": "첫 회차엔 왜 아무도 없었을까",
+          "tag": "감정가 vs 시세",
+          "body": "<div class=\"r\" data-at=\"0\" data-d=\"0\"><div class=\"row\" style=\"font-size:34px;font-weight:800;margin-bottom:10px\"><span>감정가 = 1회 최저가</span><span class=\"b\">1억 8,600만</span></div><div class=\"bar\" style=\"height:48px\"><div class=\"grow\" style=\"--w:100%;background:#4D8DFF\"></div></div></div><div class=\"r\" data-at=\"1\" data-d=\"0\"><div class=\"row\" style=\"font-size:34px;font-weight:800;margin-bottom:10px\"><span>최근 3개월 실거래 평균 (9건)</span><span class=\"g\">1억 8,333만</span></div><div class=\"bar\" style=\"height:48px\"><div class=\"grow\" style=\"--w:98.6%;background:#3DDC97\"></div></div></div><div class=\"r\" data-at=\"2\" data-d=\"0\"><div class=\"row\" style=\"font-size:34px;font-weight:800;margin-bottom:10px\"><span>12월 22일 최저 호가 (리치고)</span><span class=\"\">1억 7,000만</span></div><div class=\"bar\" style=\"height:48px\"><div class=\"grow\" style=\"--w:91.4%;background:#5E6A88\"></div></div></div><div class=\"mut r\" data-at=\"1\" data-d=\"1.2\" style=\"font-size:28px;font-weight:600\">막대 길이 = 감정가 대비</div>",
+          "lines": [
+            {
+              "say": "그럼 첫 경매엔 왜 아무도 안 들어왔을까요?",
+              "sub": "그럼 첫 경매엔 왜 아무도 안 들어왔을까요?"
+            },
+            {
+              "say": "같은 면적 최근 석 달 실거래 평균은 일억 팔천삼백삼십삼만 원으로, 감정가보다 조금 낮았어요.",
+              "sub": "같은 면적 최근 3개월 실거래 평균은 1억 8,333만 원|감정가보다 조금 낮았어요",
+              "hl": [
+                "1억 8,333만 원"
+              ]
+            },
+            {
+              "say": "가장 싼 매물도 일억 칠천만 원이라, 시세보다 비싼 최저가에 경매로 살 이유가 적었던 거죠.",
+              "sub": "가장 싼 매물도 1억 7,000만 원이라|시세보다 비싼 최저가에 경매로 살 이유가 적었던 거죠",
+              "hl": [
+                "1억 7,000만 원"
+              ]
+            }
+          ],
+          "note": {
+            "label": "참고",
+            "text": "유찰 이유는 기록에 없어요 · <span class='y'>감정가와 시세를 비교</span>해 본 해석이에요",
+            "at": 2
+          }
+        },
+        {
+          "tab": 3,
+          "no": "06",
+          "title": "권리분석 ① 말소기준권리",
+          "tag": "2024.04.30 근저당",
+          "body": "<div style=\"display:flex;gap:26px;align-items:stretch\"><div class=\"panel blue r\" data-at=\"0\" data-d=\"0\" style=\"flex:1;display:flex;gap:24px;align-items:center\"><span class=\"num\" style=\"flex:none;width:70px;height:70px;border-radius:50%;background:#4D8DFF;color:#111;font-size:42px;display:flex;align-items:center;justify-content:center\">1</span><div><div class=\"mut\" style=\"font-size:30px;font-weight:700\">말소기준권리란?</div><div style=\"font-size:40px;font-weight:900;margin-top:4px;line-height:1.3\">경매로 지워지는 권리의<br><span class='y'>기준선</span></div></div></div><div class=\"y r\" data-at=\"1\" data-d=\"0\" style=\"display:flex;align-items:center;font-size:60px\">→</div><div class=\"panel yellow r\" data-at=\"1\" data-d=\"0.6\" style=\"flex:1;display:flex;gap:24px;align-items:center\"><span class=\"num\" style=\"flex:none;width:70px;height:70px;border-radius:50%;background:#FFC83D;color:#111;font-size:42px;display:flex;align-items:center;justify-content:center\">2</span><div><div class=\"mut\" style=\"font-size:30px;font-weight:700\">이 사건의 기준</div><div style=\"font-size:40px;font-weight:900;margin-top:4px;line-height:1.3\">2024년 4월 30일<br>근저당</div></div></div><div class=\"y r\" data-at=\"2\" data-d=\"0\" style=\"display:flex;align-items:center;font-size:60px\">→</div><div class=\"panel green r\" data-at=\"2\" data-d=\"0.6\" style=\"flex:1;display:flex;gap:24px;align-items:center\"><span class=\"num\" style=\"flex:none;width:70px;height:70px;border-radius:50%;background:#3DDC97;color:#111;font-size:42px;display:flex;align-items:center;justify-content:center\">3</span><div><div class=\"mut\" style=\"font-size:30px;font-weight:700\">그 뒤에 생긴 권리</div><div style=\"font-size:40px;font-weight:900;margin-top:4px;line-height:1.3\">경매로 <span class='g'>소멸</span></div></div></div></div>",
+          "lines": [
+            {
+              "say": "이제 권리분석이에요. 먼저 말소기준권리를 찾아요.",
+              "sub": "이제 권리분석이에요|먼저 말소기준권리를 찾아요",
+              "hl": [
+                "말소기준권리"
+              ]
+            },
+            {
+              "say": "이 사건의 기준은 이천이십사년 사월 삼십일에 설정된 근저당이에요.",
+              "sub": "이 사건의 기준은|2024년 4월 30일에 설정된 근저당이에요",
+              "hl": [
+                "2024년 4월 30일"
+              ]
+            },
+            {
+              "say": "이 날짜보다 뒤에 생긴 권리는 경매가 끝나면 모두 지워져요.",
+              "sub": "이 날짜보다 뒤에 생긴 권리는|경매가 끝나면 모두 지워져요",
+              "hl": [
+                "모두 지워져요"
+              ]
+            }
+          ],
+          "note": {
+            "label": "TIP",
+            "text": "기준보다 <span class='y'>앞선</span> 권리가 있으면 낙찰자가 떠안을 수 있어요",
+            "at": 2
+          }
+        },
+        {
+          "tab": 3,
+          "no": "07",
+          "title": "권리분석 ② 떠안을 권리",
+          "tag": "인수 없음",
+          "tag_color": "green",
+          "body": "<div style=\"display:flex;gap:26px;align-items:stretch\"><div class=\"panel r\" data-at=\"0\" data-d=\"0.3\" style=\"flex:1.2\"><div class=\"mut\" style=\"font-size:30px;font-weight:700;margin-bottom:6px\">매각물건명세서</div><div class=\"row\" style=\"font-size:36px;font-weight:700;padding:14px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">임차인</span><span>조사된 임차내역 없음</span></div><div class=\"row\" style=\"font-size:36px;font-weight:700;padding:14px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">인수되는 권리</span><span><span class='g'>없음 ✓</span></span></div><div class=\"row\" style=\"font-size:36px;font-weight:700;padding:14px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">지상권·비고란</span><span>공란</span></div><div class=\"row\" style=\"font-size:36px;font-weight:700;padding:14px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">유치권 신고</span><span><span class='g'>없음 ✓</span></span></div></div><div style=\"flex:0.8;display:flex;flex-direction:column;gap:22px\"><div class=\"panel blue r\" data-at=\"2\" data-d=\"0\" style=\"flex:1;display:flex;gap:24px;align-items:center\"><span class=\"num\" style=\"flex:none;width:70px;height:70px;border-radius:50%;background:#4D8DFF;color:#111;font-size:42px;display:flex;align-items:center;justify-content:center\">1</span><div><div class=\"mut\" style=\"font-size:30px;font-weight:700\">명세서</div><div style=\"font-size:40px;font-weight:900;margin-top:4px;line-height:1.3\">두 번 따로 읽어<br><span class='y'>일치</span></div></div></div><div class=\"panel green r\" data-at=\"2\" data-d=\"1.2\" style=\"flex:1;display:flex;gap:24px;align-items:center\"><span class=\"num\" style=\"flex:none;width:70px;height:70px;border-radius:50%;background:#3DDC97;color:#111;font-size:42px;display:flex;align-items:center;justify-content:center\">2</span><div><div class=\"mut\" style=\"font-size:30px;font-weight:700\">현황조사서·등기 요약</div><div style=\"font-size:40px;font-weight:900;margin-top:4px;line-height:1.3\">같은 내용</div></div></div></div></div>",
+          "lines": [
+            {
+              "say": "임차인은 어땠을까요? 매각물건명세서에는 조사된 임차내역이 없었어요.",
+              "sub": "임차인은 어땠을까요?|매각물건명세서에는 조사된 임차내역이 없었어요",
+              "hl": [
+                "임차내역이 없었어요"
+              ]
+            },
+            {
+              "say": "인수되는 권리와 지상권 칸도 비어 있었고, 유치권 신고도 없었어요.",
+              "sub": "인수되는 권리와 지상권 칸도 비어 있었고|유치권 신고도 없었어요",
+              "hl": [
+                "유치권 신고도 없었어요"
+              ]
+            },
+            {
+              "say": "현황조사서와 등기 요약도 같아서, 권리관계로는 깔끔한 물건이었어요.",
+              "sub": "현황조사서·등기 요약도 같아서|권리관계로는 깔끔한 물건이었어요",
+              "hl": [
+                "깔끔한 물건"
+              ]
+            }
+          ],
+          "note": {
+            "label": "결론",
+            "text": "낙찰자가 떠안는 보증금·권리는 <span class='g'>없음</span>",
+            "at": 3,
+            "color": "green"
+          }
+        },
+        {
+          "tab": 3,
+          "no": "08",
+          "title": "명도는 어떻게",
+          "tag": "소유자만 전입",
+          "body": "<div style=\"display:flex;gap:26px;align-items:stretch\"><div class=\"panel blue r\" data-at=\"0\" data-d=\"0\" style=\"flex:1;display:flex;gap:24px;align-items:center\"><span class=\"num\" style=\"flex:none;width:70px;height:70px;border-radius:50%;background:#4D8DFF;color:#111;font-size:42px;display:flex;align-items:center;justify-content:center\">1</span><div><div class=\"mut\" style=\"font-size:30px;font-weight:700\">현황조사서</div><div style=\"font-size:40px;font-weight:900;margin-top:4px;line-height:1.3\">소유자만<br><span class='y'>전입</span></div></div></div><div class=\"y r\" data-at=\"1\" data-d=\"0\" style=\"display:flex;align-items:center;font-size:60px\">→</div><div class=\"panel red r\" data-at=\"1\" data-d=\"0.5\" style=\"flex:1;display:flex;gap:24px;align-items:center\"><span class=\"num\" style=\"flex:none;width:70px;height:70px;border-radius:50%;background:#FF4D5E;color:#111;font-size:42px;display:flex;align-items:center;justify-content:center\">2</span><div><div class=\"mut\" style=\"font-size:30px;font-weight:700\">감정평가 때</div><div style=\"font-size:40px;font-weight:900;margin-top:4px;line-height:1.3\">문이 닫혀<br><span class='y'>거주 미확인</span></div></div></div><div class=\"y r\" data-at=\"2\" data-d=\"0\" style=\"display:flex;align-items:center;font-size:60px\">→</div><div class=\"panel green r\" data-at=\"3\" data-d=\"0.3\" style=\"flex:1;display:flex;gap:24px;align-items:center\"><span class=\"num\" style=\"flex:none;width:70px;height:70px;border-radius:50%;background:#3DDC97;color:#111;font-size:42px;display:flex;align-items:center;justify-content:center\">3</span><div><div class=\"mut\" style=\"font-size:30px;font-weight:700\">협의가 안 되면</div><div style=\"font-size:40px;font-weight:900;margin-top:4px;line-height:1.3\">법원에<br><span class='g'>인도명령</span> 신청</div></div></div></div>",
+          "lines": [
+            {
+              "say": "점유는 어떨까요? 현황조사서상 전입된 사람은 소유자뿐이에요.",
+              "sub": "점유는 어떨까요?|현황조사서상 전입된 사람은 소유자뿐이에요",
+              "hl": [
+                "소유자뿐"
+              ]
+            },
+            {
+              "say": "다만 감정평가 때 문이 닫혀 있어서, 실제로 누가 살고 있는지는 확인되지 않았어요.",
+              "sub": "다만 감정평가 때 문이 닫혀 있어서|실제로 누가 살고 있는지는 확인되지 않았어요",
+              "hl": [
+                "확인되지 않았어요"
+              ]
+            },
+            {
+              "say": "이사 날짜와 조건을 먼저 협의하고, 안 되면 법원에 인도명령을 신청할 수 있어요.",
+              "sub": "이사 날짜와 조건을 먼저 협의하고|안 되면 법원에 인도명령을 신청할 수 있어요",
+              "hl": [
+                "인도명령"
+              ]
+            }
+          ],
+          "note": {
+            "label": "주의",
+            "text": "빈집인지, 누가 사는지 <span class='y'>현장 확인</span>이 먼저예요",
+            "at": 2,
+            "color": "red"
+          }
+        },
+        {
+          "tab": 4,
+          "no": "09",
+          "title": "시세는 얼마?",
+          "tag": "12월 15일 기준",
+          "body": "<div style=\"display:flex;gap:26px;align-items:stretch\"><div style=\"flex:1;display:flex;flex-direction:column;gap:22px\"><div class=\"panel green r\" data-at=\"0\" data-d=\"0.3\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">최근 3개월 평균 (9건)</div><div class=\"g\" style=\"font-size:60px;font-weight:900;margin-top:6px;white-space:nowrap\">1억 8,333만</div></div><div class=\"panel plain r\" data-at=\"1\" data-d=\"0.3\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">거래 범위</div><div class=\"\" style=\"font-size:50px;font-weight:900;margin-top:6px;white-space:nowrap\">1억 7,000만 ~ 2억 100만</div></div></div><div style=\"flex:1;display:flex;flex-direction:column;gap:22px\"><div class=\"panel blue r\" data-at=\"2\" data-d=\"0\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">가장 최근 거래 · 11월 26일 4층</div><div class=\"b\" style=\"font-size:60px;font-weight:900;margin-top:6px;white-space:nowrap\">1억 7,500만</div></div><div class=\"panel yellow r\" data-at=\"3\" data-d=\"0\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">낙찰가 ÷ 평균 시세</div><div class=\"y\" style=\"font-size:60px;font-weight:900;margin-top:6px;white-space:nowrap\">약 106%</div><div class=\"mut\" style=\"font-size:28px;font-weight:700;margin-top:8px\">1억 9,500만 ÷ 1억 8,333만</div></div></div></div>",
+          "lines": [
+            {
+              "say": "시세를 볼게요. 같은 면적 최근 석 달 동안 아홉 건이 거래됐고, 평균은 일억 팔천삼백삼십삼만 원이에요.",
+              "sub": "시세를 볼게요|같은 면적 최근 3개월 9건 거래|평균은 1억 8,333만 원이에요",
+              "hl": [
+                "1억 8,333만 원"
+              ]
+            },
+            {
+              "say": "가장 싸게는 일억 칠천만 원, 가장 비싸게는 이억 백만 원에 거래됐어요.",
+              "sub": "가장 싸게는 1억 7,000만 원|가장 비싸게는 2억 100만 원에 거래됐어요",
+              "hl": [
+                "2억 100만 원"
+              ]
+            },
+            {
+              "say": "낙찰가 일억 구천오백만 원은 평균 시세의 약 백육 퍼센트예요.",
+              "sub": "낙찰가 1억 9,500만 원은|평균 시세의 약 106%예요",
+              "hl": [
+                "약 106%"
+              ]
+            }
+          ],
+          "note": {
+            "label": "참고",
+            "text": "낙찰가가 <span class='y'>평균 시세보다 높았어요</span> · 9건 중 최고가와 600만 원 차이",
+            "at": 3
+          }
+        },
+        {
+          "tab": 4,
+          "no": "10",
+          "title": "층별로 보면",
+          "tag": "6층은 어디쯤?",
+          "body": "<div class=\"r\" data-at=\"0\" data-d=\"0\"><div class=\"row\" style=\"font-size:34px;font-weight:800;margin-bottom:10px\"><span>4층 (1건 · 11월 26일)</span><span class=\"\">1억 7,500만</span></div><div class=\"bar\" style=\"height:44px\"><div class=\"grow\" style=\"--w:42.9%;background:#5E6A88\"></div></div></div><div class=\"r\" data-at=\"1\" data-d=\"0\"><div class=\"row\" style=\"font-size:34px;font-weight:800;margin-bottom:10px\"><span>7~9층 평균 (2건)</span><span class=\"b\">1억 8,500만</span></div><div class=\"bar\" style=\"height:44px\"><div class=\"grow\" style=\"--w:71.4%;background:#4D8DFF\"></div></div></div><div class=\"r\" data-at=\"1\" data-d=\"1.0\"><div class=\"row\" style=\"font-size:34px;font-weight:800;margin-bottom:10px\"><span>13층 이상 평균 (6건)</span><span class=\"b\">1억 8,417만</span></div><div class=\"bar\" style=\"height:44px\"><div class=\"grow\" style=\"--w:69.0%;background:#4D8DFF\"></div></div></div><div class=\"r\" data-at=\"3\" data-d=\"0\"><div class=\"row\" style=\"font-size:34px;font-weight:800;margin-bottom:10px\"><span>이 사건 6층 · 낙찰가</span><span class=\"y\">1억 9,500만</span></div><div class=\"bar\" style=\"height:44px\"><div class=\"grow\" style=\"--w:100%;background:#FFC83D\"></div></div></div><div class=\"mut r\" data-at=\"0\" data-d=\"0.8\" style=\"font-size:28px;font-weight:600\">막대는 1억 6,000만 원부터 표시</div>",
+          "lines": [
+            {
+              "say": "층별로 나눠 보면, 사 층 거래는 일억 칠천오백만 원, 칠에서 구 층은 평균 일억 팔천오백만 원,",
+              "sub": "층별로 나눠 보면 4층 거래는 1억 7,500만 원|7~9층은 평균 1억 8,500만 원",
+              "hl": [
+                "1억 7,500만 원",
+                "1억 8,500만 원"
+              ]
+            },
+            {
+              "say": "십삼 층 이상 여섯 건은 평균 일억 팔천사백십칠만 원이었어요.",
+              "sub": "13층 이상 6건은|평균 1억 8,417만 원이었어요"
+            },
+            {
+              "say": "육 층인 이 집은 그 사이라, 낙찰가가 층별 시세보다 꽤 위에 있어요.",
+              "sub": "6층인 이 집은 그 사이라|낙찰가가 층별 시세보다 꽤 위에 있어요",
+              "hl": [
+                "꽤 위"
+              ]
+            }
+          ],
+          "note": {
+            "label": "참고",
+            "text": "층별 거래는 건수가 적어요 · <span class='y'>1~2건</span>짜리 평균은 참고만",
+            "at": 2
+          }
+        },
+        {
+          "tab": 4,
+          "no": "11",
+          "title": "올해 실거래 흐름",
+          "tag": "분기별 평균",
+          "body": "<div class=\"r\" data-at=\"0\" data-d=\"0\"><div class=\"row\" style=\"font-size:34px;font-weight:800;margin-bottom:10px\"><span>2분기 (5건 · 4/23~6/23 확인분)</span><span class=\"b\">1억 9,780만</span></div><div class=\"bar\" style=\"height:46px\"><div class=\"grow\" style=\"--w:100%;background:#4D8DFF\"></div></div></div><div class=\"r\" data-at=\"1\" data-d=\"0\"><div class=\"row\" style=\"font-size:34px;font-weight:800;margin-bottom:10px\"><span>3분기 (7건)</span><span class=\"\">1억 8,393만</span></div><div class=\"bar\" style=\"height:46px\"><div class=\"grow\" style=\"--w:50.1%;background:#5E6A88\"></div></div></div><div class=\"r\" data-at=\"2\" data-d=\"0\"><div class=\"row\" style=\"font-size:34px;font-weight:800;margin-bottom:10px\"><span>4분기 (8건 · 11/26까지)</span><span class=\"\">1억 8,363만</span></div><div class=\"bar\" style=\"height:46px\"><div class=\"grow\" style=\"--w:49.0%;background:#5E6A88\"></div></div></div><div class=\"r\" data-at=\"3\" data-d=\"0\"><div class=\"row\" style=\"font-size:34px;font-weight:800;margin-bottom:10px\"><span>이 사건 낙찰가</span><span class=\"y\">1억 9,500만</span></div><div class=\"bar\" style=\"height:46px\"><div class=\"grow\" style=\"--w:89.9%;background:#FFC83D\"></div></div></div><div class=\"mut r\" data-at=\"0\" data-d=\"0.8\" style=\"font-size:28px;font-weight:600\">막대는 1억 7,000만 원부터 표시 · 국토교통부 실거래가</div>",
+          "lines": [
+            {
+              "say": "올해 흐름도 볼게요. 이 분기 평균은 일억 구천칠백팔십만 원이었어요.",
+              "sub": "올해 흐름도 볼게요|2분기 평균은 1억 9,780만 원이었어요",
+              "hl": [
+                "1억 9,780만 원"
+              ]
+            },
+            {
+              "say": "삼 분기에는 일억 팔천삼백구십삼만 원으로, 천사백만 원 가까이 내려갔고요,",
+              "sub": "3분기에는 1억 8,393만 원으로|1,400만 원 가까이 내려갔고요",
+              "hl": [
+                "1,400만 원"
+              ]
+            },
+            {
+              "say": "사 분기도 비슷한데, 이번 낙찰가는 오히려 이 분기 평균에 가까운 가격이에요.",
+              "sub": "4분기도 비슷한데 이번 낙찰가는|오히려 2분기 평균에 가까운 가격이에요",
+              "hl": [
+                "2분기 평균"
+              ]
+            }
+          ],
+          "note": {
+            "label": "핵심",
+            "text": "시세가 내려온 뒤인데 낙찰가는 <span class='y'>2분기 수준</span>이었어요",
+            "at": 3
+          }
+        },
+        {
+          "tab": 5,
+          "no": "12",
+          "title": "이 동네 경매는?",
+          "tag": "같은 단지 · 같은 면적",
+          "body": "<div class=\"panel r\" data-at=\"0\" data-d=\"0\" style=\"flex:none\"><div class=\"mut\" style=\"font-size:30px;font-weight:700;margin-bottom:6px\">성광우방타운 59.9㎡ 최근 경매 (리치고)</div><div class=\"row\" style=\"font-size:36px;font-weight:700;padding:14px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">11월 4일 · 5층</span><span><span class='b'>1억 6,378만</span> · 10명</span></div><div class=\"row\" style=\"font-size:36px;font-weight:700;padding:14px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">11월 24일 · 2층</span><span>1억 4,401만 · 4명</span></div><div class=\"row\" style=\"font-size:36px;font-weight:700;padding:14px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">12월 15일 · 6층 (이 사건)</span><span><span class='y'>1억 9,500만</span> · 16명</span></div></div><div style=\"display:flex;gap:26px;align-items:stretch\"><div class=\"panel blue r\" data-at=\"1\" data-d=\"1.0\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">41일 전 5층 2등</div><div class=\"b\" style=\"font-size:52px;font-weight:900;margin-top:6px;white-space:nowrap\">1억 6,141만</div></div><div class=\"panel yellow r\" data-at=\"3\" data-d=\"0\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">이번 낙찰가 − 41일 전 낙찰가</div><div class=\"y\" style=\"font-size:52px;font-weight:900;margin-top:6px;white-space:nowrap\">+3,122만</div></div></div>",
+          "lines": [
+            {
+              "say": "같은 단지에서 최근 경매가 두 건 더 있었어요.",
+              "sub": "같은 단지에서 최근 경매가 두 건 더 있었어요"
+            },
+            {
+              "say": "십일월 사일, 같은 면적 같은 감정가의 오 층이 열 명 경쟁 끝에 일억 육천삼백칠십팔만 원에 팔렸어요.",
+              "sub": "11월 4일, 같은 면적·같은 감정가의 5층이|10명 경쟁 끝에 1억 6,378만 원에 팔렸어요",
+              "hl": [
+                "1억 6,378만 원"
+              ]
+            },
+            {
+              "say": "십일월 이십사일엔 이 층이 일억 사천사백일만 원에 낙찰됐고요.",
+              "sub": "11월 24일엔 2층이|1억 4,401만 원에 낙찰됐고요"
+            },
+            {
+              "say": "사십일 일 만에, 거의 같은 집이 삼천백이십이만 원 더 높게 팔린 거예요.",
+              "sub": "41일 만에 거의 같은 집이|3,122만 원 더 높게 팔린 거예요",
+              "hl": [
+                "3,122만 원"
+              ]
+            }
+          ],
+          "note": {
+            "label": "핵심",
+            "text": "같은 단지 직전 경매 결과가 입찰가를 정할 때 <span class='y'>가장 가까운 기준</span>이에요",
+            "at": 3
+          }
+        },
+        {
+          "tab": 5,
+          "no": "13",
+          "title": "대구 경매 분위기",
+          "tag": "11월 · 지지옥션",
+          "body": "<div style=\"display:flex;gap:26px;align-items:stretch\"><div class=\"panel plain r\" data-at=\"0\" data-d=\"0.3\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">대구 아파트 낙찰가율</div><div class=\"\" style=\"font-size:60px;font-weight:900;margin-top:6px;white-space:nowrap\">80.7%</div><div class=\"mut\" style=\"font-size:28px;font-weight:700;margin-top:8px\">11월 · 경매 469건</div></div><div class=\"panel blue r\" data-at=\"1\" data-d=\"0.3\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">전국 아파트 낙찰가율</div><div class=\"b\" style=\"font-size:60px;font-weight:900;margin-top:6px;white-space:nowrap\">83.4%</div><div class=\"mut\" style=\"font-size:28px;font-weight:700;margin-top:8px\">평균 응찰자 4.7명</div></div><div class=\"panel yellow r\" data-at=\"2\" data-d=\"0.3\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">이 사건</div><div class=\"y\" style=\"font-size:60px;font-weight:900;margin-top:6px;white-space:nowrap\">104.8%</div><div class=\"mut\" style=\"font-size:28px;font-weight:700;margin-top:8px\">응찰자 16명</div></div></div>",
+          "lines": [
+            {
+              "say": "대구 전체로 넓혀 볼게요. 십일월 대구 아파트 경매는 사백육십구 건, 낙찰가율은 팔십 점 칠 퍼센트였어요.",
+              "sub": "대구 전체로 넓혀 볼게요|11월 대구 아파트 경매 469건|낙찰가율은 80.7%였어요",
+              "hl": [
+                "80.7%"
+              ]
+            },
+            {
+              "say": "전국 평균은 팔십삼 점 사 퍼센트, 평균 응찰자는 사 점 칠 명이고요.",
+              "sub": "전국 평균은 83.4%|평균 응찰자는 4.7명이고요",
+              "hl": [
+                "4.7명"
+              ]
+            },
+            {
+              "say": "이 사건은 낙찰가율 백사 점 팔 퍼센트에 응찰자 열여섯 명. 대구 평균보다 이십사 퍼센트포인트 높았어요.",
+              "sub": "이 사건은 낙찰가율 104.8%에 응찰자 16명|대구 평균보다 24%p 높았어요",
+              "hl": [
+                "24%p"
+              ]
+            }
+          ],
+          "note": {
+            "label": "참고",
+            "text": "지역 통계는 언론에 보도된 <span class='y'>지지옥션 11월 경매동향보고서</span> 기준이에요",
+            "at": 2
+          }
+        },
+        {
+          "tab": 6,
+          "no": "14",
+          "title": "16명의 선택",
+          "tag": "1등 vs 2등",
+          "body": "<div class=\"r\" data-at=\"0\" data-d=\"0.2\"><div class=\"row\" style=\"font-size:34px;font-weight:800;margin-bottom:10px\"><span>1등 · 실제 낙찰가</span><span class=\"y\">1억 9,500만</span></div><div class=\"bar\" style=\"height:46px\"><div class=\"grow\" style=\"--w:100%;background:#FFC83D\"></div></div></div><div class=\"r\" data-at=\"2\" data-d=\"0\"><div class=\"row\" style=\"font-size:34px;font-weight:800;margin-bottom:10px\"><span>최근 3개월 평균 시세</span><span class=\"g\">1억 8,333만</span></div><div class=\"bar\" style=\"height:46px\"><div class=\"grow\" style=\"--w:82.0%;background:#3DDC97\"></div></div></div><div class=\"r\" data-at=\"0\" data-d=\"2.6\"><div class=\"row\" style=\"font-size:34px;font-weight:800;margin-bottom:10px\"><span>2등 입찰가</span><span class=\"\">1억 6,126만</span></div><div class=\"bar\" style=\"height:46px\"><div class=\"grow\" style=\"--w:48.1%;background:#5E6A88\"></div></div></div><div class=\"r\" data-at=\"1\" data-d=\"0.8\"><div class=\"row\" style=\"font-size:34px;font-weight:800;margin-bottom:10px\"><span>최저가</span><span class=\"\">1억 3,020만</span></div><div class=\"bar\" style=\"height:46px\"><div class=\"grow\" style=\"--w:0.5%;background:#5E6A88\"></div></div></div><div class=\"mut r\" data-at=\"0\" data-d=\"0.6\" style=\"font-size:28px;font-weight:600\">막대는 1억 3,000만 원부터 표시</div>",
+          "lines": [
+            {
+              "say": "열여섯 명은 얼마를 썼을까요? 일등은 일억 구천오백만 원, 이등은 일억 육천백이십육만 원이었어요.",
+              "sub": "16명은 얼마를 썼을까요?|1등은 1억 9,500만 원|2등은 1억 6,126만 원이었어요",
+              "hl": [
+                "1억 6,126만 원"
+              ]
+            },
+            {
+              "say": "둘의 차이가 삼천삼백칠십사만 원이에요.",
+              "sub": "둘의 차이가 3,374만 원이에요",
+              "hl": [
+                "3,374만 원"
+              ]
+            },
+            {
+              "say": "이등은 시세의 약 팔십팔 퍼센트를 썼고, 일등은 시세보다 약 육 퍼센트 높게 썼어요.",
+              "sub": "2등은 시세의 약 88%를 썼고|1등은 시세보다 약 6% 높게 썼어요",
+              "hl": [
+                "약 88%",
+                "약 6%"
+              ]
+            },
+            {
+              "say": "높게 쓴 이유는 기록에 없어서, 숫자만 볼게요.",
+              "sub": "높게 쓴 이유는 기록에 없어서|숫자만 볼게요"
+            }
+          ],
+          "note": {
+            "label": "참고",
+            "text": "응찰자·2등은 <span class='y'>리치고 자료와 대조</span> · 낙찰가는 법원 기록이에요",
+            "at": 3
+          }
+        },
+        {
+          "tab": 6,
+          "no": "15",
+          "title": "나라면 얼마 썼을까?",
+          "tag": "3초 생각",
+          "body": "<div style=\"display:flex;gap:26px;align-items:stretch\"><div class=\"panel green r\" data-at=\"1\" data-d=\"0.6\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">단서 1 · 3개월 평균 시세</div><div class=\"g\" style=\"font-size:54px;font-weight:900;margin-top:6px;white-space:nowrap\">1억 8,333만</div></div><div class=\"panel blue r\" data-at=\"1\" data-d=\"3.0\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">단서 2 · 최저 호가 (12/22)</div><div class=\"b\" style=\"font-size:54px;font-weight:900;margin-top:6px;white-space:nowrap\">1억 7,000만</div></div><div class=\"panel plain r\" data-at=\"1\" data-d=\"5.2\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">단서 3 · 41일 전 같은 단지</div><div class=\"\" style=\"font-size:54px;font-weight:900;margin-top:6px;white-space:nowrap\">1억 6,378만</div></div></div><div class=\"y r\" data-at=\"2\" data-d=\"0\" style=\"text-align:center;font-size:120px;font-weight:900;line-height:1\">?</div>",
+          "lines": [
+            {
+              "say": "여기서 잠깐, 단서만 보고 생각해 볼게요.",
+              "sub": "여기서 잠깐|단서만 보고 생각해 볼게요"
+            },
+            {
+              "say": "평균 시세, 가장 싼 매물, 그리고 사십일 일 전 같은 단지 낙찰가.",
+              "sub": "평균 시세, 가장 싼 매물|그리고 41일 전 같은 단지 낙찰가"
+            },
+            {
+              "say": "여러분이라면 얼마를 쓰셨을까요?",
+              "sub": "여러분이라면 얼마를 쓰셨을까요?",
+              "hl": [
+                "얼마"
+              ],
+              "pause": 3.0
+            },
+            {
+              "say": "댓글로 남겨 주세요. 저희 예측은 바로 공개할게요.",
+              "sub": "댓글로 남겨 주세요|저희 예측은 바로 공개할게요",
+              "hl": [
+                "댓글"
+              ]
+            }
+          ],
+          "note": {
+            "label": "댓글",
+            "text": "여러분의 입찰가를 <span class='y'>댓글</span>로 남겨 주세요",
+            "at": 3
+          }
+        },
+        {
+          "tab": 7,
+          "no": "16",
+          "title": "경매해부학 예측 vs 실제",
+          "tag": "솔직한 복기",
+          "body": "<div class=\"r\" data-at=\"0\" data-d=\"1.6\"><div class=\"row\" style=\"font-size:34px;font-weight:800;margin-bottom:10px\"><span>실제 낙찰가 (1등)</span><span class=\"y\">1억 9,500만</span></div><div class=\"bar\" style=\"height:44px\"><div class=\"grow\" style=\"--w:100%;background:#FFC83D\"></div></div></div><div class=\"r\" data-at=\"0\" data-d=\"0\"><div class=\"row\" style=\"font-size:34px;font-weight:800;margin-bottom:10px\"><span>경매해부학 예상 낙찰가 (12/12)</span><span class=\"b\">1억 7,416만</span></div><div class=\"bar\" style=\"height:44px\"><div class=\"grow\" style=\"--w:62.1%;background:#4D8DFF\"></div></div></div><div class=\"r\" data-at=\"0\" data-d=\"0.8\"><div class=\"row\" style=\"font-size:34px;font-weight:800;margin-bottom:10px\"><span>2등 입찰가</span><span class=\"\">1억 6,126만</span></div><div class=\"bar\" style=\"height:44px\"><div class=\"grow\" style=\"--w:38.7%;background:#5E6A88\"></div></div></div><div class=\"r\" data-at=\"1\" data-d=\"0\"><div class=\"row\" style=\"font-size:34px;font-weight:800;margin-bottom:10px\"><span>경매해부학 모의입찰가 (12/10 · 상한 1억 5,217만)</span><span class=\"b\">1억 4,857만</span></div><div class=\"bar\" style=\"height:44px\"><div class=\"grow\" style=\"--w:15.6%;background:#4D8DFF\"></div></div></div><div class=\"mut r\" data-at=\"0\" data-d=\"0.3\" style=\"font-size:28px;font-weight:600\">막대는 1억 4,000만 원부터 표시</div>",
+          "lines": [
+            {
+              "say": "저희가 경매 전에 낸 예상 낙찰가는 일억 칠천사백십육만 원. 이등보다는 높게 봤지만, 실제보다 이천팔십사만 원 낮았어요.",
+              "sub": "저희가 경매 전에 낸 예상 낙찰가는 1억 7,416만 원|2등보다는 높게 봤지만|실제보다 2,084만 원 낮았어요",
+              "hl": [
+                "2,084만 원"
+              ]
+            },
+            {
+              "say": "모의입찰가는 일억 사천팔백오십칠만 원, 상한도 일억 오천이백십칠만 원이라, 실제 입찰이었다면 떨어졌을 거예요.",
+              "sub": "모의입찰가 1억 4,857만 원, 상한 1억 5,217만 원|실제 입찰이었다면 떨어졌을 거예요",
+              "hl": [
+                "떨어졌을 거예요"
+              ]
+            },
+            {
+              "say": "직전 같은 단지보다 삼천만 원 넘게 높은 값은, 예측 범위 밖이었어요.",
+              "sub": "직전 같은 단지보다 3,000만 원 넘게 높은 값은|예측 범위 밖이었어요",
+              "hl": [
+                "예측 범위 밖"
+              ]
+            }
+          ],
+          "note": {
+            "label": "복기",
+            "text": "예상은 1등과 <span class='y'>2,084만 원</span> 차이 · 이런 경쟁은 못 읽었어요",
+            "at": 2
+          }
+        },
+        {
+          "tab": 8,
+          "no": "17",
+          "title": "1등은 얼마 남길까",
+          "tag": "추정",
+          "tag_color": "red",
+          "body": "<div style=\"display:flex;gap:26px;align-items:stretch\"><div class=\"panel yellow r\" data-at=\"1\" data-d=\"0.3\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">들어가는 돈 (낙찰가 + 비용)</div><div class=\"y\" style=\"font-size:60px;font-weight:900;margin-top:6px;white-space:nowrap\">약 2억 1,080만</div><div class=\"mut\" style=\"font-size:28px;font-weight:700;margin-top:8px\">단기 매도 가정</div></div><div class=\"panel r\" data-at=\"1\" data-d=\"0\" style=\"flex:0.9\"><div class=\"mut\" style=\"font-size:30px;font-weight:700;margin-bottom:6px\">더하는 비용</div><div class=\"row\" style=\"font-size:36px;font-weight:700;padding:14px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">취득세</span><span>포함</span></div><div class=\"row\" style=\"font-size:36px;font-weight:700;padding:14px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">대출이자</span><span>포함</span></div><div class=\"row\" style=\"font-size:36px;font-weight:700;padding:14px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">수리비·명도비</span><span>포함</span></div><div class=\"row\" style=\"font-size:36px;font-weight:700;padding:14px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">매도 중개보수</span><span>포함</span></div></div><div class=\"panel red r\" data-at=\"2\" data-d=\"0.2\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">평균 시세에 팔면 · 세금 전</div><div class=\"\" style=\"font-size:60px;font-weight:900;margin-top:6px;white-space:nowrap\"><span class='rd'>−약 2,745만</span></div><div class=\"mut\" style=\"font-size:28px;font-weight:700;margin-top:8px\">2등 가격이었다면 +약 731만</div></div></div>",
+          "lines": [
+            {
+              "say": "일등이 단기에 되판다고 가정해 볼게요.",
+              "sub": "1등이 단기에 되판다고 가정해 볼게요"
+            },
+            {
+              "say": "취득세와 이자, 수리비 같은 비용을 더하면 약 이억 천팔십만 원이 들어요.",
+              "sub": "취득세와 이자, 수리비 같은 비용을 더하면|약 2억 1,080만 원이 들어요",
+              "hl": [
+                "약 2억 1,080만 원"
+              ]
+            },
+            {
+              "say": "이걸 평균 시세에 팔면, 세금 내기 전에도 약 이천칠백사십오만 원 손해가 나는 계산이에요.",
+              "sub": "이걸 평균 시세에 팔면|세금 내기 전에도 약 2,745만 원 손해가 나는 계산이에요",
+              "hl": [
+                "약 2,745만 원"
+              ]
+            },
+            {
+              "say": "이등 가격에 낙찰받았다면, 세전 약 칠백삼십일만 원이 남는 구조였고요.",
+              "sub": "2등 가격에 낙찰받았다면|세전 약 731만 원이 남는 구조였고요",
+              "hl": [
+                "약 731만 원"
+              ]
+            }
+          ],
+          "note": {
+            "label": "주의",
+            "text": "모두 가정에 따른 추정 · 실거주 목적이라면 <span class='y'>계산이 달라요</span>",
+            "at": 3,
+            "color": "red"
+          }
+        },
+        {
+          "tab": 8,
+          "no": "18",
+          "title": "얼마에 팔아야 남나",
+          "tag": "손익분기점",
+          "body": "<div class=\"r\" data-at=\"0\" data-d=\"0.2\"><div class=\"row\" style=\"font-size:34px;font-weight:800;margin-bottom:10px\"><span>손익분기 (추정 · 세금 전)</span><span class=\"y\">약 2억 1,080만</span></div><div class=\"bar\" style=\"height:46px\"><div class=\"grow\" style=\"--w:100%;background:#FFC83D\"></div></div></div><div class=\"r\" data-at=\"1\" data-d=\"0.2\"><div class=\"row\" style=\"font-size:34px;font-weight:800;margin-bottom:10px\"><span>최근 3개월 최고 거래가</span><span class=\"g\">2억 100만</span></div><div class=\"bar\" style=\"height:46px\"><div class=\"grow\" style=\"--w:80.7%;background:#3DDC97\"></div></div></div><div class=\"r\" data-at=\"1\" data-d=\"1.2\"><div class=\"row\" style=\"font-size:34px;font-weight:800;margin-bottom:10px\"><span>최근 3개월 평균</span><span class=\"g\">1억 8,333만</span></div><div class=\"bar\" style=\"height:46px\"><div class=\"grow\" style=\"--w:45.9%;background:#3DDC97\"></div></div></div><div class=\"r\" data-at=\"2\" data-d=\"0\"><div class=\"row\" style=\"font-size:34px;font-weight:800;margin-bottom:10px\"><span>12월 22일 최저 호가</span><span class=\"rd\">1억 7,000만</span></div><div class=\"bar\" style=\"height:46px\"><div class=\"grow\" style=\"--w:19.7%;background:#FF4D5E\"></div></div></div><div class=\"mut r\" data-at=\"0\" data-d=\"0.8\" style=\"font-size:28px;font-weight:600\">막대는 1억 6,000만 원부터 표시</div>",
+          "lines": [
+            {
+              "say": "거꾸로 보면, 비용까지 생각한 손익분기점은 약 이억 천팔십만 원이에요.",
+              "sub": "거꾸로 보면 비용까지 생각한|손익분기점은 약 2억 1,080만 원이에요",
+              "hl": [
+                "약 2억 1,080만 원"
+              ]
+            },
+            {
+              "say": "최근 석 달 거래 중 가장 비싼 값이 이억 백만 원이라, 최고가에 팔아도 아직 모자라요.",
+              "sub": "최근 3개월 최고 거래가가 2억 100만 원이라|최고가에 팔아도 아직 모자라요",
+              "hl": [
+                "모자라요"
+              ]
+            },
+            {
+              "say": "단기 매도로는 계산이 맞기 어려운 숫자예요.",
+              "sub": "단기 매도로는 계산이 맞기 어려운 숫자예요",
+              "hl": [
+                "계산이 맞기 어려운"
+              ]
+            }
+          ],
+          "note": {
+            "label": "핵심",
+            "text": "'얼마에 낙찰받나'보다 <span class='y'>얼마에 팔 수 있나</span>를 먼저 계산하세요",
+            "at": 2
+          }
+        },
+        {
+          "tab": 9,
+          "no": "19",
+          "title": "입찰 전에 확인할 것",
+          "tag": "체크리스트",
+          "body": "<div style=\"display:flex;gap:26px;align-items:stretch\"><div style=\"flex:1;display:flex;flex-direction:column;gap:22px\"><div class=\"panel blue r\" data-at=\"0\" data-d=\"0\" style=\"flex:1;display:flex;gap:24px;align-items:center\"><span class=\"num\" style=\"flex:none;width:70px;height:70px;border-radius:50%;background:#4D8DFF;color:#111;font-size:42px;display:flex;align-items:center;justify-content:center\">1</span><div><div class=\"mut\" style=\"font-size:30px;font-weight:700\">같은 단지 최근 경매</div><div style=\"font-size:40px;font-weight:900;margin-top:4px;line-height:1.3\">직전 낙찰가·응찰자</div></div></div><div class=\"panel yellow r\" data-at=\"1\" data-d=\"0.8\" style=\"flex:1;display:flex;gap:24px;align-items:center\"><span class=\"num\" style=\"flex:none;width:70px;height:70px;border-radius:50%;background:#FFC83D;color:#111;font-size:42px;display:flex;align-items:center;justify-content:center\">2</span><div><div class=\"mut\" style=\"font-size:30px;font-weight:700\">층별 실거래·최저 호가</div><div style=\"font-size:40px;font-weight:900;margin-top:4px;line-height:1.3\">평균만 보지 않기</div></div></div></div><div style=\"flex:1;display:flex;flex-direction:column;gap:22px\"><div class=\"panel red r\" data-at=\"2\" data-d=\"0\" style=\"flex:1;display:flex;gap:24px;align-items:center\"><span class=\"num\" style=\"flex:none;width:70px;height:70px;border-radius:50%;background:#FF4D5E;color:#111;font-size:42px;display:flex;align-items:center;justify-content:center\">3</span><div><div class=\"mut\" style=\"font-size:30px;font-weight:700\">내부 미확인 감정</div><div style=\"font-size:40px;font-weight:900;margin-top:4px;line-height:1.3\">수리비 넉넉히</div></div></div><div class=\"panel green r\" data-at=\"2\" data-d=\"1.4\" style=\"flex:1;display:flex;gap:24px;align-items:center\"><span class=\"num\" style=\"flex:none;width:70px;height:70px;border-radius:50%;background:#3DDC97;color:#111;font-size:42px;display:flex;align-items:center;justify-content:center\">4</span><div><div class=\"mut\" style=\"font-size:30px;font-weight:700\">체납 관리비</div><div style=\"font-size:40px;font-weight:900;margin-top:4px;line-height:1.3\">공용부분은 낙찰자 승계</div></div></div></div></div>",
+          "lines": [
+            {
+              "say": "이런 물건에 입찰하기 전, 확인할 것을 정리할게요.",
+              "sub": "이런 물건에 입찰하기 전|확인할 것을 정리할게요"
+            },
+            {
+              "say": "첫째, 같은 단지 최근 경매 결과. 둘째, 층별 실거래와 지금 나와 있는 최저 호가예요.",
+              "sub": "첫째, 같은 단지 최근 경매 결과|둘째, 층별 실거래와 지금 나와 있는 최저 호가예요",
+              "hl": [
+                "첫째",
+                "둘째"
+              ]
+            },
+            {
+              "say": "셋째, 수리비를 넉넉히 잡고, 넷째, 공용부분은 낙찰자가 이어받는 밀린 관리비를 확인하세요.",
+              "sub": "셋째, 수리비를 넉넉히 잡고|넷째, 낙찰자가 이어받는 공용부분 체납 관리비를 확인하세요",
+              "hl": [
+                "셋째",
+                "넷째"
+              ]
+            }
+          ],
+          "note": {
+            "label": "판례",
+            "text": "대법원 2001다8677 · 체납 관리비 중 <span class='y'>공용부분</span>은 승계 · 연체료는 제외(2004다3598)",
+            "at": 3
+          }
+        },
+        {
+          "tab": 9,
+          "no": "20",
+          "title": "해부 결과",
+          "tag": "세 줄 요약",
+          "body": "<div style=\"display:flex;gap:26px;align-items:stretch\"><div class=\"panel  r\" data-at=\"0\" data-d=\"0\" style=\"flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;padding:36px 24px\"><span class=\"num y\" style=\"font-size:80px\">1</span><span style=\"font-size:90px\">🏢</span><div style=\"font-size:42px;font-weight:900\">같은 단지 경매가 기준</div><div class=\"mut\" style=\"font-size:30px;font-weight:700\">41일 전과 3,122만 원 차이</div></div><div class=\"panel  r\" data-at=\"1\" data-d=\"0\" style=\"flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;padding:36px 24px\"><span class=\"num y\" style=\"font-size:80px\">2</span><span style=\"font-size:90px\">📊</span><div style=\"font-size:42px;font-weight:900\">시세 위의 낙찰</div><div class=\"mut\" style=\"font-size:30px;font-weight:700\">평균 시세의 약 106%</div></div><div class=\"panel yellow r\" data-at=\"2\" data-d=\"0\" style=\"flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;padding:36px 24px\"><span class=\"num y\" style=\"font-size:80px\">3</span><span style=\"font-size:90px\">🧮</span><div style=\"font-size:42px;font-weight:900\">팔 가격부터 계산</div><div class=\"mut\" style=\"font-size:30px;font-weight:700\">손익분기 약 2억 1,080만 (추정)</div></div></div>",
+          "lines": [
+            {
+              "say": "오늘 해부 결과를 정리할게요.",
+              "sub": "오늘 해부 결과를 정리할게요"
+            },
+            {
+              "say": "권리는 깔끔했지만, 낙찰가는 평균 시세보다 약 육 퍼센트 높았어요.",
+              "sub": "권리는 깔끔했지만|낙찰가는 평균 시세보다 약 6% 높았어요",
+              "hl": [
+                "약 6%"
+              ]
+            },
+            {
+              "say": "같은 단지 직전 경매와 층별 시세를 먼저 보고, 팔 가격에서 거꾸로 입찰가를 정하세요.",
+              "sub": "같은 단지 직전 경매와 층별 시세를 먼저 보고|팔 가격에서 거꾸로 입찰가를 정하세요",
+              "hl": [
+                "거꾸로"
+              ]
+            },
+            {
+              "say": "다음 사건도 같이 해부해요. 구독해 주세요.",
+              "sub": "다음 사건도 같이 해부해요|구독해 주세요",
+              "hl": [
+                "구독"
+              ]
+            }
+          ],
+          "note": {
+            "label": "댓글",
+            "text": "해부해 보고 싶은 경매 사건이 있으면 <span class='y'>사건번호</span>를 댓글로 남겨 주세요",
+            "at": 3
+          }
+        }
+      ],
+      "subtitles": true
+    }
+  ]
+}
