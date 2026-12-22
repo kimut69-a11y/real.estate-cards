@@ -68,7 +68,8 @@
         "building construction"
        ],
        "label": "공장 신축 공사",
-       "emoji": "🏗️"
+       "emoji": "🏗️",
+       "photo": "auto/S20261222-14"
       },
       {
        "type": "emoji",
@@ -99,7 +100,8 @@
         "korean money"
        ],
        "label": "못 받은 공사대금",
-       "emoji": "💸"
+       "emoji": "💸",
+       "photo": "auto/S20261222-15"
       }
      ],
      "pop": [
@@ -153,7 +155,8 @@
         "legal documents"
        ],
        "label": "경매개시결정 기입등기",
-       "emoji": "📄"
+       "emoji": "📄",
+       "photo": "auto/S20261222-16"
       }
      ],
      "pop": [
@@ -261,7 +264,8 @@
         "rolling shutter"
        ],
        "label": "유치권",
-       "emoji": "🔒"
+       "emoji": "🔒",
+       "photo": "auto/S20261222-17"
       },
       {
        "type": "emoji",
@@ -282,7 +286,8 @@
         "door key"
        ],
        "label": "소유권 취득",
-       "emoji": "🔑"
+       "emoji": "🔑",
+       "photo": "auto/S20261222-18"
       },
       {
        "type": "char",
@@ -311,7 +316,8 @@
         "cargo containers"
        ],
        "label": "컨테이너 철거 청구",
-       "emoji": "📦"
+       "emoji": "📦",
+       "photo": "auto/S20261222-19"
       },
       {
        "type": "vs",
@@ -406,7 +412,8 @@
         "law gavel"
        ],
        "label": "낙찰자에게 대항 불가",
-       "emoji": "📄"
+       "emoji": "📄",
+       "photo": "auto/S20261222-20"
       },
       {
        "type": "emoji",

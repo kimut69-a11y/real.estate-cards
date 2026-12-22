@@ -541,3 +541,10 @@
 | cand/S20261222-4.jpg | [Tama66 on Pixabay](https://pixabay.com/photos/hall-factory-reflection-symmetry-3865370/) | Pixabay License |
 | cand/S20261222-5.jpg | [Tama66 on Pixabay](https://pixabay.com/photos/lost-places-wall-pforphoto-graffiti-1928698/) | Pixabay License |
 | cand/S20261222-6.jpg | [Momentmal on Pixabay](https://pixabay.com/photos/architecture-old-window-building-3064150/) | Pixabay License |
+| auto/S20261222-14.jpg | [GREGOR on Pixabay](https://pixabay.com/photos/appingdam-netherlands-construction-299663/) | Pixabay License |
+| auto/S20261222-15.jpg | [peter-facebook on Pixabay](https://pixabay.com/photos/euro-money-dollar-bill-currency-2137482/) | Pixabay License |
+| auto/S20261222-16.jpg | [karishea on Pixabay](https://pixabay.com/photos/books-reading-glasses-library-3733892/) | Pixabay License |
+| auto/S20261222-17.jpg | [holdosi on Pixabay](https://pixabay.com/photos/door-entrance-warehouse-old-blue-102273/) | Pixabay License |
+| auto/S20261222-18.jpg | [Katia_M on Pixabay](https://pixabay.com/photos/lock-old-wood-retro-entrance-iron-940888/) | Pixabay License |
+| auto/S20261222-19.jpg | [Buntysmum on Pixabay](https://pixabay.com/photos/rooster-planter-garden-statue-2688255/) | Pixabay License |
+| auto/S20261222-20.jpg | [succo on Pixabay](https://pixabay.com/photos/hammer-dish-dollar-dollar-sign-1537123/) | Pixabay License |
