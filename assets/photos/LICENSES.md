@@ -566,3 +566,14 @@
 | cand/S20261223-4.jpg | [edvaldocostacordeiro on Pixabay](https://pixabay.com/photos/window-furniture-bedroom-3042834/) | Pixabay License |
 | cand/S20261223-5.jpg | [xegxef on Pixabay](https://pixabay.com/photos/singapore-urban-tower-cityscape-2148190/) | Pixabay License |
 | cand/S20261223-6.jpg | [realworkhard on Pixabay](https://pixabay.com/photos/cigarette-smoke-burning-cigarette-110849/) | Pixabay License |
+| auto/S20261224-1.jpg | [cskkkk on Pixabay](https://pixabay.com/ko/photos/%EC%84%9C%EC%9A%B8-%EB%8F%84%EC%8B%9C-%ED%92%8D%EA%B2%BD-%EA%B1%B4%EC%B6%95%EB%AC%BC-7423590/) | Pixabay License |
+| auto/S20261224-2.jpg | [Maximilianovich on Pixabay](https://pixabay.com/photos/man-sign-paper-write-document-5710164/) | Pixabay License |
+| auto/S20261224-4.jpg | [Anestiev on Pixabay](https://pixabay.com/photos/money-coins-finance-business-bank-3382555/) | Pixabay License |
+| auto/S20261224-5.jpg | [Armelion on Pixabay](https://pixabay.com/photos/spiral-staircase-stairs-877834/) | Pixabay License |
+| auto/S20261224-6.jpg | [ds_30 on Pixabay](https://pixabay.com/photos/lock-security-metal-key-safety-5573670/) | Pixabay License |
+| auto/S20261224-7.jpg | [jarmoluk on Pixabay](https://pixabay.com/photos/document-agreement-documents-sign-428334/) | Pixabay License |
+| auto/S20261224-8.jpg | [MiamiAccidentLawyer on Pixabay](https://pixabay.com/photos/law-lawyer-attorney-justice-judge-4617873/) | Pixabay License |
+| auto/S20261224-9.jpg | [StockSnap on Pixabay](https://pixabay.com/photos/puppy-canine-pet-hand-palm-dog-2599052/) | Pixabay License |
+| auto/S20261224-10.jpg | [epicioci on Pixabay](https://pixabay.com/photos/mayor-signature-sign-adult-917149/) | Pixabay License |
+| auto/S20261224-11.jpg | [Call_an_sky on Pixabay](https://pixabay.com/ko/photos/%EA%B3%B5%EC%9B%90-%ED%95%9C%EA%B0%80%EB%A1%AD%EA%B2%8C-%EC%9D%B4%EB%A6%AC%EC%A0%80%EB%A6%AC-%EA%B1%B0%EB%8B%90%EB%8B%A4-4989111/) | Pixabay License |
+| auto/S20261224-12.jpg | [AxxLC on Pixabay](https://pixabay.com/photos/key-rusted-metal-old-iron-2151610/) | Pixabay License |

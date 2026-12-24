@@ -61,7 +61,8 @@
         "아파트"
        ],
        "label": "경기 하남 아파트",
-       "emoji": "🏢"
+       "emoji": "🏢",
+       "photo": "auto/S20261224-1"
       },
       {
        "type": "money",
@@ -85,7 +86,8 @@
         "real estate contract"
        ],
        "label": "전세 계약",
-       "emoji": "📝"
+       "emoji": "📝",
+       "photo": "auto/S20261224-2"
       },
       {
        "type": "money",
@@ -158,7 +160,8 @@
         "korean money"
        ],
        "label": "계약금 4천만 원 반환",
-       "emoji": "💰"
+       "emoji": "💰",
+       "photo": "auto/S20261224-4"
       },
       {
        "type": "emoji",
@@ -215,7 +218,8 @@
         "legal documents"
        ],
        "label": "계약금 반환 소송",
-       "emoji": "📚"
+       "emoji": "📚",
+       "photo": "auto/S20261224-5"
       },
       {
        "type": "emoji",
@@ -243,7 +247,8 @@
         "door key"
        ],
        "label": "내 집 열쇠는 내가",
-       "emoji": "🔑"
+       "emoji": "🔑",
+       "photo": "auto/S20261224-6"
       }
      ],
      "pop": [
@@ -272,7 +277,8 @@
         "real estate contract"
        ],
        "label": "반려견 조항 없음",
-       "emoji": "📄"
+       "emoji": "📄",
+       "photo": "auto/S20261224-7"
       }
      ]
     },
@@ -343,7 +349,8 @@
         "law gavel"
        ],
        "label": "서울중앙지법 민사5부",
-       "emoji": "⚖️"
+       "emoji": "⚖️",
+       "photo": "auto/S20261224-8"
       },
       {
        "type": "money",
@@ -380,7 +387,8 @@
         "dog"
        ],
        "label": "말할 의무 없음",
-       "emoji": "🐶"
+       "emoji": "🐶",
+       "photo": "auto/S20261224-9"
       }
      ]
     },
@@ -395,7 +403,8 @@
         "real estate contract"
        ],
        "label": "반려견 금지 조건 없음",
-       "emoji": "📄"
+       "emoji": "📄",
+       "photo": "auto/S20261224-10"
       },
       {
        "type": "emoji",
@@ -417,7 +426,8 @@
         "아파트"
        ],
        "label": "공동주택 반려견",
-       "emoji": "🏢"
+       "emoji": "🏢",
+       "photo": "auto/S20261224-11"
       },
       {
        "type": "emoji",
@@ -477,7 +487,8 @@
         "door key"
        ],
        "label": "계약 전에 미리",
-       "emoji": "🔑"
+       "emoji": "🔑",
+       "photo": "auto/S20261224-12"
       }
      ]
     },
