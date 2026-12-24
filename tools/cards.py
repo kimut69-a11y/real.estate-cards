@@ -462,6 +462,25 @@ def main():
             if only and n not in only: continue
             maker = {"info": info_cards, "auction": auction_cards, "auction_result": result_cards}.get(post.get("type"), cards)
             if post.get("type") in ("reel", "short") and not post.get("also_cards"): continue
+            if post.get("type") == "auction_result" and post.get("style") != "classic":
+                # 2026-12-24 사용자 확정: 결과 카드는 매거진 스타일(tools/result_mag.py)
+                import result_mag
+                for k, s in result_mag.cards(n, post, profit_input, profit_calc).items():
+                    tmp = os.path.join("/tmp", f"X{n}-{k}.html")
+                    open(tmp, "w").write(s)
+                    pg.goto("file://" + tmp)
+                    pg.evaluate("document.fonts.ready")
+                    pg.wait_for_timeout(300)
+                    pg.evaluate(result_mag.FIT_JS)
+                    fonts_ok = pg.evaluate("document.fonts.check(\"40px 'Pretendard'\")")
+                    bottom, right = pg.evaluate(result_mag.CHECK_JS)
+                    path = os.path.join(out_dir, f"{post.get('prefix', 'R')}{n:02d}-{k}.jpg")
+                    pg.screenshot(path=path, type="jpeg", quality=90, clip={"x": 0, "y": 0, "width": 1080, "height": 1350})
+                    os.remove(tmp)
+                    if bottom > 1262 or right > 1000: problems.append(f"OVERFLOW R{n:02d}-{k} 아래 {bottom} 오른쪽 {right}")
+                    if not fonts_ok: problems.append(f"FONT R{n:02d}-{k}")
+                    print("rendered", path)
+                continue
             for k, s in maker(n, post).items():
                 tmp = os.path.join("/tmp", f"X{n}-{k}.html")
                 open(tmp, "w").write(plain(s))
