@@ -1,2 +1,1 @@
-PHOTO S20261224 장면 3: 받기 실패 (HTTP Error 429: Too Many Requests) → 이모지 장면으로 대체됨
-PHOTO S20261224 썸네일: 받기 실패 (HTTP Error 429: Too Many Requests) → 영상 사진으로 대체
+OK
