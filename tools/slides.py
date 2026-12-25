@@ -137,7 +137,8 @@ def build(p, pg):
         # 화면: 애니메이션을 시간별로 멈춰 프레임 캡처
         html, js = slide_html(p, sl, starts, W, H)
         f = f"{tmp}/s{si:02d}.html"
-        open(f, "w").write('<!doctype html><html lang="ko"><head><meta charset="utf-8">' + CSS + '</head><body>' + html + '</body></html>')
+        open(f, "w").write('<!doctype html><html lang="ko"><head><meta charset="utf-8">' + CSS
+                           + '<style>*{animation-play-state:paused!important}</style></head><body>' + html + '</body></html>')  # 처음부터 멈춰 둠(캡처 전에 재생되면 아직 안 나올 요소가 흐리게 남음)
         pg.goto("file://" + f); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(150)
         fitz = pg.evaluate("()=>{const e=document.querySelector('.fit');if(!e)return 0;const BW=+e.dataset.bw,BH=+e.dataset.bh;let z=parseFloat(e.style.zoom)||1;"
                            "const set=v=>{e.style.zoom=v;e.style.width=(BW/v)+'px';e.style.height=(BH/v)+'px'};let n=0;"
