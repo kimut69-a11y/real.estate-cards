@@ -1,0 +1,638 @@
+{
+  "posts": [
+    {
+      "id": 202612315,
+      "type": "short",
+      "style": "slides",
+      "size": [
+        1920,
+        1080
+      ],
+      "brand": "경매해부학",
+      "badge": "입찰 금지 해부 · 선순위 임차인",
+      "badge_emoji": "⛔",
+      "tabs": [
+        "결과",
+        "대항력",
+        "사례1",
+        "사례2",
+        "사례3",
+        "공통점",
+        "드는 돈",
+        "거르기",
+        "정리"
+      ],
+      "voice": {
+        "speed": 1.0,
+        "tempo": 1.1
+      },
+      "subtitles": true,
+      "slides": [
+        {
+          "tab": 0,
+          "no": "01",
+          "title": "결과부터",
+          "tag": "2026타경50305",
+          "body": "<div style=\"display:flex;gap:26px;align-items:stretch\"><div class=\"photo r\" data-at=\"0\" data-d=\"0\" style=\"width:440px;height:493px;flex:none;position:relative;align-self:center;background-image:url('file://{ROOT}/cards/bg/Y20261231.jpg')\"><span class=\"lab\" style=\"background:rgba(0,0,0,.6);font-size:28px\">📍 충북 증평 아파트 · 59.95㎡</span></div><div style=\"flex:1;display:flex;flex-direction:column;gap:22px\"><div class=\"panel blue r\" data-at=\"0\" data-d=\"0.6\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">매각된 회차의 최저가</div><div class=\"b\" style=\"font-size:60px;font-weight:900;margin-top:6px;white-space:nowrap\">8,575만</div><div class=\"mut\" style=\"font-size:28px;font-weight:700;margin-top:8px\">감정가 1억 7,500만의 49%</div></div><div class=\"panel red r\" data-at=\"0\" data-d=\"3.0\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">돌려받지 못한 입찰보증금</div><div class=\"\" style=\"font-size:60px;font-weight:900;margin-top:6px;white-space:nowrap\"><span class='rd'>857만 5천</span></div><div class=\"mut\" style=\"font-size:28px;font-weight:700;margin-top:8px\">2026.11.04 대금지급기한 미납</div></div><div class=\"panel yellow r\" data-at=\"1\" data-d=\"0.8\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">명세서에 적힌 인수 보증금</div><div class=\"\" style=\"font-size:60px;font-weight:900;margin-top:6px;white-space:nowrap\"><span class='y'>1억 8,000만</span></div><div class=\"mut\" style=\"font-size:28px;font-weight:700;margin-top:8px\">배당에서 못 받은 잔액은 낙찰자 몫</div></div></div></div>",
+          "lines": [
+            {
+              "say": "감정가 절반 아래에서 팔린 아파트, 낙찰자는 잔금을 안 내고 보증금 팔백오십칠만 오천 원을 돌려받지 못했어요.",
+              "sub": "감정가 절반 아래에서 팔린 아파트|낙찰자는 잔금을 안 내고|보증금 857만 5천 원을 돌려받지 못했어요",
+              "hl": [
+                "857만 5천 원"
+              ]
+            },
+            {
+              "say": "명세서엔 낙찰자가 떠안을 수 있는 보증금 일억 팔천만 원이 적혀 있었죠.",
+              "sub": "명세서엔 낙찰자가 떠안을 수 있는|보증금 1억 8,000만 원이 적혀 있었죠",
+              "hl": [
+                "1억 8,000만 원"
+              ]
+            },
+            {
+              "say": "오늘은 선순위 임차인 물건, 실제 사건 세 건을 해부해요.",
+              "sub": "오늘은 선순위 임차인 물건|실제 사건 3건을 해부해요",
+              "hl": [
+                "선순위 임차인"
+              ]
+            }
+          ],
+          "note": {
+            "label": "참고",
+            "text": "법원 공개 자료로 함정 유형을 설명하는 영상 · <span class='y'>경매해부학이 입찰한 물건이 아니에요</span>",
+            "at": 2
+          }
+        },
+        {
+          "tab": 1,
+          "no": "02",
+          "title": "선순위 임차인이란?",
+          "tag": "입찰 금지 해부",
+          "body": "<div style=\"display:flex;gap:16px;align-items:stretch\"><div class=\"panel blue r\" data-at=\"0\" data-d=\"0.2\" style=\"flex:1;display:flex;gap:24px;align-items:center\"><span class=\"num\" style=\"flex:none;width:70px;height:70px;border-radius:50%;background:#4D8DFF;color:#111;font-size:42px;display:flex;align-items:center;justify-content:center\">1</span><div><div class=\"mut\" style=\"font-size:30px;font-weight:700\">먼저</div><div style=\"font-size:40px;font-weight:900;margin-top:4px;line-height:1.3\">임차인<br>전입신고</div></div></div><div class=\"y r\" data-at=\"0\" data-d=\"1.6\" style=\"display:flex;align-items:center;font-size:56px\">→</div><div class=\"panel blue r\" data-at=\"0\" data-d=\"2.4\" style=\"flex:1;display:flex;gap:24px;align-items:center\"><span class=\"num\" style=\"flex:none;width:70px;height:70px;border-radius:50%;background:#4D8DFF;color:#111;font-size:42px;display:flex;align-items:center;justify-content:center\">2</span><div><div class=\"mut\" style=\"font-size:30px;font-weight:700\">그 뒤</div><div style=\"font-size:40px;font-weight:900;margin-top:4px;line-height:1.3\">압류·근저당<br>(말소기준)</div></div></div><div class=\"y r\" data-at=\"1\" data-d=\"0\" style=\"display:flex;align-items:center;font-size:56px\">→</div><div class=\"panel red r\" data-at=\"1\" data-d=\"0.6\" style=\"flex:1;display:flex;gap:24px;align-items:center\"><span class=\"num\" style=\"flex:none;width:70px;height:70px;border-radius:50%;background:#FF4D5E;color:#111;font-size:42px;display:flex;align-items:center;justify-content:center\">3</span><div><div class=\"mut\" style=\"font-size:30px;font-weight:700\">경매로 팔려도</div><div style=\"font-size:40px;font-weight:900;margin-top:4px;line-height:1.3\"><span class='rd'>대항력</span><br>남아요</div></div></div><div class=\"y r\" data-at=\"2\" data-d=\"0\" style=\"display:flex;align-items:center;font-size:56px\">→</div><div class=\"panel yellow r\" data-at=\"2\" data-d=\"0.6\" style=\"flex:1;display:flex;gap:24px;align-items:center\"><span class=\"num\" style=\"flex:none;width:70px;height:70px;border-radius:50%;background:#FFC83D;color:#111;font-size:42px;display:flex;align-items:center;justify-content:center\">4</span><div><div class=\"mut\" style=\"font-size:30px;font-weight:700\">못 받은 보증금</div><div style=\"font-size:40px;font-weight:900;margin-top:4px;line-height:1.3\"><span class='y'>낙찰자가</span><br>떠안아요</div></div></div></div>",
+          "lines": [
+            {
+              "say": "선순위 임차인은, 집에 압류나 근저당 같은 권리가 생기기 전에 먼저 전입한 세입자예요.",
+              "sub": "선순위 임차인은|집에 압류나 근저당 같은 권리가 생기기 전에|먼저 전입한 세입자예요",
+              "hl": [
+                "먼저 전입한 세입자"
+              ]
+            },
+            {
+              "say": "이런 세입자는 집이 경매로 팔려도 대항력이 남아서, 보증금을 받을 때까지 집을 비워 주지 않아도 돼요.",
+              "sub": "이런 세입자는 집이 경매로 팔려도 대항력이 남아서|보증금을 받을 때까지 집을 비워 주지 않아도 돼요",
+              "hl": [
+                "대항력"
+              ]
+            },
+            {
+              "say": "배당에서 보증금을 다 못 받으면, 남은 돈은 낙찰자가 떠안아요. 최저가가 아무리 떨어져도 싼 물건이 아닐 수 있는 이유예요.",
+              "sub": "배당에서 보증금을 다 못 받으면 남은 돈은 낙찰자가 떠안아요|최저가가 아무리 떨어져도 싼 물건이 아닐 수 있는 이유예요",
+              "hl": [
+                "낙찰자가 떠안아요"
+              ]
+            }
+          ],
+          "note": {
+            "label": "기준",
+            "text": "전입일이 <span class='y'>최선순위 설정(말소기준)</span>보다 빠른지가 갈림길이에요",
+            "at": 2
+          }
+        },
+        {
+          "tab": 1,
+          "no": "03",
+          "title": "집이 비어 있어도",
+          "tag": "임차권등기",
+          "body": "<div style=\"display:flex;gap:18px;align-items:stretch\"><div class=\"panel blue r\" data-at=\"0\" data-d=\"0.3\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">보증금을 못 받은 세입자</div><div class=\"b\" style=\"font-size:52px;font-weight:900;margin-top:6px;white-space:nowrap\">이사 나가야 할 때</div><div class=\"mut\" style=\"font-size:28px;font-weight:700;margin-top:8px\">그냥 나가면 대항력이 사라질 수 있어요</div></div><div class=\"y r\" data-at=\"1\" data-d=\"0\" style=\"display:flex;align-items:center;font-size:56px\">→</div><div class=\"panel yellow r\" data-at=\"1\" data-d=\"0.6\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">법원 명령으로 등기부에</div><div class=\"\" style=\"font-size:52px;font-weight:900;margin-top:6px;white-space:nowrap\"><span class='y'>임차권등기</span></div><div class=\"mut\" style=\"font-size:28px;font-weight:700;margin-top:8px\">등기부 을구에 보증금과 함께 기록</div></div><div class=\"y r\" data-at=\"2\" data-d=\"0\" style=\"display:flex;align-items:center;font-size:56px\">→</div><div class=\"panel red r\" data-at=\"2\" data-d=\"0.6\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">이사 나가도</div><div class=\"\" style=\"font-size:52px;font-weight:900;margin-top:6px;white-space:nowrap\"><span class='rd'>대항력 유지</span></div><div class=\"mut\" style=\"font-size:28px;font-weight:700;margin-top:8px\">오늘 세 사건 모두 이 경우</div></div></div>",
+          "lines": [
+            {
+              "say": "오늘 볼 세 사건에는 공통점이 하나 더 있어요. 바로 임차권등기예요.",
+              "sub": "오늘 볼 세 사건에는 공통점이 하나 더 있어요|바로 임차권등기예요",
+              "hl": [
+                "임차권등기"
+              ]
+            },
+            {
+              "say": "보증금을 못 받은 세입자가 이사를 나가야 할 때, 법원 명령을 받아 등기부에 임차권을 올려 둘 수 있어요.",
+              "sub": "보증금을 못 받은 세입자가 이사를 나가야 할 때|법원 명령을 받아 등기부에 임차권을 올려 둘 수 있어요"
+            },
+            {
+              "say": "그러면 집을 비워도 대항력이 유지돼요. 그래서 빈집이라고 안심하면 안 돼요.",
+              "sub": "그러면 집을 비워도 대항력이 유지돼요|그래서 빈집이라고 안심하면 안 돼요",
+              "hl": [
+                "빈집이라고 안심하면 안 돼요"
+              ]
+            }
+          ],
+          "note": {
+            "label": "법",
+            "text": "주택임대차보호법 제3조의3 · 임차권등기 뒤엔 <span class='y'>이사해도 대항력·우선변제권이 유지</span>돼요",
+            "at": 2
+          }
+        },
+        {
+          "tab": 2,
+          "no": "04",
+          "title": "사례 1 · 증평 59㎡",
+          "tag": "2026타경50305",
+          "body": "<div style=\"display:flex;gap:26px;align-items:stretch\"><div class=\"panel  r\" data-at=\"0\" data-d=\"0\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:30px;font-weight:700;margin-bottom:6px\">물건 정보</div><div class=\"row\" style=\"font-size:36px;font-weight:700;padding:13px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">법원</span><span>청주지방법원</span></div><div class=\"row\" style=\"font-size:36px;font-weight:700;padding:13px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">소재지</span><span>충북 증평군</span></div><div class=\"row\" style=\"font-size:36px;font-weight:700;padding:13px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">종류·면적</span><span>아파트 · 전용 59.95㎡</span></div><div class=\"row\" style=\"font-size:36px;font-weight:700;padding:13px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">감정가</span><span><span class='y'>1억 7,500만</span></span></div><div class=\"row\" style=\"font-size:36px;font-weight:700;padding:13px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">경매 종류</span><span>부동산강제경매</span></div></div><div class=\"photo r\" data-at=\"1\" data-d=\"0.3\" style=\"width:400px;height:448px;flex:none;position:relative;align-self:center;background-image:url('file://{ROOT}/cards/bg/Y20261231.jpg')\"><span class=\"lab\" style=\"background:rgba(0,0,0,.6);font-size:28px\">단지 외관 (법원경매정보)</span></div></div>",
+          "lines": [
+            {
+              "say": "첫 번째 사건은 청주지방법원 이천이십육 타경 오만삼백오 호예요.",
+              "sub": "첫 번째 사건은|청주지방법원 2026타경50305예요",
+              "hl": [
+                "2026타경50305"
+              ]
+            },
+            {
+              "say": "충북 증평군에 있는 전용 오십구 제곱미터 아파트이고, 감정가는 일억 칠천오백만 원이에요.",
+              "sub": "충북 증평군에 있는 전용 59㎡ 아파트이고|감정가는 1억 7,500만 원이에요",
+              "hl": [
+                "1억 7,500만 원"
+              ]
+            },
+            {
+              "say": "채권자가 판결 같은 집행권원으로 신청한 강제경매로, 청구금액은 약 일억 팔천팔백삼십이만 원이에요.",
+              "sub": "채권자가 판결 같은 집행권원으로 신청한 강제경매로|청구금액은 약 1억 8,832만 원이에요"
+            }
+          ],
+          "note": {
+            "label": "참고",
+            "text": "현황조사서 · 3번 방문했지만 <span class='y'>폐문</span>, 전입세대는 '해당사항 없음'",
+            "at": 2
+          }
+        },
+        {
+          "tab": 2,
+          "no": "05",
+          "title": "기일내역에 남은 기록",
+          "tag": "법원경매정보",
+          "body": "<div style=\"display:flex;flex-direction:column;gap:12px\"><div class=\"row r\" data-at=\"0\" data-d=\"0.3\" style=\"font-size:36px;font-weight:800;padding:15px 26px;border-radius:16px;background:rgba(255,255,255,.04)\"><span class=\"mut\" style=\"width:250px\">2026.07.15</span><span style=\"flex:1\">1회 <span class='chip' style='font-size:24px;border-color:#FF4D5E;color:#FF4D5E;margin-left:10px'>유찰</span></span><span>1억 7,500만</span></div><div class=\"row r\" data-at=\"0\" data-d=\"1.6\" style=\"font-size:36px;font-weight:800;padding:15px 26px;border-radius:16px;background:rgba(255,255,255,.04)\"><span class=\"mut\" style=\"width:250px\">2026.08.19</span><span style=\"flex:1\">2회 <span class='chip' style='font-size:24px;border-color:#FF4D5E;color:#FF4D5E;margin-left:10px'>유찰</span></span><span>1억 2,250만</span></div><div class=\"row r\" data-at=\"0\" data-d=\"3.0\" style=\"font-size:36px;font-weight:800;padding:15px 26px;border-radius:16px;background:rgba(255,255,255,.04)\"><span class=\"mut\" style=\"width:250px\">2026.09.23</span><span style=\"flex:1\">3회 <span class='chip' style='font-size:24px;border-color:#3DDC97;color:#3DDC97;margin-left:10px'>매각</span></span><span>8,575만</span></div><div class=\"row r\" data-at=\"1\" data-d=\"0.4\" style=\"font-size:36px;font-weight:800;padding:15px 26px;border-radius:16px;background:rgba(255,255,255,.04)\"><span class=\"mut\" style=\"width:250px\">2026.11.04</span><span style=\"flex:1\"><span class='rd'>대금지급기한 · 미납</span></span><span>—</span></div><div class=\"row r\" data-at=\"1\" data-d=\"2.6\" style=\"font-size:36px;font-weight:800;padding:15px 26px;border-radius:16px;background:rgba(255,255,255,.04)\"><span class=\"mut\" style=\"width:250px\">2026.12.02</span><span style=\"flex:1\">재매각 <span class='chip' style='font-size:24px;border-color:#FF4D5E;color:#FF4D5E;margin-left:10px'>유찰</span></span><span>8,575만</span></div><div class=\"row r\" data-at=\"2\" data-d=\"0.6\" style=\"font-size:36px;font-weight:800;padding:15px 26px;border-radius:16px;background:rgba(255,255,255,.04)\"><span class=\"mut\" style=\"width:250px\">2027.01.06</span><span style=\"flex:1\">재매각 <span class='chip' style='font-size:24px;border-color:#FFC83D;color:#FFC83D;margin-left:10px'>예정</span></span><span><span class='y'>6,002만 5천</span></span></div></div>",
+          "lines": [
+            {
+              "say": "기일내역을 보면, 두 번 유찰된 뒤 구월 이십삼일, 최저가 팔천오백칠십오만 원 회차에서 팔렸어요.",
+              "sub": "기일내역을 보면 두 번 유찰된 뒤|9월 23일 최저가 8,575만 원 회차에서 팔렸어요",
+              "hl": [
+                "8,575만 원"
+              ]
+            },
+            {
+              "say": "그런데 십일월 사일 대금지급기한에 잔금이 들어오지 않았고, 십이월 이일 재매각에선 아무도 입찰하지 않았어요.",
+              "sub": "그런데 11월 4일 대금지급기한에 잔금이 들어오지 않았고|12월 2일 재매각에선 아무도 입찰하지 않았어요",
+              "hl": [
+                "잔금이 들어오지 않았고"
+              ]
+            },
+            {
+              "say": "그래서 일월 육일, 육천이만 오천 원에서 다시 경매가 열려요.",
+              "sub": "그래서 1월 6일|6,002만 5천 원에서 다시 경매가 열려요",
+              "hl": [
+                "1월 6일"
+              ]
+            }
+          ],
+          "note": {
+            "label": "참고",
+            "text": "낙찰가·응찰자 수는 법원 기일내역과 리치고 모두 <span class='y'>표시되지 않았어요</span>",
+            "at": 2
+          }
+        },
+        {
+          "tab": 2,
+          "no": "06",
+          "title": "명세서 한 줄",
+          "tag": "매각물건명세서 비고",
+          "body": "<div class=\"panel r\" data-at=\"0\" data-d=\"0.2\" style=\"font-size:44px;font-weight:800;line-height:1.55;padding:36px 46px\"><div class=\"mut\" style=\"font-size:30px;margin-bottom:12px\">2026타경50305 매각물건명세서 비고 (2026.11.06 작성)</div>“매수인에게 <span style=\"background:rgba(255,77,94,.28);padding:0 8px;border-radius:8px\">대항할 수 있는</span> 을구5번 임차권등기(보증금 180,000,000원)… <span style=\"background:rgba(255,200,61,.3);padding:0 8px;border-radius:8px\">잔액을 매수인이 인수함</span>”</div><div style=\"display:flex;gap:26px;align-items:stretch\"><div class=\"panel red r\" data-at=\"1\" data-d=\"0.3\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">임차권등기 보증금</div><div class=\"\" style=\"font-size:56px;font-weight:900;margin-top:6px;white-space:nowrap\"><span class='rd'>1억 8,000만</span></div><div class=\"mut\" style=\"font-size:28px;font-weight:700;margin-top:8px\">전입·확정일자 2022.11.25</div></div><div class=\"panel blue r\" data-at=\"1\" data-d=\"2.4\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">감정가</div><div class=\"b\" style=\"font-size:56px;font-weight:900;margin-top:6px;white-space:nowrap\">1억 7,500만</div><div class=\"mut\" style=\"font-size:28px;font-weight:700;margin-top:8px\">보증금이 감정가보다 500만 원 많아요</div></div><div class=\"panel yellow r\" data-at=\"2\" data-d=\"0.4\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">최선순위 설정</div><div class=\"\" style=\"font-size:56px;font-weight:900;margin-top:6px;white-space:nowrap\"><span class='y'>2023.08.22</span></div><div class=\"mut\" style=\"font-size:28px;font-weight:700;margin-top:8px\">압류 · 전입보다 9개월 뒤</div></div></div>",
+          "lines": [
+            {
+              "say": "명세서 비고란에는 이렇게 적혀 있어요. 낙찰자에게 대항할 수 있는 임차권등기가 있고, 못 받은 잔액은 낙찰자가 인수한다고요.",
+              "sub": "명세서 비고란에는 이렇게 적혀 있어요|낙찰자에게 대항할 수 있는 임차권등기가 있고|못 받은 잔액은 낙찰자가 인수한다고요",
+              "hl": [
+                "인수"
+              ]
+            },
+            {
+              "say": "보증금은 일억 팔천만 원, 감정가보다 오백만 원 많아요.",
+              "sub": "보증금은 1억 8,000만 원|감정가보다 500만 원 많아요",
+              "hl": [
+                "1억 8,000만 원"
+              ]
+            },
+            {
+              "say": "전입은 이천이십이년 십일월, 가장 앞선 압류는 이천이십삼년 팔월이라, 세입자가 먼저예요.",
+              "sub": "전입은 2022년 11월|가장 앞선 압류는 2023년 8월이라 세입자가 먼저예요",
+              "hl": [
+                "세입자가 먼저"
+              ]
+            }
+          ],
+          "note": {
+            "label": "주의",
+            "text": "실제로 떠안는 금액은 배당 결과에 따라 달라져요 · <span class='y'>전문가 확인 필요</span>",
+            "at": 2,
+            "color": "red"
+          }
+        },
+        {
+          "tab": 2,
+          "no": "07",
+          "title": "돌려받지 못한 857만 5천 원",
+          "tag": "기록 기준",
+          "body": "<div style=\"display:flex;gap:26px;align-items:stretch\"><div class=\"panel red r\" data-at=\"0\" data-d=\"0.4\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">입찰보증금 (최저가의 10%)</div><div class=\"\" style=\"font-size:64px;font-weight:900;margin-top:6px;white-space:nowrap\"><span class='rd'>857만 5천</span></div><div class=\"mut\" style=\"font-size:28px;font-weight:700;margin-top:8px\">8,575만 × 10% · 특별매각조건 표기 없음</div></div><div class=\"panel  r\" data-at=\"1\" data-d=\"0.4\" style=\"flex:1.1\"><div class=\"mut\" style=\"font-size:30px;font-weight:700;margin-bottom:6px\">미납 이유는?</div><div class=\"row\" style=\"font-size:34px;font-weight:700;padding:13px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">명세서 인수 권리</span><span><span class='rd'>보증금 1억 8,000만</span></span></div><div class=\"row\" style=\"font-size:34px;font-weight:700;padding:13px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">공개 기록의 미납 이유</span><span><span class='y'>없음</span></span></div><div class=\"row\" style=\"font-size:34px;font-weight:700;padding:13px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">12.2 재매각</span><span>응찰 0명</span></div></div></div>",
+          "lines": [
+            {
+              "say": "앞 낙찰자가 돌려받지 못한 돈은 입찰보증금이에요. 그 회차 최저가의 십 퍼센트, 팔백오십칠만 오천 원이죠.",
+              "sub": "앞 낙찰자가 돌려받지 못한 돈은 입찰보증금이에요|그 회차 최저가의 10%, 857만 5천 원이죠",
+              "hl": [
+                "857만 5천 원"
+              ]
+            },
+            {
+              "say": "왜 잔금을 포기했는지는 공개 기록에 없어요. 다만 명세서에는 떠안을 보증금이 처음부터 적혀 있었어요.",
+              "sub": "왜 잔금을 포기했는지는 공개 기록에 없어요|다만 명세서에는 떠안을 보증금이 처음부터 적혀 있었어요",
+              "hl": [
+                "처음부터 적혀 있었어요"
+              ]
+            }
+          ],
+          "note": {
+            "label": "법",
+            "text": "민사집행법 제138조 · 재매각기일 3일 전까지 잔금 등을 내면 <span class='y'>재매각이 취소될 수 있어요</span>",
+            "at": 1
+          }
+        },
+        {
+          "tab": 3,
+          "no": "08",
+          "title": "사례 2 · 창원 59㎡",
+          "tag": "2025타경12486",
+          "body": "<div style=\"display:flex;gap:26px;align-items:stretch\"><div class=\"panel  r\" data-at=\"0\" data-d=\"0\" style=\"flex:1.2\"><div class=\"mut\" style=\"font-size:30px;font-weight:700;margin-bottom:6px\">물건 정보</div><div class=\"row\" style=\"font-size:36px;font-weight:700;padding:13px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">법원</span><span>창원지방법원</span></div><div class=\"row\" style=\"font-size:36px;font-weight:700;padding:13px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">소재지</span><span>경남 창원시 성산구</span></div><div class=\"row\" style=\"font-size:36px;font-weight:700;padding:13px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">종류·면적</span><span>아파트 · 전용 59.34㎡</span></div><div class=\"row\" style=\"font-size:36px;font-weight:700;padding:13px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">감정가</span><span><span class='y'>1억 7,500만</span></span></div><div class=\"row\" style=\"font-size:36px;font-weight:700;padding:13px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">경매 종류</span><span>부동산강제경매</span></div></div><div style=\"flex:1;display:flex;flex-direction:column;gap:22px\"><div class=\"panel blue r\" data-at=\"1\" data-d=\"0.3\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">유찰</div><div class=\"b\" style=\"font-size:56px;font-weight:900;margin-top:6px;white-space:nowrap\">4번</div><div class=\"mut\" style=\"font-size:28px;font-weight:700;margin-top:8px\">2026.8 ~ 2026.12</div></div><div class=\"panel red r\" data-at=\"2\" data-d=\"0.3\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">명세서 인수 보증금</div><div class=\"\" style=\"font-size:56px;font-weight:900;margin-top:6px;white-space:nowrap\"><span class='rd'>1억 8,500만</span></div><div class=\"mut\" style=\"font-size:28px;font-weight:700;margin-top:8px\">감정가보다 1,000만 원 많아요</div></div></div></div>",
+          "lines": [
+            {
+              "say": "두 번째 사건은 창원지방법원 이천이십오 타경 만이천사백팔십육 호예요.",
+              "sub": "두 번째 사건은|창원지방법원 2025타경12486예요",
+              "hl": [
+                "2025타경12486"
+              ]
+            },
+            {
+              "say": "창원시 성산구의 전용 오십구 제곱미터 아파트로, 감정가는 첫 사건과 같은 일억 칠천오백만 원이에요.",
+              "sub": "창원시 성산구의 전용 59㎡ 아파트로|감정가는 첫 사건과 같은 1억 7,500만 원이에요"
+            },
+            {
+              "say": "넉 달 동안 네 번 유찰됐고, 명세서에 적힌 인수 보증금은 일억 팔천오백만 원이에요.",
+              "sub": "4개월 동안 4번 유찰됐고|명세서에 적힌 인수 보증금은 1억 8,500만 원이에요",
+              "hl": [
+                "1억 8,500만 원"
+              ]
+            }
+          ],
+          "note": {
+            "label": "참고",
+            "text": "청구금액 약 <span class='y'>1억 9,119만</span> · 이 사건도 강제경매예요",
+            "at": 2
+          }
+        },
+        {
+          "tab": 3,
+          "no": "09",
+          "title": "감정가의 24%까지",
+          "tag": "최저가 흐름",
+          "body": "<div class=\"r\" data-at=\"0\" data-d=\"0.2\"><div class=\"row\" style=\"font-size:34px;font-weight:800;margin-bottom:10px\"><span>2026.08.13 · 1회 <span class='chip' style='font-size:24px;border-color:#FF4D5E;color:#FF4D5E;margin-left:10px'>유찰</span></span><span class=\"\">1억 7,500만</span></div><div class=\"bar\" style=\"height:44px\"><div class=\"grow\" style=\"--w:100%;background:#4D8DFF\"></div></div></div><div class=\"r\" data-at=\"0\" data-d=\"1.4\"><div class=\"row\" style=\"font-size:34px;font-weight:800;margin-bottom:10px\"><span>2026.09.10 · 2회 <span class='chip' style='font-size:24px;border-color:#FF4D5E;color:#FF4D5E;margin-left:10px'>유찰</span></span><span class=\"\">1억 2,250만</span></div><div class=\"bar\" style=\"height:44px\"><div class=\"grow\" style=\"--w:70%;background:#5E6A88\"></div></div></div><div class=\"r\" data-at=\"0\" data-d=\"2.6\"><div class=\"row\" style=\"font-size:34px;font-weight:800;margin-bottom:10px\"><span>2026.10.29 · 3회 <span class='chip' style='font-size:24px;border-color:#FF4D5E;color:#FF4D5E;margin-left:10px'>유찰</span></span><span class=\"\">8,575만</span></div><div class=\"bar\" style=\"height:44px\"><div class=\"grow\" style=\"--w:49%;background:#5E6A88\"></div></div></div><div class=\"r\" data-at=\"1\" data-d=\"0.2\"><div class=\"row\" style=\"font-size:34px;font-weight:800;margin-bottom:10px\"><span>2026.12.10 · 4회 <span class='chip' style='font-size:24px;border-color:#FF4D5E;color:#FF4D5E;margin-left:10px'>유찰</span></span><span class=\"\">6,002만 5천</span></div><div class=\"bar\" style=\"height:44px\"><div class=\"grow\" style=\"--w:34.3%;background:#5E6A88\"></div></div></div><div class=\"r\" data-at=\"1\" data-d=\"1.8\"><div class=\"row\" style=\"font-size:34px;font-weight:800;margin-bottom:10px\"><span>2027.01.14 · 5회 <span class='chip' style='font-size:24px;border-color:#FFC83D;color:#FFC83D;margin-left:10px'>예정</span></span><span class=\"y\">4,201만 7천</span></div><div class=\"bar\" style=\"height:44px\"><div class=\"grow\" style=\"--w:24%;background:#FFC83D\"></div></div></div>",
+          "lines": [
+            {
+              "say": "가격 흐름을 볼게요. 일억 칠천오백만 원에서 시작해 유찰될 때마다 삼십 퍼센트씩 내려갔어요.",
+              "sub": "가격 흐름을 볼게요|1억 7,500만 원에서 시작해|유찰될 때마다 30%씩 내려갔어요",
+              "hl": [
+                "30%"
+              ]
+            },
+            {
+              "say": "일월 십사일 최저가는 사천이백일만 칠천 원, 감정가의 이십사 퍼센트예요. 하지만 명세서의 보증금은 한 푼도 줄지 않았어요.",
+              "sub": "1월 14일 최저가는 4,201만 7천 원 감정가의 24%예요|하지만 명세서의 보증금은 한 푼도 줄지 않았어요",
+              "hl": [
+                "24%",
+                "한 푼도 줄지 않았어요"
+              ]
+            }
+          ],
+          "note": {
+            "label": "질문",
+            "text": "아파트가 <span class='y'>4,000만 원대</span>? 싼 데는 이유가 있어요",
+            "at": 1
+          }
+        },
+        {
+          "tab": 3,
+          "no": "10",
+          "title": "빈집인데도 인수?",
+          "tag": "현황조사서 vs 명세서",
+          "body": "<div class=\"panel r\" data-at=\"0\" data-d=\"0.2\" style=\"font-size:42px;font-weight:800;line-height:1.55;padding:36px 46px\"><div class=\"mut\" style=\"font-size:30px;margin-bottom:12px\">2025타경12486 매각물건명세서 비고 (2026.12.24 작성)</div>“<span style=\"background:rgba(255,77,94,.28);padding:0 8px;border-radius:8px\">대항할 수 있는</span> 주택임차권등기(보증금 185,000,000원)… <span style=\"background:rgba(255,200,61,.3);padding:0 8px;border-radius:8px\">잔액을 매수인이 인수함</span>”</div><div style=\"display:flex;gap:26px;align-items:stretch\"><div class=\"panel blue r\" data-at=\"1\" data-d=\"0.3\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">현황조사서</div><div class=\"b\" style=\"font-size:56px;font-weight:900;margin-top:6px;white-space:nowrap\">공실</div><div class=\"mut\" style=\"font-size:28px;font-weight:700;margin-top:8px\">관리사무소 진술 · 2026년 5월 이사</div></div><div class=\"panel yellow r\" data-at=\"2\" data-d=\"0.3\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">전입 ↔ 최선순위 설정</div><div class=\"\" style=\"font-size:50px;font-weight:900;margin-top:6px;white-space:nowrap\"><span class='y'>2022.11 < 2025.2</span></div><div class=\"mut\" style=\"font-size:28px;font-weight:700;margin-top:8px\">전입이 압류보다 2년 넘게 빨라요</div></div></div>",
+          "lines": [
+            {
+              "say": "이 집 현황조사서에는, 거주자가 이천이십육년 오월 이사해 지금은 공실이라는 관리사무소 진술이 있어요.",
+              "sub": "이 집 현황조사서에는|거주자가 2026년 5월 이사해 지금은 공실이라는|관리사무소 진술이 있어요",
+              "hl": [
+                "공실"
+              ]
+            },
+            {
+              "say": "그런데 명세서에는 대항할 수 있는 임차권등기, 보증금 일억 팔천오백만 원이 그대로 적혀 있어요.",
+              "sub": "그런데 명세서에는 대항할 수 있는 임차권등기|보증금 1억 8,500만 원이 그대로 적혀 있어요",
+              "hl": [
+                "1억 8,500만 원"
+              ]
+            },
+            {
+              "say": "전입은 이천이십이년 십일월, 가장 앞선 압류는 이천이십오년 이월이에요. 집은 비어 있어도 권리는 남아 있는 거죠.",
+              "sub": "전입은 2022년 11월 가장 앞선 압류는 2025년 2월이에요|집은 비어 있어도 권리는 남아 있는 거죠",
+              "hl": [
+                "권리는 남아 있는 거죠"
+              ]
+            }
+          ],
+          "note": {
+            "label": "주의",
+            "text": "'공실'이라는 말만 보고 <span class='y'>명도가 쉽다</span>고 판단하면 안 돼요",
+            "at": 2,
+            "color": "red"
+          }
+        },
+        {
+          "tab": 4,
+          "no": "11",
+          "title": "사례 3 · 오산 49㎡",
+          "tag": "2025타경57048",
+          "body": "<div style=\"display:flex;gap:26px;align-items:stretch\"><div class=\"panel  r\" data-at=\"0\" data-d=\"0\" style=\"flex:1.1\"><div class=\"mut\" style=\"font-size:30px;font-weight:700;margin-bottom:6px\">물건 정보</div><div class=\"row\" style=\"font-size:36px;font-weight:700;padding:13px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">법원</span><span>수원지방법원</span></div><div class=\"row\" style=\"font-size:36px;font-weight:700;padding:13px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">소재지</span><span>경기 오산시</span></div><div class=\"row\" style=\"font-size:36px;font-weight:700;padding:13px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">종류·면적</span><span>아파트 · 전용 49.76㎡</span></div><div class=\"row\" style=\"font-size:36px;font-weight:700;padding:13px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">감정가</span><span>1억 9,400만</span></div><div class=\"row\" style=\"font-size:36px;font-weight:700;padding:13px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">유찰</span><span>4번 · 다음 1.26</span></div></div><div style=\"flex:1;display:flex;flex-direction:column;gap:22px\"><div class=\"panel red r\" data-at=\"1\" data-d=\"0.3\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">명세서 인수 보증금</div><div class=\"\" style=\"font-size:56px;font-weight:900;margin-top:6px;white-space:nowrap\"><span class='rd'>2억 2,000만</span></div><div class=\"mut\" style=\"font-size:28px;font-weight:700;margin-top:8px\">감정가보다 2,600만 원 많아요</div></div><div class=\"panel yellow r\" data-at=\"2\" data-d=\"0.3\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">2027.1.26 최저가</div><div class=\"\" style=\"font-size:56px;font-weight:900;margin-top:6px;white-space:nowrap\"><span class='y'>4,657만 9천</span></div><div class=\"mut\" style=\"font-size:28px;font-weight:700;margin-top:8px\">감정가의 24%</div></div></div></div>",
+          "lines": [
+            {
+              "say": "세 번째는 수원지방법원 이천이십오 타경 오만칠천사십팔 호, 경기 오산시의 전용 사십구 제곱미터 아파트예요.",
+              "sub": "세 번째는 수원지방법원 2025타경57048|경기 오산시의 전용 49㎡ 아파트예요",
+              "hl": [
+                "2025타경57048"
+              ]
+            },
+            {
+              "say": "감정가는 일억 구천사백만 원인데, 명세서의 임차권등기 보증금은 이억 이천만 원이에요. 감정가보다 이천육백만 원 많아요.",
+              "sub": "감정가는 1억 9,400만 원인데|명세서의 임차권등기 보증금은 2억 2,000만 원이에요|감정가보다 2,600만 원 많아요",
+              "hl": [
+                "2억 2,000만 원"
+              ]
+            },
+            {
+              "say": "네 번 유찰돼, 일월 이십육일 최저가는 사천육백오십칠만 구천 원이에요.",
+              "sub": "4번 유찰돼|1월 26일 최저가는 4,657만 9천 원이에요",
+              "hl": [
+                "4,657만 9천 원"
+              ]
+            }
+          ],
+          "note": {
+            "label": "참고",
+            "text": "명세서 문구 · '잔액은 매수인에게 <span class='y'>인수될 수 있음</span>' (2026.07.16 작성)",
+            "at": 2
+          }
+        },
+        {
+          "tab": 5,
+          "no": "12",
+          "title": "세 사건의 공통점",
+          "tag": "명세서 비교",
+          "body": "<div style=\"display:flex;gap:26px;align-items:stretch\"><div class=\"panel blue r\" data-at=\"0\" data-d=\"0.3\" style=\"flex:1.25\"><div class=\"mut\" style=\"font-size:30px;font-weight:700;margin-bottom:6px\">전입일 · 최선순위 설정</div><div class=\"row\" style=\"font-size:34px;font-weight:700;padding:13px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">증평</span><span>2022.11 · 2023.08</span></div><div class=\"row\" style=\"font-size:34px;font-weight:700;padding:13px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">창원</span><span>2022.11 · 2025.02</span></div><div class=\"row\" style=\"font-size:34px;font-weight:700;padding:13px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">오산</span><span>2022.02 · 2025.07</span></div></div><div class=\"panel red r\" data-at=\"1\" data-d=\"0.3\" style=\"flex:0.8\"><div class=\"mut\" style=\"font-size:30px;font-weight:700;margin-bottom:6px\">보증금 ÷ 감정가</div><div class=\"row\" style=\"font-size:34px;font-weight:700;padding:13px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">증평</span><span><span class='rd'>103%</span></span></div><div class=\"row\" style=\"font-size:34px;font-weight:700;padding:13px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">창원</span><span><span class='rd'>106%</span></span></div><div class=\"row\" style=\"font-size:34px;font-weight:700;padding:13px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">오산</span><span><span class='rd'>113%</span></span></div></div><div class=\"panel yellow r\" data-at=\"2\" data-d=\"0.3\" style=\"flex:0.95\"><div class=\"mut\" style=\"font-size:30px;font-weight:700;margin-bottom:6px\">청구금액</div><div class=\"row\" style=\"font-size:34px;font-weight:700;padding:13px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">증평</span><span>1억 8,832만</span></div><div class=\"row\" style=\"font-size:34px;font-weight:700;padding:13px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">창원</span><span>1억 9,119만</span></div><div class=\"row\" style=\"font-size:34px;font-weight:700;padding:13px 0;border-bottom:2px solid rgba(255,255,255,.07)\"><span class=\"mut\">오산</span><span>2억 4,399만</span></div></div></div>",
+          "lines": [
+            {
+              "say": "세 사건을 나란히 놓아 볼게요. 세 곳 모두 세입자 전입이 가장 앞선 권리보다 빨랐어요.",
+              "sub": "세 사건을 나란히 놓아 볼게요|세 곳 모두 세입자 전입이 가장 앞선 권리보다 빨랐어요",
+              "hl": [
+                "전입이"
+              ]
+            },
+            {
+              "say": "그리고 보증금이 감정가보다 많았어요. 감정가의 백삼, 백육, 백십삼 퍼센트예요.",
+              "sub": "그리고 보증금이 감정가보다 많았어요|감정가의 103, 106, 113%예요",
+              "hl": [
+                "감정가보다 많았어요"
+              ]
+            },
+            {
+              "say": "세 사건 모두 강제경매이고, 청구금액도 보증금과 비슷한 규모였어요.",
+              "sub": "세 사건 모두 강제경매이고|청구금액도 보증금과 비슷한 규모였어요"
+            }
+          ],
+          "note": {
+            "label": "TIP",
+            "text": "세 곳 모두 이 내용이 <span class='y'>명세서 '인수되는 권리'·비고 칸</span>에 글자로 적혀 있었어요",
+            "at": 2
+          }
+        },
+        {
+          "tab": 5,
+          "no": "13",
+          "title": "왜 싸 보일까",
+          "tag": "최저가 ÷ 감정가",
+          "body": "<div style=\"display:flex;gap:26px;align-items:stretch\"><div class=\"panel blue r\" data-at=\"0\" data-d=\"0.3\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">증평 · 1.6 재매각 최저가</div><div class=\"b\" style=\"font-size:110px;font-weight:900;margin-top:6px;white-space:nowrap\">34%</div><div class=\"mut\" style=\"font-size:28px;font-weight:700;margin-top:8px\">보증금은 감정가의 103% 그대로</div></div><div class=\"panel blue r\" data-at=\"0\" data-d=\"1.8\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">창원 · 1.14 최저가</div><div class=\"b\" style=\"font-size:110px;font-weight:900;margin-top:6px;white-space:nowrap\">24%</div><div class=\"mut\" style=\"font-size:28px;font-weight:700;margin-top:8px\">보증금은 감정가의 106% 그대로</div></div><div class=\"panel red r\" data-at=\"1\" data-d=\"0.3\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">오산 · 1.26 최저가</div><div class=\"\" style=\"font-size:110px;font-weight:900;margin-top:6px;white-space:nowrap\"><span class='rd'>24%</span></div><div class=\"mut\" style=\"font-size:28px;font-weight:700;margin-top:8px\">보증금은 감정가의 113% 그대로</div></div></div>",
+          "lines": [
+            {
+              "say": "그래서 이런 물건은 최저가만 보면 정말 싸 보여요. 감정가의 이십사에서 삼십사 퍼센트까지 내려왔으니까요.",
+              "sub": "그래서 이런 물건은 최저가만 보면 정말 싸 보여요|감정가의 24~34%까지 내려왔으니까요",
+              "hl": [
+                "24~34%"
+              ]
+            },
+            {
+              "say": "하지만 유찰은 최저가만 깎을 뿐, 명세서의 보증금은 깎아 주지 않아요. 싸서 유찰된 게 아니라, 유찰돼서 싸진 거예요.",
+              "sub": "하지만 유찰은 최저가만 깎을 뿐|명세서의 보증금은 깎아 주지 않아요|싸서 유찰된 게 아니라 유찰돼서 싸진 거예요",
+              "hl": [
+                "유찰돼서 싸진 거예요"
+              ]
+            }
+          ],
+          "note": {
+            "label": "핵심",
+            "text": "유찰 4번 = 할인이 아니라 <span class='y'>앞선 입찰자들이 모두 거른 이유</span>가 있다는 신호",
+            "at": 1
+          }
+        },
+        {
+          "tab": 6,
+          "no": "14",
+          "title": "실제로 드는 돈은? (추정)",
+          "tag": "창원 사건 예시",
+          "body": "<div style=\"display:flex;gap:18px;align-items:stretch\"><div class=\"panel blue r\" data-at=\"0\" data-d=\"0.4\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">다음 최저가에 낙찰받으면</div><div class=\"b\" style=\"font-size:56px;font-weight:900;margin-top:6px;white-space:nowrap\">4,201만 7천</div><div class=\"mut\" style=\"font-size:28px;font-weight:700;margin-top:8px\">1.14 기일 최저가 그대로라고 가정</div></div><div class=\"y r\" data-at=\"1\" data-d=\"0\" style=\"display:flex;align-items:center;font-size:70px;font-weight:900\">+</div><div class=\"panel red r\" data-at=\"1\" data-d=\"0.5\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">배당에서 못 받은 보증금</div><div class=\"\" style=\"font-size:56px;font-weight:900;margin-top:6px;white-space:nowrap\"><span class='rd'>낙찰자가 인수</span></div><div class=\"mut\" style=\"font-size:28px;font-weight:700;margin-top:8px\">배당 순서·경매비용에 따라 달라짐</div></div><div class=\"y r\" data-at=\"2\" data-d=\"0\" style=\"display:flex;align-items:center;font-size:70px;font-weight:900\">≈</div><div class=\"panel yellow r\" data-at=\"2\" data-d=\"0.5\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">합치면 (추정)</div><div class=\"\" style=\"font-size:56px;font-weight:900;margin-top:6px;white-space:nowrap\">보증금 <span class='y'>1억 8,500만</span></div><div class=\"mut\" style=\"font-size:28px;font-weight:700;margin-top:8px\">에 가까운 돈</div></div></div>",
+          "lines": [
+            {
+              "say": "창원 사건을 예로 들어 볼게요. 다음 최저가 사천이백일만 칠천 원에 낙찰받았다고 가정할게요.",
+              "sub": "창원 사건을 예로 들어 볼게요|다음 최저가 4,201만 7천 원에 낙찰받았다고 가정할게요"
+            },
+            {
+              "say": "낙찰대금은 배당 순서에 따라 임차인 보증금을 갚는 데 쓰이고, 그래도 남는 보증금은 낙찰자가 떠안아요.",
+              "sub": "낙찰대금은 배당 순서에 따라 임차인 보증금을 갚는 데 쓰이고|그래도 남는 보증금은 낙찰자가 떠안아요",
+              "hl": [
+                "낙찰자가 떠안아요"
+              ]
+            },
+            {
+              "say": "결국 낙찰가가 얼마든, 실제로 드는 돈은 보증금 일억 팔천오백만 원에 가까워질 수 있어요. 감정가보다 많은 돈이죠. 물론 추정이에요.",
+              "sub": "결국 낙찰가가 얼마든|실제로 드는 돈은 보증금 1억 8,500만 원에 가까워질 수 있어요|감정가보다 많은 돈이죠 물론 추정이에요",
+              "hl": [
+                "1억 8,500만 원",
+                "추정"
+              ]
+            }
+          ],
+          "note": {
+            "label": "주의",
+            "text": "추정 · 세금·경매비용·배당 순서에 따라 달라져요 · <span class='y'>전문가 확인 필요</span>",
+            "at": 2,
+            "color": "red"
+          }
+        },
+        {
+          "tab": 6,
+          "no": "15",
+          "title": "여러분이라면?",
+          "tag": "3초 생각",
+          "body": "<div style=\"display:flex;gap:26px;align-items:stretch\"><div class=\"panel yellow r\" data-at=\"0\" data-d=\"0.3\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">창원 2025타경12486 · 1월 14일</div><div class=\"\" style=\"font-size:70px;font-weight:900;margin-top:6px;white-space:nowrap\"><span class='y'>4,201만 7천</span></div><div class=\"mut\" style=\"font-size:28px;font-weight:700;margin-top:8px\">감정가 1억 7,500만의 24%</div></div><div class=\"panel red r\" data-at=\"1\" data-d=\"0.3\" style=\"flex:1\"><div class=\"mut\" style=\"font-size:32px;font-weight:700\">명세서 인수 보증금</div><div class=\"\" style=\"font-size:70px;font-weight:900;margin-top:6px;white-space:nowrap\"><span class='rd'>1억 8,500만</span></div><div class=\"mut\" style=\"font-size:28px;font-weight:700;margin-top:8px\">임차권등기 · 집은 공실</div></div><div class=\"y r\" data-at=\"2\" data-d=\"0\" style=\"display:flex;align-items:center;font-size:150px;font-weight:900\">?</div></div>",
+          "lines": [
+            {
+              "say": "여기서 잠깐, 창원 사건은 일월 십사일에 다섯 번째 경매가 열려요.",
+              "sub": "여기서 잠깐|창원 사건은 1월 14일에 5번째 경매가 열려요",
+              "hl": [
+                "1월 14일"
+              ]
+            },
+            {
+              "say": "최저가 사천이백일만 칠천 원, 명세서의 인수 보증금 일억 팔천오백만 원, 그리고 비어 있는 집.",
+              "sub": "최저가 4,201만 7천 원|명세서의 인수 보증금 1억 8,500만 원|그리고 비어 있는 집"
+            },
+            {
+              "say": "여러분이라면 들어가시겠어요, 거르시겠어요?",
+              "sub": "여러분이라면 들어가시겠어요|거르시겠어요?",
+              "hl": [
+                "들어가시겠어요",
+                "거르시겠어요?"
+              ],
+              "pause": 3.0
+            },
+            {
+              "say": "이유와 함께 댓글로 남겨 주세요.",
+              "sub": "이유와 함께 댓글로 남겨 주세요",
+              "hl": [
+                "댓글"
+              ]
+            }
+          ],
+          "note": {
+            "label": "댓글",
+            "text": "들어간다 vs 거른다 · <span class='y'>이유와 함께</span> 댓글로 · 투자 권유가 아니에요",
+            "at": 3
+          }
+        },
+        {
+          "tab": 7,
+          "no": "16",
+          "title": "선순위 임차인 거르는 법",
+          "tag": "체크리스트",
+          "body": "<div style=\"display:flex;gap:20px;align-items:stretch\"><div class=\"panel blue r\" data-at=\"0\" data-d=\"0.3\" style=\"flex:1;display:flex;gap:24px;align-items:center\"><span class=\"num\" style=\"flex:none;width:70px;height:70px;border-radius:50%;background:#4D8DFF;color:#111;font-size:42px;display:flex;align-items:center;justify-content:center\">1</span><div><div class=\"mut\" style=\"font-size:30px;font-weight:700\">명세서 비고·인수되는 권리</div><div style=\"font-size:40px;font-weight:900;margin-top:4px;line-height:1.3\">'대항할 수 있는'<br>'<span class='rd'>매수인이 인수</span>'</div></div></div><div class=\"panel yellow r\" data-at=\"1\" data-d=\"0.3\" style=\"flex:1;display:flex;gap:24px;align-items:center\"><span class=\"num\" style=\"flex:none;width:70px;height:70px;border-radius:50%;background:#FFC83D;color:#111;font-size:42px;display:flex;align-items:center;justify-content:center\">2</span><div><div class=\"mut\" style=\"font-size:30px;font-weight:700\">명세서 맨 위 ↔ 전입일</div><div style=\"font-size:40px;font-weight:900;margin-top:4px;line-height:1.3\">최선순위 설정보다<br><span class='y'>전입이 빠른지</span></div></div></div><div class=\"panel red r\" data-at=\"2\" data-d=\"0.3\" style=\"flex:1;display:flex;gap:24px;align-items:center\"><span class=\"num\" style=\"flex:none;width:70px;height:70px;border-radius:50%;background:#FF4D5E;color:#111;font-size:42px;display:flex;align-items:center;justify-content:center\">3</span><div><div class=\"mut\" style=\"font-size:30px;font-weight:700\">현황조사서 + 등기부 을구</div><div style=\"font-size:40px;font-weight:900;margin-top:4px;line-height:1.3\">공실이어도<br><span class='rd'>임차권등기</span> 있는지</div></div></div></div>",
+          "lines": [
+            {
+              "say": "선순위 임차인 물건을 거르는 법, 세 가지만 기억하세요. 첫째, 명세서 비고와 인수되는 권리 칸에서 대항할 수 있다, 매수인이 인수한다는 문구를 찾아요.",
+              "sub": "선순위 임차인 물건을 거르는 법 세 가지만 기억하세요|첫째, 명세서 비고와 '인수되는 권리' 칸에서|'대항할 수 있는', '매수인이 인수' 문구를 찾아요",
+              "hl": [
+                "첫째"
+              ]
+            },
+            {
+              "say": "둘째, 명세서 맨 위 최선순위 설정 날짜와 임차인 전입일을 비교해요. 전입이 빠르면 대항력이 있어요.",
+              "sub": "둘째, 명세서 맨 위 최선순위 설정 날짜와|임차인 전입일을 비교해요|전입이 빠르면 대항력이 있어요",
+              "hl": [
+                "둘째"
+              ]
+            },
+            {
+              "say": "셋째, 현황조사서에 공실이라고 나와도, 등기부 을구에 임차권등기가 있는지 꼭 확인하세요.",
+              "sub": "셋째, 현황조사서에 공실이라고 나와도|등기부 을구에 임차권등기가 있는지 꼭 확인하세요",
+              "hl": [
+                "셋째"
+              ]
+            }
+          ],
+          "note": {
+            "label": "주의",
+            "text": "권리 해석이 갈리는 부분은 <span class='y'>전문가 확인 필요</span>",
+            "at": 2,
+            "color": "red"
+          }
+        },
+        {
+          "tab": 7,
+          "no": "17",
+          "title": "그래도 들어가는 사람은",
+          "tag": "권유 아님",
+          "body": "<div style=\"display:flex;gap:20px;align-items:stretch\"><div class=\"panel green r\" data-at=\"0\" data-d=\"0.3\" style=\"flex:1;display:flex;gap:24px;align-items:center\"><span class=\"num\" style=\"flex:none;width:70px;height:70px;border-radius:50%;background:#3DDC97;color:#111;font-size:42px;display:flex;align-items:center;justify-content:center\">1</span><div><div class=\"mut\" style=\"font-size:30px;font-weight:700\">배당</div><div style=\"font-size:40px;font-weight:900;margin-top:4px;line-height:1.3\">보증금이 배당에서<br><span class='g'>얼마나 변제되는지</span> 계산</div></div></div><div class=\"panel yellow r\" data-at=\"1\" data-d=\"0.3\" style=\"flex:1;display:flex;gap:24px;align-items:center\"><span class=\"num\" style=\"flex:none;width:70px;height:70px;border-radius:50%;background:#FFC83D;color:#111;font-size:42px;display:flex;align-items:center;justify-content:center\">2</span><div><div class=\"mut\" style=\"font-size:30px;font-weight:700\">입찰가</div><div style=\"font-size:40px;font-weight:900;margin-top:4px;line-height:1.3\">떠안을 돈까지<br><span class='y'>더한 총액</span>으로 판단</div></div></div><div class=\"panel blue r\" data-at=\"1\" data-d=\"3.5\" style=\"flex:1;display:flex;gap:24px;align-items:center\"><span class=\"num\" style=\"flex:none;width:70px;height:70px;border-radius:50%;background:#4D8DFF;color:#111;font-size:42px;display:flex;align-items:center;justify-content:center\">3</span><div><div class=\"mut\" style=\"font-size:30px;font-weight:700\">확인</div><div style=\"font-size:40px;font-weight:900;margin-top:4px;line-height:1.3\">임차권등기·배당요구<br>전문가와 확인</div></div></div></div>",
+          "lines": [
+            {
+              "say": "그래도 이런 물건에 들어가는 사람들은, 보통 이런 준비를 했을 때예요. 권유가 아니라 기준이에요.",
+              "sub": "그래도 이런 물건에 들어가는 사람들은|보통 이런 준비를 했을 때예요|권유가 아니라 기준이에요",
+              "hl": [
+                "권유가 아니라"
+              ]
+            },
+            {
+              "say": "보증금이 배당에서 얼마나 변제되는지 계산했고, 떠안을 돈까지 더한 총액으로 입찰가를 정했을 때요.",
+              "sub": "보증금이 배당에서 얼마나 변제되는지 계산했고|떠안을 돈까지 더한 총액으로 입찰가를 정했을 때요",
+              "hl": [
+                "더한 총액"
+              ]
+            }
+          ],
+          "note": {
+            "label": "참고",
+            "text": "최저가가 아니라 <span class='y'>최저가 + 인수 보증금</span>이 이 물건의 진짜 가격이에요",
+            "at": 1
+          }
+        },
+        {
+          "tab": 8,
+          "no": "18",
+          "title": "해부 결과",
+          "tag": "세 줄 요약",
+          "body": "<div style=\"display:flex;gap:26px;align-items:stretch\"><div class=\"panel  r\" data-at=\"0\" data-d=\"0\" style=\"flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;padding:36px 24px\"><span class=\"num y\" style=\"font-size:80px\">1</span><span style=\"font-size:90px\">📜</span><div style=\"font-size:42px;font-weight:900\">'매수인이 인수'</div><div class=\"mut\" style=\"font-size:30px;font-weight:700\">명세서 비고 한 줄</div></div><div class=\"panel  r\" data-at=\"1\" data-d=\"0\" style=\"flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;padding:36px 24px\"><span class=\"num y\" style=\"font-size:80px\">2</span><span style=\"font-size:90px\">📅</span><div style=\"font-size:42px;font-weight:900\">전입일 vs 최선순위</div><div class=\"mut\" style=\"font-size:30px;font-weight:700\">전입이 빠르면 대항력</div></div><div class=\"panel yellow r\" data-at=\"2\" data-d=\"0\" style=\"flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;padding:36px 24px\"><span class=\"num y\" style=\"font-size:80px\">3</span><span style=\"font-size:90px\">🏚️</span><div style=\"font-size:42px;font-weight:900\">빈집도 방심 금지</div><div class=\"mut\" style=\"font-size:30px;font-weight:700\">임차권등기는 남아요</div></div></div>",
+          "lines": [
+            {
+              "say": "오늘 해부를 정리할게요. 선순위 임차인은 명세서 비고의 매수인이 인수라는 한 줄로 바로 보여요.",
+              "sub": "오늘 해부를 정리할게요|선순위 임차인은 명세서 비고의|'매수인이 인수'라는 한 줄로 바로 보여요",
+              "hl": [
+                "매수인이 인수"
+              ]
+            },
+            {
+              "say": "전입일이 최선순위 설정보다 빠르면 대항력이 있고, 유찰이 아무리 거듭돼도 보증금은 줄지 않아요.",
+              "sub": "전입일이 최선순위 설정보다 빠르면 대항력이 있고|유찰이 아무리 거듭돼도 보증금은 줄지 않아요"
+            },
+            {
+              "say": "그리고 빈집이어도 임차권등기가 있으면 권리는 그대로 남아요.",
+              "sub": "그리고 빈집이어도|임차권등기가 있으면 권리는 그대로 남아요",
+              "hl": [
+                "임차권등기"
+              ]
+            },
+            {
+              "say": "다음 입찰 금지 해부는 유치권 신고예요. 구독하고 같이 거르는 눈을 키워요.",
+              "sub": "다음 입찰 금지 해부는 유치권 신고예요|구독하고 같이 거르는 눈을 키워요",
+              "hl": [
+                "유치권 신고",
+                "구독"
+              ]
+            }
+          ],
+          "note": {
+            "label": "다음 편",
+            "text": "입찰 금지 해부 ③ <span class='y'>유치권 신고</span> — 공사대금 유치권이 걸린 물건",
+            "at": 3
+          }
+        }
+      ]
+    }
+  ]
+}
