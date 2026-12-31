@@ -44,7 +44,7 @@ table.tall td{{padding:30px 0}}
 </style>"""
 
 # 렌더 직전에 실행: .fit 줄이 부모 폭을 넘으면 글자를 줄인다
-FIT_JS = """(()=>{for(const e of document.querySelectorAll('.fit')){let f=parseFloat(getComputedStyle(e).fontSize);const w=e.parentElement.clientWidth;while(e.scrollWidth>w&&f>30){f-=2;e.style.fontSize=f+'px'}}})()"""
+FIT_JS = """(()=>{for(const e of document.querySelectorAll('.fit')){let f=parseFloat(getComputedStyle(e).fontSize);const ps=getComputedStyle(e.parentElement);const w=e.parentElement.clientWidth-parseFloat(ps.paddingLeft)-parseFloat(ps.paddingRight);while(e.scrollWidth>w&&f>30){f-=2;e.style.fontSize=f+'px'}}})()"""
 # 넘침 검사: 본문(절대 위치·사진 상자 제외)이 바닥글(1262px)을 넘거나 가로로 넘치면 문제
 CHECK_JS = """(()=>{const r=document.querySelector('.pg');let m=0,x=0;for(const e of r.querySelectorAll('*')){if(e.closest('.img'))continue;let a=e,skip=false;while(a&&a!==r){if(getComputedStyle(a).position==='absolute'){skip=true;break}a=a.parentElement}if(skip)continue;const b=e.getBoundingClientRect();m=Math.max(m,b.bottom);x=Math.max(x,b.right)}return [Math.round(m)-(+r.dataset.lim||1262)+1262,Math.round(x)]})()"""
 
