@@ -87,15 +87,10 @@
        "bg": "#E8F5E9"
       },
       {
-       "type": "photo",
-       "q": [
-        "white van",
-        "minivan",
-        "van car"
-       ],
-       "label": "지인에게 빌린 승합차",
+       "type": "emoji",
        "emoji": "🚐",
-       "photo": "auto/S20270101-2"
+       "label": "지인에게 빌린 승합차",
+       "bg": "#FFF1C9"
       }
      ]
     },
@@ -114,15 +109,10 @@
        "bg": "#E3E7EE"
       },
       {
-       "type": "photo",
-       "q": [
-        "parking barrier",
-        "parking gate",
-        "boom barrier"
-       ],
+       "type": "emoji",
+       "emoji": "🚧🚫",
        "label": "차단기가 안 열렸다",
-       "emoji": "🚧",
-       "photo": "auto/S20270101-3"
+       "bg": "#FFE0B2"
       }
      ],
      "pop": [
@@ -155,7 +145,7 @@
        ],
        "label": "방문객 차량 출입구",
        "emoji": "🅿️",
-       "photo": "auto/S20270101-4"
+       "photo": "cand/S20270101-1"
       }
      ],
      "pop": [
@@ -242,14 +232,10 @@
        "bg": "#DCEBFF"
       },
       {
-       "type": "photo",
-       "q": [
-        "tow truck",
-        "car towing"
-       ],
-       "label": "강제 견인",
+       "type": "big",
        "emoji": "🚛",
-       "photo": "auto/S20270101-7"
+       "text": "강제 견인",
+       "bg": "#C9F2D6"
       }
      ],
      "pop": [
@@ -273,7 +259,7 @@
        ],
        "label": "입주민의 입장",
        "emoji": "🏠",
-       "photo": "auto/S20270101-8"
+       "photo": "auto/S20270101-13"
       },
       {
        "type": "char",
@@ -296,15 +282,10 @@
        "bg": "#E3E7EE"
       },
       {
-       "type": "photo",
-       "q": [
-        "parking barrier",
-        "parking gate",
-        "boom barrier"
-       ],
+       "type": "emoji",
+       "emoji": "🚧📋",
        "label": "경비원의 입장",
-       "emoji": "🚧",
-       "photo": "auto/S20270101-9"
+       "bg": "#E3E7EE"
       }
      ]
     },
@@ -380,7 +361,7 @@
        ],
        "label": "모두가 다니는 출입구",
        "emoji": "🅿️",
-       "photo": "auto/S20270101-11"
+       "photo": "cand/S20270101-1"
       }
      ]
     },
